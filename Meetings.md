@@ -8,3 +8,12 @@ Minutes for each meeting
 
 ## Decisions Made
 - Change "resale" to "sale"
+
+## 2/11/2026
+
+### Action Items
+- Finalize presentation slides
+- Update terminology
+
+### Decisions Made
+- Change "resale" to "sale"
