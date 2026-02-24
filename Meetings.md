@@ -1,6 +1,4 @@
-Minutes for each meeting
-
-## 2/9/2026
+## Project Kickoff Presentation Planning
 
 **Date:** 2026-02-09 
 **Time:** 8:00–9:30 PM 
@@ -38,48 +36,72 @@ Review and refine the kickoff presentation content, clarify project vision and r
 
 ---
 
-## Discussion
+## Key Discussion Notes
 
 ### Presentation Overview
-- Reviewed slide-by-slide mockup.
-- Agreed presentation length is appropriate.
-- Naming adjustments discussed (remove “platform,” keep “intelligence,” clarify “resale” vs. “sale”).
+- Presentation of project timeline and slide-by-slide mockup in the shared Google document.
+- Team agreed that presentation length is acceptable.
+- Naming adjustments discussed (e.g., remove “platform” but keep “intelligence” in the title, “resale” vs “sale”).
+
+### Team Roles
+- Roles aligned with proposal; names listed alphabetically (title slide).
+- No objections to current role assignments.
 
 ### Project Vision
-- Keep vision broad: make online selling easier.
-- Consider adding buyer–seller chat feature.
-- Wording accepted as draft.
+- Agreed to keep vision broad: make online selling easier.
+- Suggested adding customer service features (e.g., buyer–seller chat).
+- Vision wording accepted as a starting point with plans to refine later.
 
-### Core Requirements
-- Simplified pricing recommendation feature (removed “past data” reference).
-- “Connect listings from multiple platforms” requires clarification.
-- May refine feature scope after discussion with Kameela.
+### Problem Overview & Proposed Solution
+- Problem and solution sections approved.
+- Solution largely reworded from proposal and accepted as clear.
+
+### Core Requirements & Functionality
+- Discussion on pricing recommendations:
+- Decision to simplify wording and remove explicit “past data” references.
+- Features may be added later as a bonus.
+- “Connect listings from multiple resale platforms” needs clarification.
+- Two interpretations identified:
+	- Viewing listings from multiple platforms in one place
+- Posting once and pushing listings to multiple platforms
+- Decision to keep wording for now and clarify later with Kameela.
 
 ### Technology Stack
-- Temporary acceptance of proposal stack.
-- SQL discussed as potential database.
-- Options considered: Firebase, Zoho Creator, PostgreSQL.
-- Database decision deferred.
+- Current tech stack taken directly from proposal; accepted temporarily.
+- SQL suggested as a possible database.
+- Options discussed: build a custom database vs. using public/free tools.
+- Possible tools mentioned: Google Firebase, Zoho Creator, PostgreSQL.
+- Database decisions deferred to Kameela can clarify expectations.
 
 ### Timeline & Sprints
-- Two 4-week sprints required.
-- Timeline will be revised to reflect sprint cycles.
-- Goal: semi-working prototype by Sprint 1 demo (03/31/26).
+- Project requires 2 sprints, each lasting 4 weeks.
+- Initial weekly timeline needs revision.
+- Agreed to:
+	- Add weeks to allow two full sprint cycles.
+	- Break larger weeks into smaller, achievable goals.
+	- Aim for a semi-working prototype by Sprint 1 demo.
+- Sprint 1 Demo date identified as 3/31/26.
+
+### Target Audience, Value, and Impact
+- Target audience taken from proposal and approved.
+- Value updated to include time savings for both buyers and sellers.
+- Buyers and sellers will use the same platform; sellers gain listing features.
 
 ### Presentation Logistics
-- Presentation scheduled for 02/12/26.
-- Prefer live presentation.
-- Backup plan: recorded video.
-- Early time slot requested from instructor.
+- Presentation scheduled for 02/12/26, 6-8pm
+- Team prefers live presentation if possible.
+- Backup plan: recorded video segments if scheduling conflicts arise.
+- Proposal to request an early presentation slot (around 6:15 p.m.).
+- Instructor emailed to request early time.
 
 ---
 
-## Decisions
-- Keep presentation structure with minor edits.
-- Simplify pricing feature.
-- Maintain current wording for “connect listings” pending clarification.
-- Revise timeline to reflect two sprints.
-- Prepare live presentation with video backup.
+## Decisions Made
+- Keep presentation structure and slide content with minor wording edits.
+- Simplify pricing recommendation feature; remove “past data” claims.
+- Keep “connect listings” wording and clarify later.
+- Revise project timeline to reflect two 4-week sprints.
+- Proceed with live presentation if possible; prepare video backup plan.
 
 ---
 
@@ -87,13 +109,13 @@ Review and refine the kickoff presentation content, clarify project vision and r
 
 | Task | Owner | Due |
 |------|-------|------|
-| Revise presentation wording | All | Before next meeting |
-| Add Kameela to shared role | Carrie | Immediate |
-| Clarify listing feature | Sarah | Next meeting |
-| Update sprint timeline | Tim | Next draft |
-| Research database options | All | Next meeting |
-| Email instructor | Carrie | ASAP |
-| Convert to PowerPoint | Carrie | Before next meeting |
+| Revise presentation wording (vision, features) | All | Before next meeting |
+| Add name next to Kameela for shared role | Carrie | Immediate |
+| Clarify “connect listings” feature with Kameela | Sarah | Next meeting |
+| Update project timeline to match sprint structure | Tim | Next draft |
+| Research database options further | All | Next meeting |
+| Email instructor requesting early presentation slot | Carrie | ASAP |
+| Convert document to PowerPoint | Carrie | Before next meeting |
 
 ---
 
@@ -105,17 +127,167 @@ Review and refine the kickoff presentation content, clarify project vision and r
 **Focus:**
 - Finalize feature scope 
 - Confirm database approach 
-- Assign speaking roles 
-- Practice timing and wording 
+- Assign presentation speaking roles 
+- Run through presentation for wording and timing 
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
+## Cross-Platform Sale Intelligence
+
+**Date:** 2026-02-11 
+**Time:** 8:00–9:40 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
 
 ---
 
+## Attendees
+- Tim Anglen 
+- Aaron Hoover 
+- Kameela Lawbaugh 
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
 
-## 2/11/2026
+**Absent:** 
+- 
 
-### Action Items
-- Finalize presentation slides
-- Update terminology
+---
 
-### Decisions Made
-- Change "resale" to "sale"
+## Purpose
+- Review and revise the presentation slides
+- Confirm terminology and project scope
+- Practice presentation timing and flow
+- Discuss project workflow (daily check-ins, GitHub usage, sprints)
+
+---
+
+## Agenda
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+
+---
+
+## Key Discussion Notes
+
+### Presentation Slide Updates
+- The team clarified that language referring to “resale” should be changed to “sale”.
+- Slides were updated in real time to reflect this change.
+- Presenter names were added to the bottom of slides to indicate ownership and presentation responsibility.
+- Team members were encouraged to make additional edits as needed before submission.
+- Group GitHub link requirement clarified: the link  is located in 2/9/2026 Meetings.
+
+### Presentation Timing & Structure
+- Presentation requirement: 10–15 minutes.
+- A 12-minute timer was set as a pacing guide.
+- Team conducted a full run-through and completed it in 10 minutes.
+- Plan agreed to slightly expand the introduction to better fill time.
+
+### Presentation Flow Decisions:
+- Slide 1: Project title and brief overview
+- Slide 2: Table of contents / presentation overview
+- Slide 3: Team introductions and roles
+- Each presenter will introduce themselves once, rather than repeatedly throughout the presentation
+
+### Team Roles (Confirmed During Run-Through)
+Carrie Pratt - Project Manager, Scribe
+Emily Pratt - Front-End Developer, Tech Support
+Aaron Hoover - Back-End Developer
+Kameela Lawbaugh - Data / AI Developer
+Zach Logan - Data / AI Developer; QA & Documentation
+Sarah Nakamura - Software Architect
+Tim Engel - QA & Documentation
+
+### Project Vision & Content Discussion
+- Goal: create a web-based platform that simplifies selling across multiple marketplaces.
+- Target platforms include Poshmark, Depop, Mercari, and eBay.
+- Core problems addressed:
+	- Managing listings across multiple platforms
+	- Inconsistent pricing and condition labels
+	- Lack of buyer trust
+- Proposed solution includes:
+	- Centralized dashboard
+	- Data-driven pricing suggestions
+	- Analytics on views, pricing trends, and sales timing
+	- Buyer/seller communication hub
+
+### Technology Stack (Reviewed During Presentation)
+- Front End: React
+- Back End: Python with FastAPI
+- Data & AI: Pandas, NumPy, scikit-learn
+- Database / Data Source:
+- Originally PostgreSQL
+- Later discussion introduced eBay API as a possible primary data source
+- Team agreed to revise language from “database” to “data source” if appropriate
+- Version Control: GitHub
+- Hosting: AWS or Google Cloud (TBD)
+
+### Timeline & Sprint Adjustments
+- Project structured into two sprints
+- Each sprint should be 4 weeks per syllabus
+- Spring break likely caused confusion in the original timeline
+- Decision made to move “Week 5” content into Sprint 2
+- Timeline will be updated and marked “subject to change”
+
+### GitHub Setup & Workflow Discussion
+- GitHub repository created and shared (Emily); all members added as admins
+- Some members had trouble seeing the repo due to dashboard display limits; issue resolved
+- Team discussed GitHub familiarity levels:
+- Some members new to GitHub
+- Others are comfortable with branching and merging
+- Proposal (Sarah):
+- Use main branch for stable code
+- Create feature branches for development
+- Use issues for questions, bugs, and task tracking
+- Team agreed to complete the GitHub assignment first before finalizing workflow decisions
+
+### Meetings & Logistics
+- Daily work updates will be handled through an online check-in form (not live stand-ups) according to Tim’s suggestion.
+- Weekly team meetings recommended per course video guidance.
+- Next meeting scheduled:
+- Monday 2/16/2026 at 8:00 p.m.
+- Sarah will create Zoom meetings with invitations for every Monday
+- Team confirmed availability for the synchronous presentation and agreed to arrive early to ensure presenting first.
+
+---
+
+## Action Items
+
+| Task | Owner | Due |
+|------|-------|------|
+| Update slides to replace “resale” with “sale” | All | Immediate |
+| Adjust sprint timeline to reflect 4-week sprints | Carrie | After meeting |
+| Update database wording to “data source” if using API | All | Next meeting |
+| Share daily check-in form with team | Carrie | After meeting |
+| Prepare Zoom links for next meeting | Sarah | Immediate |
+| Submit GitHub assignment prior to next meeting | All | Before next meeting |
+
+---
+
+## Next Meeting
+
+**Date:** 2026-02-16 
+**Time:** 8:00 PM 
+
+**Focus:**
+- 
+- 
+- 
+- 
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
