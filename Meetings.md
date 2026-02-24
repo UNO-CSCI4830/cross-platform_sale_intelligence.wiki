@@ -291,3 +291,241 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
+## 2/16/2026 Project Kickoff Presentation Planning
+
+**Date:** 2026-02-16 
+**Time:** 8:00–8:45 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover 
+- Kameela Lawbaugh 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+**Absent:** 
+- Zach Logan (ill caught up using meeting recording
+
+---
+
+## Purpose
+Review and refine the kickoff presentation content, clarify project vision and requirements, and align on timeline, features, and next steps.
+
+---
+
+## Agenda
+1. GitHub workflow clarification
+2. Feature planning must haves
+3. Front-end wireframe planning
+4. Backend initialization discussion
+5. Documentation & grading considerations
+6. Clarification on Software Requirement Analysis assignment
+ 
+
+---
+
+## Key Discussion Notes
+
+### AI & Copilot Usage Discussion
+- Appropriate use of AI tools (e.g., Copilot).
+- Agreed AI should be used as:
+	- A starting point
+	- A brainstorming tool
+	- Help with individual task troubleshooting
+- NOT to:
+	- Auto-merge entire project pieces together
+	- Automatically integrate multiple team members’ code
+- Ensure code integrates properly with the overall system.
+
+### GitHub Workflow Discussion Assignment Experience
+- Some members completed GitHub assignment smoothly.
+- Others experienced technical difficulties (terminal, linking issues).
+- Methods discussed:
+	- Command Prompt (required in assignment)
+	- Git Bash
+	- GitHub Desktop
+	- VS Code integrated terminal
+- Many members prefer VS Code for:
+	- Easier branch switching
+	- Built-in terminal
+	- Smooth GitHub integration
+
+### Branching Strategy (Proposed)
+- main branch = stable code
+- Feature branches for development
+- Use Issues for bugs/questions
+- Meaningful commit messages required
+
+### Grading Clarification
+- Instructor will:
+	- Review commits
+	- Track branch merges
+	- Review repository activity
+- Important:
+	- Everyone must commit meaningful work
+	- Over-editing README will not count
+- Agreement:
+	- Keep working documents in Google Docs for collaboration
+	- Move finalized/important documentation into GitHub
+	- Ensure everyone pushes contributions
+
+### Documentation Strategy Google Doc Structure (New Plan)
+- Additional tabs will be added:
+	- Front End
+	- Back End
+	- Architecture
+	- Data / AI
+	- QA
+- Purpose:
+	- Post screenshots of progress
+	- Share daily/weekly updates
+	- Allow comments and feedback
+	- Maintain transparency between roles
+
+### GitHub Documentation
+- Docs folder will be created
+- README to outline:
+	- Project overview
+	- Architecture plan
+	- Tech stack
+	- Feature list
+- Ensure structure is updated this week.
+
+### Feature Planning Must Haves - Core Feature
+- Unified listing dashboard for multi-platform sellers
+- Initial Input Fields (Front-End)
+	- Platform
+	- Title
+	- Category
+	- Size
+	- Condition
+	- Price
+	- Notes (open text field suggested)
+- Condition Guidance (To Be Developed)
+- Yes/No prompts:
+	- Stains?
+	- Damage?
+	- Fading?
+- Structured condition rating system
+- Draft condition guidance for next meeting.
+
+### Front-End Development Decisions
+Lead: Emily
+- React confirmed for now (subject to change if needed).
+- Emily will:
+	- Create wireframe
+	- Develop basic dashboard layout
+- Share screenshots in Google Doc
+	- Send updates to QA (Tim)
+- Deliverable for Next Meeting:
+	- Wireframe draft
+	- Initial component structure
+
+### Architecture / Database Decisions
+Lead: Sarah
+- Needs finalized input fields from front-end.
+- This Week:
+	- Begin high-level system architecture diagram
+	- Draft workflow chart
+	- Possibly use Lucidchart
+- Share screenshots in Google Doc
+	- Goal:
+- Show connection between front-end, back-end, and data flow
+
+---
+
+## Data / AI Development Decisions
+Lead: 
+- Must Haves:
+	- Users manually input listing data.
+	- System will not yet auto-pull from external platforms.
+	- Future goal: unified dashboard pulling existing listings.
+- Initial Data Tasks:
+	- Structure
+	- Basic data functions
+	- Potential price recommendation logic (future phase)
+
+---
+
+## QA & Testing Decisions
+Lead: Tim
+- Responsibilities:
+	- Review screenshots and wireframes
+	- Provide feedback
+	- Suggest missing features
+	- Think about functional test cases
+- Future:
+	- Develop basic testing procedures
+	- Define expected system behaviors
+
+---
+
+## Software Requirement Analysis Assignment
+- Team reviewed syllabus reference:
+	- Due between Feb 12-27??
+	- Group assignment
+	- Module not yet released
+- Likely Interpretation:
+	- Software Requirements Specification (SRS)
+	- Based on Requirements Engineering lecture
+- Possible Deliverables:
+	- System overview
+	- Functional requirements
+	- Non-functional requirements
+	- Basic workflow diagram
+	- Example user interactions
+	- Initial QA scenarios
+- Team agreed current planning work likely aligns with this assignment.
+- When assignment opens information from tonight will be added.
+
+---
+
+## Key Clarifications Made 
+- Manual listing input first.
+- Future version = dashboard pulling from platforms like:
+	- Poshmark
+	- Depop
+	- Mercari
+	- eBay
+- Focus now = planning, architecture, wireframes.
+- Coding minimal this week.
+- Prioritize clarity over complexity.
+
+---
+
+## Action Items
+
+| Task | Owner | Due |
+|------|-------|------|
+| Revise presentation wording (vision, features) | All | Before next meeting |
+| Add name next to Kameela for shared role | Carrie | Immediate |
+| Clarify “connect listings” feature with Kameela | Sarah | Next meeting |
+| Update project timeline to match sprint structure | Tim | Next draft |
+| Research database options further | All | Next meeting |
+| Email instructor requesting early presentation slot | Carrie | ASAP |
+| Convert document to PowerPoint | Carrie | Before next meeting |
+
+---
+
+## Next Meeting
+
+**Date:** 2026-02-11 
+**Time:** 8:00 PM 
+
+**Focus:**
+- Finalize feature scope 
+- Confirm database approach 
+- Assign presentation speaking roles 
+- Run through presentation for wording and timing 
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
