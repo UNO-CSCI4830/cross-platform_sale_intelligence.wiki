@@ -1,4 +1,4 @@
-## Project Kickoff Presentation Planning
+## 2/9/2026 Project Kickoff Presentation Planning
 
 **Date:** 2026-02-09 
 **Time:** 8:00–9:30 PM 
@@ -136,7 +136,7 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
-## Cross-Platform Sale Intelligence
+## 2/11/2026 Cross-Platform Sale Intelligence
 
 **Date:** 2026-02-11 
 **Time:** 8:00–9:40 PM 
