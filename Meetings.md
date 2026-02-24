@@ -440,7 +440,7 @@ Lead: Sarah
 
 ---
 
-## Data / AI Development Decisions
+### Data / AI Development Decisions
 Lead: 
 - Must Haves:
 	- Users manually input listing data.
@@ -453,7 +453,7 @@ Lead:
 
 ---
 
-## QA & Testing Decisions
+### QA & Testing Decisions
 Lead: Tim
 - Responsibilities:
 	- Review screenshots and wireframes
@@ -466,7 +466,7 @@ Lead: Tim
 
 ---
 
-## Software Requirement Analysis Assignment
+### Software Requirement Analysis Assignment
 - Team reviewed syllabus reference:
 	- Due between Feb 12-27??
 	- Group assignment
@@ -503,26 +503,28 @@ Lead: Tim
 
 | Task | Owner | Due |
 |------|-------|------|
-| Revise presentation wording (vision, features) | All | Before next meeting |
-| Add name next to Kameela for shared role | Carrie | Immediate |
-| Clarify “connect listings” feature with Kameela | Sarah | Next meeting |
-| Update project timeline to match sprint structure | Tim | Next draft |
-| Research database options further | All | Next meeting |
-| Email instructor requesting early presentation slot | Carrie | ASAP |
-| Convert document to PowerPoint | Carrie | Before next meeting |
+| Create React wireframe | Emily | Next meeting |
+| Initialize FastAPI backend | Aaron | Next meeting |
+| Draft condition guidance | Kameela | Next meeting |
+| Create architecture workflow diagram | Sarah | Next meeting |
+| Add Google Doc tabs (Front-End, Back-End, etc.) | Sarah | Immediate |
+| Set up GitHub documentation folders | Kameela | Next meeting |
+| Review & give feedback on shared materials | Tim | Ongoing |
+| Set up Group Assignment | Carrie | Next meeting |
 
 ---
 
 ## Next Meeting
 
-**Date:** 2026-02-11 
+**Date:** 2026-02-23 
 **Time:** 8:00 PM 
 
 **Focus:**
-- Finalize feature scope 
-- Confirm database approach 
-- Assign presentation speaking roles 
-- Run through presentation for wording and timing 
+- Review front-end wireframe
+- Review backend initialization
+- Review architecture draft
+- Finalize input fields
+- Software Requirement Specification document
 
 ---
 Notes drafted from meeting recording and transcripts
