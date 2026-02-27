@@ -45,6 +45,7 @@ Here are our weekly agendas
 ---
 
 # 02/23
+## Role-Based Project Status Review
 ### Frontend Developer (Emily)
 - What did you complete?
 - What are you working on next?
@@ -55,19 +56,19 @@ Here are our weekly agendas
 - Next tasks?
 - Blockers?
 
-### Data/AI Team (Kameela Lawbaugh, Zach Logan)
+### Data/AI Team (Kameela, Zach)
 - Progress on pricing model?
 - Data cleaning status?
 
-### Software Architect (Sarah Nakamura)
+### Software Architect (Sarah)
 - Architecture issues?
 - Integration planning?
 
-### QA (Tim Anglen, Zach Logan)
+### QA (Tim, Zach)
 - Bugs found?
 - Testing coverage?
 
-### Software Requirement Specification Review 
+## Software Requirement Specification Review 
 - Review the SRS forms to be submitted through Google docs
         - Make changes as needed
         - Load into Github (Carrie and Tim)
