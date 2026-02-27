@@ -634,223 +634,243 @@ Lead: Emily
 	- Focus on core functionality first
 	- Revisit if time allows
 
-
-
-
 ### Backend Development Update
 Lead: Aaron
-Progress
-•	Backend initialization started
-•	FastAPI structure in progress
-•	bcrypt implemented for password hashing
-•	Preparing:
-o	Password hashing
-o	Password verification
-•	Database storage planning
-•	Login logic not yet fully implemented
-•	Awaiting finalized input structure from front-end
-Discussion
-•	React (JSX) will call Python endpoints
-•	Emily will handle front-end endpoint calls
-•	Aaron will focus on backend logic inside decorators
-Agreement
-•	Coordinate page naming for clean directory structure
-•	Maintain separation of concerns
+- Progress:
+	- Backend initialization started
+	- FastAPI structure in progress
+	     - bcrypt implemented for password hashing
+- Preparing:
+	- Password hashing
+	- Password verification
+	- Database storage planning
+	- Login logic not yet fully implemented
+	- Awaiting finalized input structure from front-end
+- Discussion:
+	- React (JSX) will call Python endpoints
+	- Emily will handle front-end endpoint calls
+	- Aaron will focus on backend logic inside decorators
+- Agreement:
+	- Coordinate page naming for clean directory structure
+	- Maintain separation of concerns
 
 ### AI / API & Pricing Research
 Team: Zach & Kameela
-eBay API Research
-•	Buying APIs
-•	Selling APIs
-•	Sandbox environment
-•	Production environment
-•	Significant documentation complexity
-Decision:
-•	Zach → Buying API
-•	Kameela → Selling API
-•	Direct communication between both for coordination
-Pricing Logic
-•	Refinement in progress
-•	Will connect endpoints after merge issues resolved
-•	Focus on clean endpoint commits before integration
+- eBay API Research:
+	- Buying APIs
+	- Selling APIs
+	- Sandbox environment
+	- Production environment
+	- Significant documentation complexity
+- Decision:
+	- Zach → Buying API
+	- Kameela → Selling API
+	- Direct communication between both for coordination
+- Pricing Logic:
+	- Refinement in progress
+	- Will connect endpoints after merge issues resolved
+	- Focus on clean endpoint commits before integration
 
 ### Architecture Update
 Lead: Sarah
-Work Completed
-•	Initial high-level system diagram
-•	Seller-focused architecture model drafted
-•	Buyer flow partially drafted
-Key Discussion
-Current focus = Seller-side functionality
-Buyer functionality:
-•	Future phase
-•	Not initial priority
-Next Steps
-Create detailed internal software communication diagram including:
-•	Login → Database
-•	Frontend ↔ Backend
-•	Condition filters
-•	Data storage
-
+- Work Completed:
+	- Initial high-level system diagram
+	- Seller-focused architecture model drafted
+	- Buyer flow partially drafted
+- Key Discussion:
+	- Current focus = Seller-side functionality
+	- Buyer functionality:
+	- Future phase
+	- Not initial priority
+- Next Steps:
+	- Create detailed internal software communication diagram including:
+	- Login → Database
+	- Frontend ↔ Backend
+	- Condition filters
+	- Data storage
 
 ### Database Discussion
-Need:
-•	Storage for user credentials
-Decision:
-•	Use small SQL database (proof of concept)
-Likely Fields:
-•	Username
-•	Email
-•	Password (hashed)
-•	Possibly first/last name
-Shipping address likely unnecessary for proof of concept.
-Zach will:
-•	Provide list of seller-required fields from resale platforms
+- Need:
+	- Storage for user credentials
+- Decision:
+	- Use small SQL database (proof of concept)
+- Likely Fields:
+	- Username
+	- Email
+	- Password (hashed)
+	- Possibly first/last name
+- Shipping address likely unnecessary for proof of concept.
+	- Provide list of seller-required fields from resale platforms
 
 ### Quality Assurance Update
 Lead: Tim
-Status
-•	Unable to run application yet
-•	Will review recording and test locally
-•	QA will begin structured testing once environment runs successfully
-Some members unable to test at work due to network restrictions.
+- Status:
+	- Unable to run application yet
+	- Will review recording and test locally
+	- QA will begin structured testing once environment runs successfully
+- Some members unable to test at work due to network restrictions.
 
 ## SRS (Software Requirements Specification) Work Session
-Carrie created a working draft using:
-•	PowerPoints
-•	Lecture notes
-•	Meeting discussions
-Two-meeting requirement satisfied:
-•	Previous week
-•	Tonight
+- Carrie created a working draft using:
+	- PowerPoints
+	- Lecture notes
+	- Meeting discussions
+- Two-meeting requirement satisfied:
+	- Previous week
+	- Tonight
 
 ### GitHub Formatting Clarification
-Requirements must:
-•	Follow instructor template format
-•	Use structured text format
-•	Render correctly in GitHub preview table
-Agreement:
-•	Finalize requirements in Google Doc
-•	Carrie & Tim will format into GitHub template
-•	One person will submit assignment
+- Requirements must:
+	- Follow instructor template format
+	- Use structured text format
+	- Render correctly in GitHub preview table
+- Agreement:
+	- Finalize requirements in Google Doc
+	- Carrie & Tim will format into GitHub template
+	- Carrie will submit assignment
 
 ### Functional Requirements
 ### FR1 – User Registration
-• The system shall allow sellers to register an account using email, password, and username.
-• The system shall store passwords securely using bcrypt hashing.
-• Two-Factor Authentication is excluded from scope.
-Priority: High
+- The system shall allow sellers to register an account using email, password, and username.
+- The system shall store passwords securely using bcrypt hashing.
+- Two-Factor Authentication is excluded from scope.
+- Priority: High
 
-FR2 – User Login
-• The system shall authenticate registered sellers using email and password credentials.
-• The system shall validate credentials through a secure FastAPI authentication endpoint.
-• Logout functionality is defined separately in FR13.
-Priority: High
+### FR2 – User Login
+- The system shall authenticate registered sellers using email and password credentials.
+- The system shall validate credentials through a secure FastAPI authentication endpoint.
+- Logout functionality is defined separately in FR13.
+- Priority: High
 
-FR3 – Seller Dashboard View
-• The system shall provide a dashboard displaying all active seller listings.
-• The dashboard shall support platform color-coding, sorting, and automatic total value calculation.
-• The interface shall maintain a consistent visual theme.
-Priority: High
+### FR3 – Seller Dashboard View
+- The system shall provide a dashboard displaying all active seller listings.
+- The dashboard shall support platform color-coding, sorting, and automatic total value calculation.
+- The interface shall maintain a consistent visual theme.
+- Priority: High
 
-FR4 – Core Listing Creation
-• The system shall allow sellers to create listings with required fields: Title and Price.
-• The system shall support additional fields including Platform, Condition rating, and Weight.
-• The system may support a single image upload per listing if time permits.
-Priority: High
+### FR4 – Core Listing Creation
+- The system shall allow sellers to create listings with required fields: Title and Price.
+- The system shall support additional fields including Platform, Condition rating, and Weight.
+- The system may support a single image upload per listing if time permits.
+- Priority: High
 
-FR5 – Edit and Delete Listing
-• The system shall allow sellers to edit existing listings.
-• The system shall allow sellers to delete listings.
-• The system shall automatically update dashboard totals following modifications.
-Priority: High
+### FR5 – Edit and Delete Listing
+- The system shall allow sellers to edit existing listings.
+- The system shall allow sellers to delete listings.
+- The system shall automatically update dashboard totals following modifications.
+- Priority: High
 
-FR6 – Shipping Cost Calculation
-• The system shall calculate estimated shipping costs based on item weight.
-• The system shall apply predefined weight-range rules for cost determination.
-• Shipping costs shall update automatically upon listing creation or modification.
-Priority: Medium
+### FR6 – Shipping Cost Calculation
+- The system shall calculate estimated shipping costs based on item weight.
+- The system shall apply predefined weight-range rules for cost determination.
+- Shipping costs shall update automatically upon listing creation or modification.
+- Priority: Medium
 
-FR7 – Stakeholder Scope Definition
-• The system shall prioritize seller functionality as the primary stakeholder focus.
-• Buyer functionality is excluded from the initial implementation phase.
-Priority: High
+### FR7 – Stakeholder Scope Definition
+- The system shall prioritize seller functionality as the primary stakeholder focus.
+- Buyer functionality is excluded from the initial implementation phase.
+- Priority: High
 
-FR8 – Buyer Role Limitation
-• Buyers shall be considered indirect stakeholders only.
-• No direct buyer-facing features shall be implemented in the initial release.
-Priority: Medium
+### FR8 – Buyer Role Limitation
+- Buyers shall be considered indirect stakeholders only.
+- No direct buyer-facing features shall be implemented in the initial release.
+- Priority: Medium
 
-FR9 – Sold Items Behavior
-• The system shall reflect that sales occur on external platforms.
-• Sold listings shall be removed or relocated to a designated “Sold Items” section.
-Priority: Low
+### FR9 – Sold Items Behavior
+- The system shall reflect that sales occur on external platforms.
+- Sold listings shall be removed or relocated to a designated “Sold Items” section.
+- Priority: Low
 
-FR10 – Sales History / Price Lookup
-• The system may retrieve historical pricing data from external platforms.
-• Mock data may be used if live API integration is not feasible.
-Priority: Low
+### FR10 – Sales History / Price Lookup
+- The system may retrieve historical pricing data from external platforms.
+- Mock data may be used if live API integration is not feasible.
+- Priority: Low
 
-FR11 – Sale Notification
-• The system shall not duplicate sale notifications provided by external platforms.
-• Internal sale notifications are excluded from the minimum viable product.
-Priority: Low
+### FR11 – Sale Notification
+- The system shall not duplicate sale notifications provided by external platforms.
+- Internal sale notifications are excluded from the minimum viable product.
+- Priority: Low
 
-FR12 – Manual Listing Updates
-• The system shall allow sellers to manually update listing details, including price adjustments.
-• Changes shall be reflected immediately within the dashboard view.
-Priority: Medium
+###FR12 – Manual Listing Updates
+- The system shall allow sellers to manually update listing details, including price adjustments.
+- Changes shall be reflected immediately within the dashboard view.
+- Priority: Medium
 
-FR13 – Logout Functionality
-• The system shall allow authenticated users to terminate active sessions.
-• Logout functionality shall not require additional confirmation prompts.
-Priority: Low
+### FR13 – Logout Functionality
+- The system shall allow authenticated users to terminate active sessions.
+- Logout functionality shall not require additional confirmation prompts.
+- Priority: Low
 
-FR14 – User Information Updates
-• The system shall allow sellers to update account information.
-• Email shall serve as the login credential; username shall be publicly displayed.
-Priority: Medium
+### FR14 – User Information Updates
+- The system shall allow sellers to update account information.
+- Email shall serve as the login credential; username shall be publicly displayed.
+- Priority: Medium
 
-FR15 – Error Documentation
-• Formal error documentation tracking is excluded due to scope limitations.
-• Issue reporting may be considered as a future enhancement.
-Priority: Low
+### FR15 – Error Documentation
+- Formal error documentation tracking is excluded due to scope limitations.
+- Issue reporting may be considered as a future enhancement.
+- Priority: Low
 
-Non-Functional Requirements
-NFR1 – Security
-• The system shall implement bcrypt password hashing for credential protection.
-• The system shall enforce secure authentication practices.
-Priority: High
+## Non-Functional Requirements
+###NFR1 – Security
+- The system shall implement bcrypt password hashing for credential protection.
+- The system shall enforce secure authentication practices.
+- Priority: High
 
-NFR2 – Performance
-• The system shall load dashboard data without noticeable delay under normal operating conditions.
-• Filtering and pricing calculations shall execute efficiently.
-Priority: High
+### NFR2 – Performance
+- The system shall load dashboard data without noticeable delay under normal operating conditions.
+- Filtering and pricing calculations shall execute efficiently.
+- Priority: High
 
-NFR3 – Availability
-• The system is designed as a proof-of-concept and does not require continuous 24/7 availability.
-• Maintenance notifications may be displayed when applicable.
-Priority: Low
+### NFR3 – Availability
+- The system is designed as a proof-of-concept and does not require continuous 24/7 availability.
+- Maintenance notifications may be displayed when applicable.
+- Priority: Low
 
-NFR4 – Usability / Accessibility
-• The system shall provide a clear and intuitive seller-focused interface.
-• Navigation and layout shall remain consistent across views.
-Priority: High
+### NFR4 – Usability / Accessibility
+- The system shall provide a clear and intuitive seller-focused interface.
+- Navigation and layout shall remain consistent across views.
+- Priority: High
 
-NFR5 – Scalability
-• The system shall support limited proof-of-concept usage.
-• Enterprise-level scalability is outside the current scope.
-Priority: Low
+### NFR5 – Scalability
+- The system shall support limited proof-of-concept usage.
+- Enterprise-level scalability is outside the current scope.
+- Priority: Low
 
 ---
 
 ## Decisions Made
-•	Initial system = Seller-focused dashboard
-•	Buyer-side features = future phase
-•	SQL database used for proof of concept
-•	Core functionality prioritized over advanced features
-•	Clean GitHub formatting required for SRS submission
+- Initial system = Seller-focused dashboard
+- Buyer-side features = future phase
+- SQL database used for proof of concept
+- Core functionality prioritized over advanced features
+- Clean GitHub formatting required for SRS submission
 
+## Next Week Development Targets
+- By next meeting:
+	- Basic dashboard layout complete
+	- Navigation functioning
+	- Login UI functional
+	- Seller components integrated
+	- Backend login logic progress
+	- GitHub SRS formatting completion
+
+### Communication Process Update
+- Challenges identified:
+	- Delayed update visibility
+	- Outlook sync inconsistencies
+	- Limited phone access during work hours
+- Decision:
+	- Create group text message thread
+	- Members provide updates every couple of days
+	- Share blockers and progress
+	- Improve coordination and time management
+
+### GitHub Formatting Plan
+- Began entering requirements into GitHub
+- Needs edits on completed sections
+- Other members may format remaining requirements
+- Coordinate to avoid duplicate work
 
 ---
 
@@ -858,26 +878,33 @@ Priority: Low
 
 | Task | Owner | Due |
 |------|-------|------|
-| Revise presentation wording (vision, features) | All | Before next meeting |
-| Add name next to Kameela for shared role | Carrie | Immediate |
-| Clarify “connect listings” feature with Kameela | Sarah | Next meeting |
-| Update project timeline to match sprint structure | Tim | Next draft |
-| Research database options further | All | Next meeting |
-| Email instructor requesting early presentation slot | Carrie | ASAP |
-| Convert document to PowerPoint | Carrie | Before next meeting |
-
+| Add weight field & shipping auto-calc | Emily | Next meeting |
+| Explore image upload implementation | Emily | Next meeting |
+| Finalize bcrypt login logic | Aaron | Next meeting |
+| Resolve backend merge issues | Kameela | Next meeting |
+| Continue eBay API research (Buying) | Zach | Ongoing |
+| Continue eBay API research (Selling) | Kameela | Ongoing |
+| Draft detailed architecture diagram| Sarah | Next meeting |
+| Provide seller required field list | Emily | Next meeting
+| Test front-end locally | Tim Next | meeting
+| Finalize SRS priorities | All | Tomorrow
+| Format SRS into GitHub template | Carrie and Tim | Tomorrow
+| Submit SRS | Carrie | By Thursday
 ---
 
 ## Next Meeting
 
-**Date:** 2026-02-11 
+**Date:** 2026-03-02 
 **Time:** 8:00 PM 
 
 **Focus:**
-- Finalize feature scope 
-- Confirm database approach 
-- Assign presentation speaking roles 
-- Run through presentation for wording and timing 
+- Review shipping auto-calculation feature
+- Review backend login logic
+- Review updated architecture diagram
+- Confirm SQL database structure
+- Finalize API direction
+- Confirm SRS submission
+
 
 ---
 Notes drafted from meeting recording and transcripts
