@@ -1,4 +1,4 @@
-## 2/9/2026 Project Kickoff Presentation Planning
+# 2/9/2026 - Introductions
 
 **Date:** 2026-02-09 
 **Time:** 8:00–9:30 PM 
@@ -136,7 +136,7 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
-## 2/11/2026 Cross-Platform Sale Intelligence
+# 2/11/2026 - Project Kickoff Presentation Planning
 
 **Date:** 2026-02-11 
 **Time:** 8:00–9:40 PM 
@@ -293,7 +293,7 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
-## 2/16/2026 Cross-Platform Sale Intelligence
+# 2/16/2026 Getting Started
 
 **Date:** 2026-02-16 
 **Time:** 8:00–8:45 PM 
@@ -533,7 +533,7 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
-## 2/23/2026 Project Kickoff Presentation Planning
+# 2/23/2026 - Front-End Progress Review, Backend Setup & SRS Work Session
 
 **Date:** 2026-02-23 
 **Time:** 8:00–9:21 PM 
