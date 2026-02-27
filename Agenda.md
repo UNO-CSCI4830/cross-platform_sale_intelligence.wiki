@@ -12,7 +12,8 @@
 10. Presentation Logistics
 
 ---
-
+---
+##
 # 02/11/2026 - Project Kickoff Presentation Planning
 1. Recap Week 0 / pre-kickoff activities
 2. Project vision and problem overview
@@ -26,7 +27,8 @@
 8. Discuss project workflow (daily check-ins, GitHub usage, sprints)
 
 ---
-
+---
+##
 # 02/16/2026 - Getting Started
 1. Discuss Presentation outcomes
 2. GitHub Workflow Discussion - Assignment Experience
@@ -42,7 +44,8 @@
         - Data / AI
         - QA
 ---
-
+---
+##
 # 02/23/2026 - Front-End Progress Review, Backend Setup & SRS Work Session
 ## Role-Based Project Status Review
 ### Frontend Developer (Emily)
@@ -74,7 +77,8 @@
 - Submit assignment according to directions (Carrie)
 
 ---
-
+---
+##
 # 03/02/2026
 ## Technical Review
 - Review shipping auto-calculation feature
@@ -111,3 +115,5 @@
 - Areas needing additional validation
 
 ---
+---
+##
