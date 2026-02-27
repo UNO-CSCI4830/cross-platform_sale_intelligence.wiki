@@ -169,12 +169,12 @@ Notes drafted from meeting recording and transcripts
 ---
 
 ## Agenda
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
+1. Slide revisions
+2. Terminology updates
+3. Presentation run-through
+4. Sprint clarification
+5. GitHub workflow discussion
+6. Meeting logistics
 
 ---
 
