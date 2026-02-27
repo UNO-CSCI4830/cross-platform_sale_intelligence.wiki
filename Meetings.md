@@ -280,18 +280,20 @@ Tim Engel - QA & Documentation
 **Time:** 8:00 PM 
 
 **Focus:**
-- 
-- 
-- 
-- 
-
+- Review front-end wireframe draft
+- Review backend FastAPI initialization
+- Review architecture workflow diagram
+- Finalize required input fields for MVP
+- Draft structured condition rating guidance
+- Confirm GitHub documentation structure
+- Begin outlining Software Requirements Specification (SRS) document
 ---
 Notes drafted from meeting recording and transcripts
 
 ---
 ---
 ##
-## 2/23/2026 Cross-Platform Sale Intelligence
+## 2/16/2026 Cross-Platform Sale Intelligence
 
 **Date:** 2026-02-16 
 **Time:** 8:00–8:45 PM 
@@ -327,7 +329,6 @@ Review and refine the kickoff presentation content, clarify project vision and r
 5. Documentation & grading considerations
 6. Clarification on Software Requirement Analysis assignment
  
-
 ---
 
 ## Key Discussion Notes
@@ -441,7 +442,7 @@ Lead: Sarah
 ---
 
 ### Data / AI Development Decisions
-Lead: 
+Lead: Zach & Kameela
 - Must Haves:
 	- Users manually input listing data.
 	- System will not yet auto-pull from external platforms.
