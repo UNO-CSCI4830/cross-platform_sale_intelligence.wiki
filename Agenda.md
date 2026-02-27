@@ -1,5 +1,4 @@
-Here are our weekly agendas
-# Weekly Sprint Meeting – Week 0 – Introductions 2/9/2026
+# 02/09/2026 - Introductions
 1. Introductions of teammates
 2. Presentation Overview
         - Mock presentation walkthrough
@@ -14,7 +13,7 @@ Here are our weekly agendas
 
 ---
 
-# 02/11/2026
+# 02/11/2026 - Project Kickoff Presentation Planning
 1. Recap Week 0 / pre-kickoff activities
 2. Project vision and problem overview
         - Review revisions of presentation slides
@@ -28,7 +27,7 @@ Here are our weekly agendas
 
 ---
 
-# 02/16
+# 02/16/2026 - Getting Started
 1. Discuss Presentation outcomes
 2. GitHub Workflow Discussion - Assignment Experience
 3. GitHub Branching Strategy
@@ -44,7 +43,7 @@ Here are our weekly agendas
         - QA
 ---
 
-# 02/23
+# 02/23/2026 - Front-End Progress Review, Backend Setup & SRS Work Session
 ## Role-Based Project Status Review
 ### Frontend Developer (Emily)
 - What did you complete?
