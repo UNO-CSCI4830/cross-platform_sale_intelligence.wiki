@@ -791,7 +791,7 @@ Lead: Tim
 - Internal sale notifications are excluded from the minimum viable product.
 - Priority: Low
 
-###FR12 – Manual Listing Updates
+### FR12 – Manual Listing Updates
 - The system shall allow sellers to manually update listing details, including price adjustments.
 - Changes shall be reflected immediately within the dashboard view.
 - Priority: Medium
@@ -812,7 +812,7 @@ Lead: Tim
 - Priority: Low
 
 ## Non-Functional Requirements
-###NFR1 – Security
+### NFR1 – Security
 - The system shall implement bcrypt password hashing for credential protection.
 - The system shall enforce secure authentication practices.
 - Priority: High
