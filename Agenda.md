@@ -72,3 +72,42 @@ Here are our weekly agendas
         - Make changes as needed
         - Load into Github (Carrie and Tim)
         - Submit assignment according to directions (Carrie)
+
+---
+
+#03/02/2026
+##Technical Review
+- Review shipping auto-calculation feature
+- Review backend login logic
+- Review updated architecture diagram
+- Confirm SQL database structure
+- Finalize API direction and endpoint alignment
+- Confirm SRS submission status
+
+##Role-Based Project Status Review
+###Frontend Developer - Emily
+- What was completed this week?
+- What are you working on next?
+- Are there any blockers?
+
+###Backend Developer - Aaron
+- What was completed?
+- What are the next development tasks?
+- Any blockers or integration issues?
+
+###Data/AI Team - Kameela & Zach
+- Progress on pricing model implementation
+- Data cleaning and preparation status
+- Any data dependency issues?
+
+###Software Architect - Sarah
+- Architecture updates or concerns
+- Backend–frontend integration planning
+- Any structural risks?
+
+###QA - Tim & Zach
+- Bugs identified
+- Current testing coverage
+- Areas needing additional validation
+
+---
