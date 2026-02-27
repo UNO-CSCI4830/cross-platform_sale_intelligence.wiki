@@ -70,9 +70,9 @@ Here are our weekly agendas
 
 ## Software Requirement Specification Review 
 - Review the SRS forms to be submitted through Google docs
-        - Make changes as needed
-        - Load into Github (Carrie and Tim)
-        - Submit assignment according to directions (Carrie)
+- Make changes as needed
+- Load into Github (Carrie and Tim)
+- Submit assignment according to directions (Carrie)
 
 ---
 
