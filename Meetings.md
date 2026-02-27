@@ -729,7 +729,7 @@ Lead: Tim
 	- Carrie & Tim will format into GitHub template
 	- Carrie will submit assignment
 
-### Functional Requirements
+## Functional Requirements
 ### FR1 – User Registration
 - The system shall allow sellers to register an account using email, password, and username.
 - The system shall store passwords securely using bcrypt hashing.
