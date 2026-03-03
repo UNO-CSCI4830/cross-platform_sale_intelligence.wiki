@@ -912,3 +912,191 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
+
+# 3/2/2026 - Introductions
+
+**Date:** 2026-03-02 
+**Time:** 8:00–8:30 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+**Absent:** 
+- 
+
+---
+
+## Purpose
+Review Sprint 1 technical progress, address development blockers (NPM, branch issues, backend connection), clarify database direction, and confirm next steps leading into upcoming meetings and spring break scheduling.
+
+---
+
+## Agenda
+1. Frontend progress update
+2. Backend progress update
+3. Data & AI progress update
+4. Architecture update
+5. Quality assurance update
+6. Check-in questions & backlog concerns
+7. Sprint planning & merge process discussion
+8. Spring break meeting decision
+
+---
+
+## Key Discussion Notes
+
+### Frontend Update
+- Login page UI completed (email + password fields).
+- Signup page functional but needs expanded fields:
+	- First name
+	- Last name
+	- Email
+	- Password
+	- Confirm password
+- Frontend currently not fully connected to backend.
+- Issue discovered: NPM errors caused by being on the wrong branch.
+	- Frontend must run from test branch, not main.
+- Plan to set a future date to merge test → main after login integration is complete.
+
+### Backend Update
+- Code refactored and modularized (logic removed from main file).
+- SQLite implemented for temporary local database storage.
+	- Database file added to .gitignore.
+- Login and signup logic implemented.
+- Table setup completed in SQLite.
+- Discussion on foreign keys for future relational needs.
+- Agreement: Keep backend simple for Sprint 1.
+- Goal for Sprint 1:
+	- Create test account
+	- Log in
+	- List an item
+	- Connect frontend ↔ backend ↔ database
+- Advanced features (pricing logic, condition validation) moved to Sprint 2.
+
+### Data & AI Update
+- eBay API sandbox successfully integrated.
+- Sample pricing data successfully pulled.
+- Production API key currently disabled — needs resolution.
+- Future goal:
+	- Pull live eBay production data.
+	- Store pulled item data locally.
+	- Implement price comparison feature:
+	 	- Pull 3 similar items
+	 	- Calculate average price
+	 	- Provide pricing recommendation
+- Category update needed:
+	- Current listing categories too clothing-specific.
+	- Agreed to simplify categories:
+	 	- Clothing
+	 	- Electronics
+	 	- General/Other
+
+### Software Architecture
+- Architecture lecture reviewed.
+- More time needed to digest and apply concepts.
+- Updated architecture diagram moved to next week.
+- Progress expected now that frontend/backend components are clearer.
+
+### Quality Assurance
+- NPM startup issue resolved (must run npm install before npm start).
+- Branch issue clarified.
+- No major UI/UX concerns at this time.
+- Plan to pull newest frontend updates for testing.
+
+### Check-In & Backlog Discussion
+- GitHub issues resolved.
+- Frontend integration support addressed.
+- Concern raised about unclear task assignments.
+	- Addressed via updated SRS spreadsheet in GitHub.
+	- Functional Requirements labeled by Sprint 1 and Sprint 2.
+- Team agreed labeling system is helpful.
+- Members encouraged to review sprint assignments and suggest changes if needed.
+
+### Sprint Planning
+- Current Phase: Week 3–4
+- Focus:
+	- Database setup
+	- Backend API development
+	- Frontend-backend integration
+- Sprint 1 Demo: March 31, 2026
+- Definition of Done for Sprint 1:
+	- Functional login/signup
+	- Item listing capability
+	- Database connection working
+	- Basic end-to-end functionality
+
+### Merge Strategy Discussion
+- Proposal to require a reviewer before merging into main branch.
+- Agreement to:
+	- Schedule merge during a team meeting.
+	- Conduct collaborative code review.
+	- Troubleshoot conflicts together.
+- Merge date to be determined once login integration is complete.
+
+### Spring Break Meeting Decision
+- Options discussed:
+	- Skip meeting during spring break
+	- Continue meeting to maintain progress
+- Team consensus:
+	- Continue meeting during spring break if possible.
+	- If attendance is limited, proceed with those available.
+	- Maintain development momentum before March 31 demo.
+
+---
+
+## Decisions Made
+- Keep Sprint 1 focused on core functionality only.
+- Use SQLite for temporary database solution.
+- Simplify listing categories.
+- Move advanced pricing/condition features to Sprint 2.
+- Conduct collaborative merge review before pushing to main.
+- Continue meeting during spring break (unless major conflicts arise).
+
+---
+
+## Action Items
+
+| Task | Owner | Due |
+|------|-------|------|
+| Expand signup form fields | Emily | Next meeting |
+| Connect frontend login to backend | Emily & Aaron | Next meeting |
+| Resolve eBay production API key | kameela & Zach | Next meeting |
+| Expand item categories | Emily | Next meeting |
+| Review Sprint 1 vs Sprint 2 labels in SRS | All | Before next meeting |
+| Update architecture diagram | Sarah | Next meeting |
+| Pull latest frontend for QA testing | Tim | Before next meeting |
+| Determine merge review date | All | Upcoming meeting |
+| Update Wiki with Notes and Agenda | Carrie | Next meeting |
+
+---
+
+## Next Meeting
+
+**Date:** 2026-03-09 
+**Time:** 8:00 PM 
+
+**Focus:**
+- Confirm frontend-backend integration
+- Review database functionality
+- Check API production status
+- Review architecture diagram progress
+- Prepare toward Sprint 1 completion
+
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
