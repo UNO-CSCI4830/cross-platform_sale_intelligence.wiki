@@ -6,7 +6,7 @@
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
 
-**[Watch the Meeting Recording](https://drive.google.com/file/d/1zE5lZLDmJqNJ8EysBnjgvqoiQ-dyY2C-/view?usp=drive_link)
+[Watch the Meeting Recording](https://drive.google.com/file/d/1zE5lZLDmJqNJ8EysBnjgvqoiQ-dyY2C-/view?usp=drive_link)
 ---
 
 ## Attendees
