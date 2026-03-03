@@ -1071,7 +1071,7 @@ Review Sprint 1 technical progress, address development blockers (NPM, branch is
 |------|-------|------|
 | Expand signup form fields | Emily | Next meeting |
 | Connect frontend login to backend | Emily & Aaron | Next meeting |
-| Resolve eBay production API key | kameela & Zach | Next meeting |
+| Resolve eBay production API key | Kameela & Zach | Next meeting |
 | Expand item categories | Emily | Next meeting |
 | Review Sprint 1 vs Sprint 2 labels in SRS | All | Before next meeting |
 | Update architecture diagram | Sarah | Next meeting |
