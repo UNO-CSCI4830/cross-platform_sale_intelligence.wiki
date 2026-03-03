@@ -114,6 +114,19 @@
 - Current testing coverage
 - Areas needing additional validation
 
+## Questions from Check-in
+### Help needed from someone?  (Who / what)
+- Tim to check in on how the dashboard looks
+- Anyone who can help with GitHub
+- Emily, can at the meeting for frontend integration check
+
+### Questions, Comments or Concerns
+- I'm slightly concerned for the state of our general project task list (backlog). We don't seem to really have a set task assignment other than reaching our general goal for the week?
+- Should be able to have a complete diagram by the end of the week
+- Backend foundations are solid
+
+# Project Presentation 2 (03/31/26)
+
 ---
 ---
 ##
