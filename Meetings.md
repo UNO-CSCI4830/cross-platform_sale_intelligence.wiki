@@ -7,6 +7,7 @@
 **Recorder:** Carrie Pratt 
 
 [Watch the Meeting Recording](https://drive.google.com/file/d/1zE5lZLDmJqNJ8EysBnjgvqoiQ-dyY2C-/view?usp=drive_link)
+
 ---
 
 ## Attendees
@@ -144,6 +145,9 @@ Notes drafted from meeting recording and transcripts
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1C21Ou0tvYehgxLBaKdS3SXrgQV2QxNu_/view?usp=drive_link)
+(https://drive.google.com/file/d/18aiVlepPierJDTtXIb8Z9cTEsmHy3QoU/view?usp=drive_link)
 
 ---
 
@@ -301,6 +305,8 @@ Notes drafted from meeting recording and transcripts
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/17cuowVTISSo9k3VzITm12M3S77ea0Wqe/view?usp=drive_link)
 
 ---
 
@@ -541,6 +547,8 @@ Notes drafted from meeting recording and transcripts
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1fWOPx7Naj_R-wnjzp1sWIrKYHNJcLEe1/view?usp=drive_link)
 
 ---
 
@@ -921,6 +929,8 @@ Notes drafted from meeting recording and transcripts
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1fUe2VgSdFokYZUsMvnMoFAG4dzGEzifx/view?usp=drive_link)
 
 ---
 
