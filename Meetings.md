@@ -146,8 +146,8 @@ Notes drafted from meeting recording and transcripts
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
 
-[Watch the Meeting Recording](https://drive.google.com/file/d/1C21Ou0tvYehgxLBaKdS3SXrgQV2QxNu_/view?usp=drive_link)
-(https://drive.google.com/file/d/18aiVlepPierJDTtXIb8Z9cTEsmHy3QoU/view?usp=drive_link)
+[Watch the Meeting Recording - Part 1](https://drive.google.com/file/d/1C21Ou0tvYehgxLBaKdS3SXrgQV2QxNu_/view?usp=drive_link)
+[Watch the Meeting Recording - Part 2](https://drive.google.com/file/d/18aiVlepPierJDTtXIb8Z9cTEsmHy3QoU/view?usp=drive_link)
 
 ---
 
