@@ -130,3 +130,87 @@
 ---
 ---
 ##
+# 03/02/2026
+## Technical Review
+- Frontend–Backend Integration: Confirm API communication and UI connections
+- Database Functionality: Verify account creation, login, and profile updates are correctly stored and retrieved
+- External API Connection: Test resale platform data retrieval (e.g., eBay API)
+- GitHub Status: Check branch integration, pending merges, and development environment setup
+- Development Verification: Confirm system builds and runs without major errors
+
+## Sprint 1 Requirement Verification (SRS Review)
+### Functional Requirements
+- FR1 – User Account Registration:
+        - User can create an account
+        - Data saved in database
+        - Form validation working
+- FR2 – User Login:
+        - Login with credentials
+        - Authentication verified
+        - Database connection works
+- FR4 – Connect External Resale Platforms:
+        - API connection established
+        - Data retrieval working
+- FR5 – Unified Dashboard Display:
+        - Dashboard loads user-specific data
+        - Listings or resale information displayed
+- FR11 – Sold Item Notification:
+        - System identifies sold items
+        - Notification/alert works
+- FR12 – Manual Data Refresh:
+        - User can refresh listing data manually
+- FR14 – User Profile Update:
+        - Users can edit and update account information
+
+### Non-Functional Requirements
+- NFR1 – Security:
+        - Passwords securely stored (hashing if implemented)
+        - Authentication checks functional
+- NFR2 – Performance:
+        - System loads quickly
+        - Dashboard and login respond within acceptable time
+
+## Role-Based Project Status Review
+### Frontend – Emily
+- Signup/login pages, dashboard UI, form validation
+- Frontend-backend API integration
+- Current blockers or needed support
+
+### Backend – Aaron
+- Authentication and account creation logic
+- API endpoints implementation
+- Database integration progress
+- Backend testing results
+
+### Data & Integration – Kameela and Zach
+- External resale platform API connection (production keys, testing)
+- Data collection, cleaning, and structuring
+- Pricing/recommendation system planning
+
+### Software Architecture – Sarah
+- Updated architecture diagram
+- System design alignment with SRS
+- Identification of any architectural risks
+
+### Quality Assurance – Tim and Zach
+- Completed test cases and results
+- Bug reports and validation of frontend, dashboard, and database functionality
+
+## Questions, Comments, or Concerns
+- Any incomplete Sprint 1 requirements
+- Integration or technical blockers
+- Demo risks or concerns
+- Team feedback on development progress
+
+## Additional Information and Tasks
+- Assign remaining Sprint 1 development tasks
+- Confirm GitHub task assignments and branch merges
+- Plan final testing before Sprint 1 demo
+- Confirm who will present each feature during the demo
+- Review demo flow to ensure all requirements are demonstrated
+- Confirm next meeting date and time
+
+---
+---
+##
+# 03/16/2026
