@@ -138,6 +138,8 @@
 - GitHub Status: Check branch integration, pending merges, and development environment setup
 - Development Verification: Confirm system builds and runs without major errors
 
+<img width="891" height="106" alt="image" src="https://github.com/user-attachments/assets/fe2cff90-8ddf-48e2-8ac3-951a996fd117" />
+
 ## Sprint 1 Requirement Verification (SRS Review)
 ### Functional Requirements
 - FR1 – User Account Registration:
@@ -214,4 +216,3 @@
 ---
 ##
 # 03/16/2026
-<img width="891" height="106" alt="image" src="https://github.com/user-attachments/assets/5d6d1e3d-945d-42e6-8b9a-b5eb6ff38bfe" />
