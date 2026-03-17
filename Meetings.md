@@ -1148,6 +1148,8 @@ Notes drafted from meeting recording and transcripts
 - Identify remaining tasks and next steps
 
 ---
+# Key Discussion Notes
+
 ## GitHub Updates
 - The agenda and meeting notes are posted in the GitHub Wiki.
 - Meeting videos are also uploaded for reference.
@@ -1158,13 +1160,15 @@ Notes drafted from meeting recording and transcripts
 ## Sprint 1 Requirements Review
 The team reviewed the Sprint 1 functional requirements (FR) from the SRS and discussed their current status.
 
----## Changes to Sprint Planning
+---
+## Changes to Sprint Planning
 - FR15 (Report Issue) moved into Sprint 1 since it has already been implemented.
 - FR11 moved to Sprint 2 because it requires eBay integration first.
 - FR13 (Logout) moved into Sprint 1 due to ease of implementation.
 
 ---
 ## Feature Progress
+
 ### Frontend (React)
 Emily demonstrated several updates:
 New features implemented:
@@ -1196,59 +1200,62 @@ New features implemented:
 ---
 ## Platform Integration Discussion
 The team discussed connecting marketplace platforms.
-APIs
+### APIs
 Platforms considered:
+
 Because of API limitations:
 Decision:
-•	Focus primarily on eBay integration for the project demo.
-•	Other platforms may be simulated or added later.
+- Focus primarily on eBay integration for the project demo.
+- Other platforms may be simulated or added later.
 
 ---
 ## Pricing Recommendation Feature
 Zach demonstrated work using the eBay Developer API.
 Capabilities include:
-•	Pulling live listing data
-•	Calculating average market prices
-•	Estimating potential profit
+- Pulling live listing data
+- Calculating average market prices
+- Estimating potential profit
 Example dataset:
-•	AirPods listings
-•	Sports jerseys
-•	Other sample product categories
+- AirPods listings
+- Sports jerseys
+- Other sample product categories
 For the demo:
 Decision:
 Only 1–3 example items are needed:
-•	AirPods (electronics)
-•	Clothing item (e.g., jersey or shoes)
+- AirPods (electronics)
+- Clothing item (e.g., jersey or shoes)
 This simplifies implementation while demonstrating functionality
 
 ---
 ## Database Design
 The database currently stores:
-•	Item name
-•	Category
-•	Listing price
-•	Average price
-•	Profit estimate
-•	eBay listing links
+- Item name
+- Category
+- Listing price
+- Average price
+- Profit estimate
+- eBay listing links
 Categories were expanded to:
-•	Apparel
-•	Electronics
-•	Home & Garden
-•	Collectibles
-•	Toys
-•	Handmade
-•	Other
+- Apparel
+- Electronics
+- Home & Garden
+- Collectibles
+- Toys
+- Handmade
+- Other
 
----## Security and Environment Variables
+---
+## Security and Environment Variables
 The backend uses:
-•	bcrypt encryption for passwords
-•	JWT tokens for authentication
+- bcrypt encryption for passwords
+- JWT tokens for authentication
+
 API keys and secrets are stored in a .env file.
 Important note:
-•	.env files are excluded from GitHub via .gitignore.
+- .env files are excluded from GitHub via .gitignore.
 Because everyone needs the same environment variables:
-Temporary solution
-•	Share environment variables via Google Doc
+### Temporary solution
+- Share environment variables via Google Doc
 This is not ideal security practice but acceptable for the class project.
 
 ---
@@ -1258,10 +1265,10 @@ The team discussed improving Git workflow.
 Some merges occurred without review, which caused conflicts.
 ### New Policy
 - Before merging to main:
-1.	Create a pull request
-2.	Assign reviewers
-- Conduct code review
-- Merge only after approval
+	- Create a pull request
+	- Assign reviewers
+	- Conduct code review
+	- Merge only after approval
 - Branches will be used for feature development.
 
 ---
@@ -1279,7 +1286,7 @@ Sarah reported progress on system architecture diagrams, including:
 - API key structure
 - Platform interaction flow
 - Buyer–platform–seller request flow
-- The diagram will be digitized and shared with the team.
+The diagram will be digitized and shared with the team.
 
 ---
 ## Next Steps
