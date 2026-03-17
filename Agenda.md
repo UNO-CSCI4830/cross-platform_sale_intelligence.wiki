@@ -215,7 +215,7 @@
 ---
 ---
 ##
-# 03/16/2026
+# 03/16/2026 - Sprint 1 tasks updates
 ##Technological Review
 - Quick review of updates posted to the GitHub Wiki
 - Confirm everyone has pulled the latest repository changes
@@ -271,7 +271,7 @@
 - Confirm example dataset items:
         - AirPods
         - Clothing item (jersey/shoes)
-•	Verify average price and profit calculation logic
+- Verify average price and profit calculation logic
 
 ## Database and Data Flow Review
 ### Confirm database structure supports current features.
