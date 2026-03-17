@@ -216,3 +216,114 @@
 ---
 ##
 # 03/16/2026
+##Technological Review
+•	Quick review of updates posted to the GitHub Wiki
+•	Confirm everyone has pulled the latest repository changes
+•	Brief updates from each team member on work completed since March 9
+
+### Sprint 1 Requirement Status Check
+## Review the remaining Sprint 1 functional requirements and confirm current status.
+## Focus areas:
+•	FR1 - User Account Registration
+o	Progress on validation and error handling
+•	FR2 - User Login
+o	Verify frontend–backend connection
+•	FR3 - Security
+o	Confirm bcrypt password hashing and JWT authentication
+•	FR4 - Connect External Resale Platforms
+o	Where at
+•	FR5 - Unified Dashboard Display
+o	Completed baseline
+•	FR7 - Pricing Recommendation
+o	Where at
+•	FR12 - Manual Data Refresh
+o	Check functionality and testing
+•	FR13 - Logout
+o	Confirm frontend and backend behavior
+•	FR14 - User Profile Update
+o	Completed
+•	FR15 - Report an Issue
+o	Implemented (Google Form integration)
+•	NFR1 - Security
+o	Where at
+•	NFR2 - Performance
+o	Where at
+•	NFR4 - Usability
+o	Where at
+
+##Determine which requirements are:
+•	Completed/Closed
+•	In progress
+
+##Frontend–Backend Integration
+Discuss and test system integration.
+Topics:
+•	Connecting React frontend to FastAPI backend
+•	Fixing URL mismatch in platform connection endpoint
+•	Testing login and registration using real API endpoints
+•	Ensuring token authentication works across the system
+
+eBay API Integration and Pricing Feature
+Progress update on marketplace data integration.
+Topics:
+•	Current status of eBay API connection
+•	Testing data retrieval from eBay listings
+•	Confirm example dataset items:
+o	AirPods
+o	Clothing item (jersey/shoes)
+•	Verify average price and profit calculation logic
+
+Database and Data Flow Review
+Confirm database structure supports current features.
+Topics:
+•	Verify stored fields:
+o	Item name
+o	Category
+o	Listing price
+o	Average price
+o	Profit estimate
+o	eBay listing links
+•	Test listing data flow from API → database → dashboard.
+
+Git Workflow Check
+Ensure the team is following the updated workflow.
+Topics:
+•	Review active feature branches
+•	Confirm use of pull requests
+•	Assign reviewers for pending PRs
+•	Merge approved updates into main branch
+
+System Testing
+Run basic tests of the integrated system.
+Test scenarios:
+•	Register a new user
+•	Log in to the system
+•	View dashboard listings
+•	Test listing sorting and image upload
+•	Test bug reporting form
+•	Verify logout functionality
+
+Architecture Diagram Update
+Update on the system architecture diagram, including:
+•	API key structure
+•	Platform interaction flow
+•	Buyer–platform–seller data flow
+Discuss where the diagram will be stored in the project documentation.
+
+Sprint 1 Presentation Preparation - waiting for information
+Discuss preparation for the March 31 Sprint Review.
+Topics:
+•	What features will be demonstrated
+•	Demo workflow
+•	Who will present each section
+•	Identify any missing functionality needed for demo
+
+Action Items and Next Steps
+Assign responsibilities for the upcoming week.
+Possible tasks:
+•	Finalize registration validation
+•	Complete API integration testing
+•	Fix endpoint URL mismatch
+•	Merge remaining pull requests
+•	Test pricing recommendation calculations
+
