@@ -216,7 +216,7 @@
 ---
 ##
 # 03/16/2026 - Sprint 1 tasks updates
-##Technological Review
+## Technological Review
 - Quick review of updates posted to the GitHub Wiki
 - Confirm everyone has pulled the latest repository changes
 - Brief updates from each team member on work completed since March 9
@@ -228,8 +228,6 @@
         - Progress on validation and error handling
 - FR2 - User Login
         - Verify frontend–backend connection
-- FR3 - Security
-        - Confirm bcrypt password hashing and JWT authentication
 - FR4 - Connect External Resale Platforms
         - Where at
 - FR5 - Unified Dashboard Display
