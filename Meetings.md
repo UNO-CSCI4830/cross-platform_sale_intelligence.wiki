@@ -1111,3 +1111,189 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
+
+# 3/9/2026 - 
+
+**Date:** 2026-03-09 
+**Time:** 8:00–9:40 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording]()
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+##Absent:
+- 
+
+---
+
+## Purpose
+- Review GitHub updates and meeting notes
+- Review Sprint 1 requirements from the SRS
+- Discuss current development progress
+- Review backend and frontend integration
+- Discuss API integrations and platform connections
+- Review Git workflow and merging strategy
+- Identify remaining tasks and next steps
+
+---
+## GitHub Updates
+- The agenda and meeting notes are posted in the GitHub Wiki.
+- Meeting videos are also uploaded for reference.
+- Team members should review updates before meetings.
+- The React testing branch currently contains several updates.
+
+---
+## Sprint 1 Requirements Review
+The team reviewed the Sprint 1 functional requirements (FR) from the SRS and discussed their current status.
+
+---## Changes to Sprint Planning
+- FR15 (Report Issue) moved into Sprint 1 since it has already been implemented.
+- FR11 moved to Sprint 2 because it requires eBay integration first.
+- FR13 (Logout) moved into Sprint 1 due to ease of implementation.
+
+---
+## Feature Progress
+### Frontend (React)
+Emily demonstrated several updates:
+New features implemented:
+- Dummy login credentials for frontend testing
+- Updated login and registration forms
+- Added image upload for listings
+- Updated listing categories
+- Added shipping weight estimation
+- Added logout functionality
+- Connected Report a Bug button to Google Form
+- Sorting functionality for listings
+
+### The interface currently allows:
+- Logging in using dummy credentials
+- Viewing and sorting listings
+- Adding listing details including images and shipping weight
+
+## Backend (FastAPI)
+### Backend progress includes:
+- User authentication endpoints
+- Token-based login system
+- Password encryption
+- API endpoints for account creation and login
+- Platform connection endpoint
+### Backend testing currently works through:
+- FastAPI testing interface
+- Terminal execution
+
+---
+## Platform Integration Discussion
+The team discussed connecting marketplace platforms.
+APIs
+Platforms considered:
+Because of API limitations:
+Decision:
+•	Focus primarily on eBay integration for the project demo.
+•	Other platforms may be simulated or added later.
+
+---
+## Pricing Recommendation Feature
+Zach demonstrated work using the eBay Developer API.
+Capabilities include:
+•	Pulling live listing data
+•	Calculating average market prices
+•	Estimating potential profit
+Example dataset:
+•	AirPods listings
+•	Sports jerseys
+•	Other sample product categories
+For the demo:
+Decision:
+Only 1–3 example items are needed:
+•	AirPods (electronics)
+•	Clothing item (e.g., jersey or shoes)
+This simplifies implementation while demonstrating functionality
+
+---
+## Database Design
+The database currently stores:
+•	Item name
+•	Category
+•	Listing price
+•	Average price
+•	Profit estimate
+•	eBay listing links
+Categories were expanded to:
+•	Apparel
+•	Electronics
+•	Home & Garden
+•	Collectibles
+•	Toys
+•	Handmade
+•	Other
+
+---## Security and Environment Variables
+The backend uses:
+•	bcrypt encryption for passwords
+•	JWT tokens for authentication
+API keys and secrets are stored in a .env file.
+Important note:
+•	.env files are excluded from GitHub via .gitignore.
+Because everyone needs the same environment variables:
+Temporary solution
+•	Share environment variables via Google Doc
+This is not ideal security practice but acceptable for the class project.
+
+---
+## Git Workflow Discussion
+The team discussed improving Git workflow.
+### Current Issue
+Some merges occurred without review, which caused conflicts.
+### New Policy
+- Before merging to main:
+1.	Create a pull request
+2.	Assign reviewers
+- Conduct code review
+- Merge only after approval
+- Branches will be used for feature development.
+
+---
+## Remaining Work for Sprint 1
+Tasks still needing completion:
+- Finalize user registration validation
+- Finish security implementation
+- Connect frontend login to backend API
+- Resolve URL mismatch in platform connection endpoint
+- Test merged codebase functionality
+
+---
+## Additional Project Work
+Sarah reported progress on system architecture diagrams, including:
+- API key structure
+- Platform interaction flow
+- Buyer–platform–seller request flow
+- The diagram will be digitized and shared with the team.
+
+---
+## Next Steps
+Team members will:
+- Continue development in feature branches
+- Submit pull requests for review
+- Complete remaining Sprint 1 requirements
+- Test frontend–backend integration
+- Finalize example dataset for pricing recommendations
+- Share environment variables via Google Doc
+
+---
+## Next Meeting
+The team will reconvene to:
+- Review merged code
+- Test integrated system
+- Prepare for the Sprint 1 presentation on March 31
