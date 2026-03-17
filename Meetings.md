@@ -1251,6 +1251,7 @@ The database currently stores:
 - Average price
 - Profit estimate
 - eBay listing links
+
 Categories were expanded to:
 - Apparel
 - Electronics
