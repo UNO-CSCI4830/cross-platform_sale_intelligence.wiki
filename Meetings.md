@@ -1133,7 +1133,7 @@ Notes drafted from meeting recording and transcripts
 - Carrie Pratt 
 - Emily Pratt 
 
-##Absent:
+## Absent:
 - 
 
 ---
@@ -1159,6 +1159,15 @@ Notes drafted from meeting recording and transcripts
 ---
 ## Sprint 1 Requirements Review
 The team reviewed the Sprint 1 functional requirements (FR) from the SRS and discussed their current status.
+| Requirement | Description | Status|
+|------|-------|------|
+| FR1 | User Registration | ~50% complete |
+| FR2 | User Login | Mostly complete |
+| FR3 | Security / Password Storage | Nearly complete (bcrypt + encrypted tokens) |
+| FR5 | Unified Dashboard Display | Completed baseline |
+| FR12 | Manual Data Refresh | Mostly implemented |
+| FR14| User Profile Update | Completed |
+| FR15 | Report Issue | Implemented (Google Form integration) |
 
 ---
 ## Changes to Sprint Planning
@@ -1202,6 +1211,13 @@ New features implemented:
 The team discussed connecting marketplace platforms.
 ### APIs
 Platforms considered:
+| Platform | Status |
+|------|-------|
+| eBay | API available – primary integration |
+| Depop | OAuth possible |
+| Facebook Marketplace | Graph API available |
+| Mercari | No public API |
+| Poshmark | No public API |
 
 Because of API limitations:
 Decision:
