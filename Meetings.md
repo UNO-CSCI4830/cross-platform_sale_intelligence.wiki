@@ -1333,7 +1333,7 @@ Notes drafted from meeting recording and transcripts
 # 3/16/2026 - SRS Work Session Results
 
 **Date:** 2026-03-16 
-**Time:** 8:00–9:?? PM 
+**Time:** 8:00–8:45 PM 
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
