@@ -1303,7 +1303,7 @@ Sarah reported progress on system architecture diagrams, including:
 - API key structure
 - Platform interaction flow
 - Buyer–platform–seller request flow
-The diagram will be digitized and shared with the team.
+- The diagram will be digitized and shared with the team.
 
 ---
 ## Next Steps
@@ -1356,3 +1356,130 @@ Notes drafted from meeting recording and transcripts
 ---
 
 ## Purpose
+The purpose of this meeting was to review Sprint progress, evaluate Functional Requirements (FRs) and Software Requirements Specification (SRS) items, identify remaining tasks, and plan next steps, especially focusing on frontend and backend integration
+
+---
+## Agenda
+- Review GitHub updates and current progress
+- Go through FRs and SRS items for completion status
+- Identify outstanding issues and blockers
+- Discuss integration of frontend and backend
+- Review technical decisions (API usage, caching, database, Docker)
+- Plan next steps and timeline toward presentation
+
+---
+## Key Discussion Notes
+###Sprint Review Discussion (FRs & SRS)
+- FR1 - User Account Registration
+	- Backend functionality works
+	- Can create accounts via FastAPI docs
+	- Not connected to frontend
+Decision: Keep open until integration is complete
+
+- FR2 - User Login
+	- Backend + frontend logic mostly complete
+	- Cannot fully test without integration
+Decision: Mark as “done for now,” revisit if issues appear
+
+- FR4 - Connect External Resale Platforms
+	- Logic appears complete
+	- Needs testing
+Status: Likely done
+
+- FR7 - Price Recommendation
+	- Uses average listing prices (e.g., AirPods ≈ $100)
+	- Suggests 15% above average price
+	- Includes shipping estimates (USPS)
+Status: Done
+
+- FR12 - Listing Synchronization
+	- Not complete
+	- Concern about API request limits
+Decision:
+	- Cache listings
+	- Refresh every 5 minutes
+	- Reduce API calls
+
+- FR13 - Logout System
+	- Two approaches discussed:
+	- Delete JSON Web Token (JWT)
+	- Store logout timestamp
+Decision:
+	- Use simpler option (delete token)
+
+- FR14 - User Profile Update
+	- Backend complete
+	- Frontend button missing
+Action: Add button after login
+
+- FR15 - Report Issue
+	- Confirmed working
+Status: Done
+
+- NFR1 - Security
+	- Encryption implemented
+	- Token-based logout
+Status: Done
+
+- NFR2 - Performance
+	- No issues yet
+	- Needs full system testing
+Status: Open
+
+- NFR4 - Usability
+	- No concerns
+Status: Done
+
+## Major Development Focus
+- Frontend + Backend Integration = main priority
+- Plan:
+	- Assign integration task
+	- Target: midweek progress (Wednesday)
+	- Team testing after connection
+
+## Deployment & Testing Discussion
+- Options:
+	- Local setup (frontend + backend separately)
+	- Docker containers for consistency
+	- Possible use of a Virtual Machine (VM)
+- Considerations:
+	- Avoid complex setup for all members
+	- Possibly use JSON/SQLite instead of PostgreSQL
+
+## eBay Integration
+- Use OAuth to connect user accounts
+- Pull listings via API
+- Plan to:
+	- Create dummy eBay account
+	- Add test listings
+	- Use safe testing methods (e.g., zero inventory or labeled test items)
+
+## Project Status Summary
+- ~4 features still incomplete
+- ~2 features nearly complete
+- Overall: Project is close to completion
+
+## Timeline & Presentation
+- 2 meetings remaining before presentation
+- Discussion of:
+	- Live vs recorded presentation
+- Possible plan to record ahead of time
+
+## Architecture Discussion
+- Based on platforms like eBay and Shopify
+### Structure:
+- Frontend
+- Backend:
+	- Pricing recommendation
+	- Platform connection (APIs)
+	- User services (database)
+	- Feedback system
+### Design Patterns:
+- Adapter Pattern → API integration
+- Factory Pattern → object creation
+
+## Key Takeaways
+- Integration is the biggest remaining task
+- Backend functionality mostly complete
+- API efficiency handled with caching
+- Team is on track for presentation
