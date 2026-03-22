@@ -1369,67 +1369,67 @@ The purpose of this meeting was to review Sprint progress, evaluate Functional R
 
 ---
 ## Key Discussion Notes
-###Sprint Review Discussion (FRs & SRS)
+### Sprint Review Discussion (FRs & SRS)
 - FR1 - User Account Registration
 	- Backend functionality works
 	- Can create accounts via FastAPI docs
 	- Not connected to frontend
-Decision: Keep open until integration is complete
+	 	- Decision: Keep open until integration is complete
 
 - FR2 - User Login
 	- Backend + frontend logic mostly complete
 	- Cannot fully test without integration
-Decision: Mark as “done for now,” revisit if issues appear
+	 	- Decision: Mark as “done for now,” revisit if issues appear
 
 - FR4 - Connect External Resale Platforms
 	- Logic appears complete
 	- Needs testing
-Status: Likely done
+	 	- Status: Likely done
 
 - FR7 - Price Recommendation
 	- Uses average listing prices (e.g., AirPods ≈ $100)
 	- Suggests 15% above average price
 	- Includes shipping estimates (USPS)
-Status: Done
+	 	- Status: Done
 
 - FR12 - Listing Synchronization
 	- Not complete
 	- Concern about API request limits
-Decision:
-	- Cache listings
-	- Refresh every 5 minutes
-	- Reduce API calls
+	 	- Decision:
+		 	- Cache listings
+	 	 	- Refresh every 5 minutes
+	 	 	- Reduce API calls
 
 - FR13 - Logout System
 	- Two approaches discussed:
 	- Delete JSON Web Token (JWT)
 	- Store logout timestamp
-Decision:
-	- Use simpler option (delete token)
+	 	- Decision: Use simpler option (delete token)
 
 - FR14 - User Profile Update
 	- Backend complete
 	- Frontend button missing
-Action: Add button after login
+	 	- Action: Add button after login
 
 - FR15 - Report Issue
 	- Confirmed working
-Status: Done
+	 	- Status: Done
 
 - NFR1 - Security
 	- Encryption implemented
 	- Token-based logout
-Status: Done
+	 	- Status: Done
 
 - NFR2 - Performance
 	- No issues yet
 	- Needs full system testing
-Status: Open
+	 	- Status: Open
 
 - NFR4 - Usability
 	- No concerns
-Status: Done
+	 	- Status: Done
 
+---
 ## Major Development Focus
 - Frontend + Backend Integration = main priority
 - Plan:
@@ -1437,6 +1437,7 @@ Status: Done
 	- Target: midweek progress (Wednesday)
 	- Team testing after connection
 
+---
 ## Deployment & Testing Discussion
 - Options:
 	- Local setup (frontend + backend separately)
@@ -1446,6 +1447,7 @@ Status: Done
 	- Avoid complex setup for all members
 	- Possibly use JSON/SQLite instead of PostgreSQL
 
+---
 ## eBay Integration
 - Use OAuth to connect user accounts
 - Pull listings via API
@@ -1454,17 +1456,20 @@ Status: Done
 	- Add test listings
 	- Use safe testing methods (e.g., zero inventory or labeled test items)
 
+---
 ## Project Status Summary
 - ~4 features still incomplete
 - ~2 features nearly complete
 - Overall: Project is close to completion
 
+---
 ## Timeline & Presentation
 - 2 meetings remaining before presentation
 - Discussion of:
 	- Live vs recorded presentation
 - Possible plan to record ahead of time
 
+---
 ## Architecture Discussion
 - Based on platforms like eBay and Shopify
 ### Structure:
@@ -1478,6 +1483,7 @@ Status: Done
 - Adapter Pattern → API integration
 - Factory Pattern → object creation
 
+---
 ## Key Takeaways
 - Integration is the biggest remaining task
 - Backend functionality mostly complete
