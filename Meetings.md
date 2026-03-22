@@ -1321,3 +1321,38 @@ The team will reconvene to:
 - Review merged code
 - Test integrated system
 - Prepare for the Sprint 1 presentation on March 31
+
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
+
+# 3/16/2026 - SRS Work Session Results
+
+**Date:** 2026-03-16 
+**Time:** 8:00–9:?? PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1-yJFDdW6cwedDJCaY06ytgwEiRylr6Kx/view?usp=drive_link)
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+- Kameela Lawbaugh   
+
+---
+
+## Purpose
