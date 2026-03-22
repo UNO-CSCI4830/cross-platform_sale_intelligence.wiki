@@ -328,4 +328,69 @@
 ---
 ---
 ##
-# 03/23/2026
+# 03/23/2026 - Sprint 1 tasks updates
+## Technological Review
+- Confirm GitHub repository is up to date (pull latest changes) 
+- Quick team check-in: progress since March 16 
+- Review any blockers or urgent issues 
+
+## Sprint 1 Requirement Status Check
+### Review and confirm status of remaining items:
+- FR1 – Registration: validation & error handling progress 
+- FR12 – Data Refresh: testing + caching approach 
+- FR13 – Logout: token handling confirmation 
+- NFR2 – Performance: status check 
+        - Goal: Identify status
+
+## Frontend–Backend Integration
+- Status of React ↔ FastAPI connection 
+- Fix endpoint/URL mismatches 
+- Test login & registration via API 
+- Verify authentication across system 
+
+## eBay API & Pricing Feature
+- eBay API connection progress 
+- Test listing retrieval (AirPods, clothing items) 
+- Verify: 
+        - Average price calculations 
+        - Profit estimation logic 
+
+## Database & Data Flow Check
+- Confirm required fields are stored correctly 
+- Test full flow: API → database → dashboard 
+- Ensure listing data displays correctly 
+
+## Git Workflow Review
+- Check active branches 
+- Assign PR reviewers 
+- Merge approved changes into main 
+
+## System Testing
+### Run key test scenarios:
+- User registration & login 
+- Dashboard functionality 
+- Listing features (sorting, images) 
+- Bug report form 
+- Logout 
+
+## Architecture Diagram Update
+- Finalize system flow (API, data movement) 
+- Decide where diagram will be stored 
+
+## Sprint 1 Presentation Prep
+- Confirm demo features 
+- Outline demo flow 
+- Identify any missing pieces 
+
+## Action Items & Next Steps
+### Assign tasks for the week:
+- Finalize integration 
+- Complete API testing 
+- Fix endpoint issues 
+- Merge PRs 
+- Final system testing
+
+---
+---
+##
+# 03/30/2026
