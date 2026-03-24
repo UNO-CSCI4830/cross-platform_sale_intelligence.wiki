@@ -393,4 +393,47 @@
 ---
 ---
 ##
-# 03/30/2026
+# 03/30/2026 - Prototype Run and Recording
+## Purpose
+To finalize Sprint 1 tasks, ensure the prototype is fully functional (including performance), and record the project demonstration for submission.
+
+## Agenda
+### Sprint 1 Task Completion Check 
+- Review status of remaining items: 
+        - FR12 – Data Refresh 
+        - Token integration for logout 
+        - Backend-to-frontend connections 
+- Confirm all requirements are completed or demo-ready 
+
+### System Integration, Testing & Performance (NFR2) 
+- Test full system functionality (frontend, backend, database) 
+- Identify and fix any bugs or errors 
+- Evaluate NFR2 – Performance: 
+        - Dashboard load time 
+        - System responsiveness 
+        - Backend pricing recommendations connected to frontend 
+- Verify all features meet demo expectations 
+
+## eBay Integration Update 
+- Confirm developer account setup and credentials 
+- Test API functionality (sandbox or live) 
+- Address any remaining issues 
+
+## Prototype Final Review 
+- Walk through full prototype as a team 
+- Ensure all core features work smoothly 
+- Make final adjustments before recording 
+
+## Presentation Recording 
+- Assign speaking roles 
+- Record the demo presentation 
+- Review recording for clarity and completeness 
+
+## Submission Plan 
+- Confirm submission requirements and deadline (March 30–31) 
+- Assign responsibility for final upload 
+
+## Expected Outcomes
+- Fully functional prototype (including performance requirements) 
+- Completed Sprint 1 requirements 
+- Recorded and ready-to-submit presentation
