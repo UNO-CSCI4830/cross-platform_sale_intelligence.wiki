@@ -1497,4 +1497,123 @@ Notes drafted from meeting recording and transcripts
 ---
 ##
 
-# 3/23/2026 - ???
+# 3/23/2026 - Finalizing SRS before Presentation
+
+**Date:** 2026-03-23 
+**Time:** 8:00–8:15 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1DABTvMV1blNImkvwSZITNxFvXY2hTrQc/view?usp=sharing)
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+-  
+
+---
+
+## Purpose
+The purpose of this meeting was to review progress on Sprint 1 and ensure the team is on track to complete a working prototype before the upcoming presentation deadline.
+
+## Agenda
+- Review eBay integration progress 
+- Review Sprint 1 functional requirements (SRS) 
+- Discuss remaining tasks and deadlines 
+- Plan for prototype and presentation
+
+----
+## Key Discussion Notes
+### eBay Integration Discussion
+- Team discussed setting up eBay developer accounts and required credentials: 
+	- App ID (Client ID) 
+	- Cert ID (Client Secret) 
+	- Dev ID 
+- Confirmed need to: 
+	- Register the app to receive tokens 
+	- Set up callback/redirect URLs 
+- Credentials were added to the shared document for team use 
+- Some confusion clarified around sandbox vs real accounts 
+	- Status: In progress
+
+---
+## Sprint 1 Requirements Review
+### FR1 - User Registration
+- Successfully tested with frontend and backend 
+- Data correctly stored in database 
+- Login functionality assumed working 
+	- Status: Completed (Closed)
+
+---
+### FR12 - Data Refresh
+- Not yet implemented 
+- Will include caching and maintaining listing consistency 
+	- Status: In Progress
+
+### FR13 - Logout
+- Logout button works (returns to sign-in page) 
+- Still needs token integration 
+	- Status: In Progress (functional for demo)
+
+### NFR2 - Performance
+- Dashboard loads quickly 
+- Backend pricing recommendations exist but not connected to frontend 
+	- Status: To Be Completed Next Week
+
+---
+## System Progress Updates
+- Frontend and backend integration ongoing 
+- Database flow and GitHub workflow discussed 
+- Some team members catching up after Spring Break 
+
+---
+## Prototype & Presentation Planning
+- Deadline: March 30-31 
+- Requirement: Working prototype demonstration 
+- Team decision: 
+	- Record presentation during next meeting (preferred) 
+	- Submit recorded demo instead of live presentation 
+
+---
+## Tasks Before Next Meeting
+- Complete remaining Sprint 1 items: 
+	- Data refresh (FR12) 
+	- Token integration for logout 
+- Connect backend features to frontend 
+- Continue testing and debugging 
+- Ensure prototype is functional for recording 
+
+---
+## Communication Notes
+- Team prefers group chat for updates over GitHub 
+- GitHub is still used for version control, but not checked frequently 
+
+---
+## Next Steps
+- Finalize working prototype 
+- Prepare for recording demo 
+- Continue integration and testing 
+
+---
+## Key Takeaways
+- Meeting concluded with confirmation that all members understand next steps 
+- Next meeting test run prototype and record for grade
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
+
+# 3/30/2026 - ???
