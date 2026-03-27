@@ -116,9 +116,16 @@ Follow these steps to complete the team formation process:
 | Buyers | Accurate condition labeling, fair pricing, improved listing accuracy (FR8, FR15, NFR1, NFR3) |
 | Development Team | Clear requirements, testable features, performance targets, security standards (FR1, FR15, NFR1, NFR3, NFR5) |
 | Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5) |
+---
+
+## Completed SRS
+- [x] FR1 – User Account Registration
+- [ ] FR2 – User Login
+- [ ] FR3 – Dashboard View
+---
 
 ## Functional Requirements
-| FR1 | User Account Registration~~ ✅ |
+| FR1 | User Account Registration |
 |------|-------|
 | Goal | The goal of this requirement is to allow users to create a secure account. |
 | Stakeholders | Individual Sellers, Small Resale Business Owners, Development Team |
