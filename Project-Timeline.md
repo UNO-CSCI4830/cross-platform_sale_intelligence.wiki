@@ -118,12 +118,12 @@ Emily Pratt
 | Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5) |
 
 ## Functional Requirements
-| FR1.  User Account Registration |
+| FR1. | User Account Registration |
 |------|-------|
-| Goal: The goal of this requirement is to allow users to create a secure account. |
-| Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team |
-| The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation. |
-| Origin: This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data. |
+| Goal: | The goal of this requirement is to allow users to create a secure account. |
+| Stakeholders: | Individual Sellers, Small Resale Business Owners, Development Team |
+|  | The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation. |
+| Origin: | This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data. |
 | Version: | 1.0 |
 | Date: | 02/23/2026 | 
 | Priority: | High |
