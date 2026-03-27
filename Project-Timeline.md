@@ -1,20 +1,25 @@
-Team Project | Group Formation | Due Feb 5
-Task/Requirements
+# Team Project | Group Formation | Due Feb 5
+## Task/Requirements
 Follow these steps to complete the team formation process:
-Review the Selected Projects
-Go to the Canvas “[List of Selected Projects| Spring 2026](https://unomaha.instructure.com/courses/97120/discussion_topics/1240017)” discussion board to see the list of selected proposals. Read through them to decide which project you’d like to join.
-Join or Start a Discussion
-If your proposal was selected, start a discussion thread to recruit teammates. If you’re looking to join a team, comment on the project you’re interested in and introduce yourself.
-Form a Team
-Coordinate with other students via the discussion board or external platforms (email, messaging apps, etc.) to form a team. Each team must have 5 to 7 members, including the team leader.
-Choose a Team Leader
-The student whose proposal was selected is encouraged to lead the team, but can nominate another member. Make sure your team agrees on a leader early in the process.
-Confirm Your Team and Project
-As a team, discuss and finalize your project idea. You may modify or expand on the original proposal, but it must stay aligned with the core concept.
-Submit Team Roster and Project Summary
-Submit a PDF or DOCX document through this Canvas assignment that includes:
-The final team list with names, emails, and the leader
-A one-paragraph summary of your confirmed or updated project idea
+- Review the Selected Projects
+      - Go to the Canvas “[List of Selected Projects| Spring 2026](https://unomaha.instructure.com/courses/97120/discussion_topics/1240017)” discussion board to see the list of selected proposals. Read through them to decide which project you’d like to join.
+
+- Join or Start a Discussion
+      - If your proposal was selected, start a discussion thread to recruit teammates. If you’re looking to join a team, comment on the project you’re interested in and introduce yourself.
+
+- Form a Team
+      - Coordinate with other students via the discussion board or external platforms (email, messaging apps, etc.) to form a team. Each team must have 5 to 7 members, including the team leader.
+
+- Choose a Team Leader
+      - The student whose proposal was selected is encouraged to lead the team, but can nominate another member. Make sure your team agrees on a leader early in the process.
+
+- Confirm Your Team and Project
+      - As a team, discuss and finalize your project idea. You may modify or expand on the original proposal, but it must stay aligned with the core concept.
+
+- Submit Team Roster and Project Summary
+      - Submit a PDF or DOCX document through this Canvas assignment that includes:
+      - The final team list with names, emails, and the leader
+      - A one-paragraph summary of your confirmed or updated project idea
 
 ---
 
