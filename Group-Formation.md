@@ -1,15 +1,15 @@
 # Cross-Platform Resale Software Proposal
-1. Context
+## Context
 Online resale is now a real way for people to earn money and shop sustainably through platforms like Poshmark, Depop, Mercari, and eBay. Many sellers use more than one platform, for some resale is a main source of income. Even though resale has grown, the tools that support it have not kept up. Sellers still rely on memory and guesswork to manage listings, prices, and relisting. There is also little help for judging item condition correctly. This project exists because resale now functions like a real business, but the software support is still limited.
-2. Problem
+## Problem
 One major problem is fragmentation. Sellers who use multiple platforms must manage each one separately. There is no single place to view all listings together. This makes tracking performance slow and confusing. Another problem is pricing uncertainty. Platforms give little guidance on how much items should cost or how long they should take to sell, which leads to items being overpriced or underpriced.
 A second major problem is incorrect condition labeling. Items are often listed under the wrong condition category. This affects pricing, buyer trust, and seller profit. Buyers may receive items worse than expected, and sellers may lose money on good items. Current platforms do not provide tools to help sellers judge conditions more accurately.
-3. Solution
+## Solution
 The proposed solution is a Cross-Platform Resale Intelligence Platform. The software brings all listings into one dashboard, so users can view items from different platforms in one place. This makes resale easier to manage and understand.
 The system also provides pricing guidance and suggests condition categories based on past sales data, photos, and item features. It does not force changes; it only gives support. This helps sellers make better decisions and improves listing quality. The project is feasible because it can be built in stages, starting with basic analytics and expanding later.
-4. Audience
+## Audience
 The main users are online resellers, including casual sellers and small resale businesses. The software is simple to use and does not require technical knowledge. Buyers benefit indirectly through fairer pricing and more accurate listings.
-5. Technology Stack
+## Technology Stack
 The software will be built as a web application using React and Python with FastAPI. PostgreSQL will store data, and Pandas, NumPy, and Scikit-learn will support analytics. Git will manage version control, and the system will be hosted on AWS or Google Cloud.
 
 
