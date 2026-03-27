@@ -23,20 +23,20 @@ Follow these steps to complete the team formation process:
 
 ---
 
-Team Project | Kickoff Presentation | Due Feb 12 | 6-8 p.m.
-Task/Requirements 
-Presentation Length: 10–14 minutes
-Participation: All team members must participate and introduce themselves before presenting their part
-Presentation Content:
-Use a slide-based format (e.g., PowerPoint, Google Slides)
-Share your team’s vision for the project
-Talk about the requirements/functionalities that your group will implement 
-Provide a weekly timeline for the project’s development
-Identify the platform(s) your project will run on (e.g., Android, iOS, Web, Windows)
-Provide details about the technological use (programming language, database, AI, etc.)
-Clearly define the roles and responsibilities of each team member
-Include visuals, concise bullet points, or diagrams where possible
-If submitting a recorded video, upload both the video and your slides to this discussion.
+# Team Project | Kickoff Presentation | Due Feb 12 | 6-8 p.m.
+## Task/Requirements 
+- Presentation Length: 10–14 minutes
+- Participation: All team members must participate and introduce themselves before presenting their part
+- Presentation Content:
+      - Use a slide-based format (e.g., PowerPoint, Google Slides)
+      - Share your team’s vision for the project
+      - Talk about the requirements/functionalities that your group will implement 
+      - Provide a weekly timeline for the project’s development
+      - Identify the platform(s) your project will run on (e.g., Android, iOS, Web, Windows)
+      - Provide details about the technological use (programming language, database, AI, etc.)
+      - Clearly define the roles and responsibilities of each team member
+      - Include visuals, concise bullet points, or diagrams where possible
+- If submitting a recorded video, upload both the video and your slides to this discussion.
 
 ---
 
