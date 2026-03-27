@@ -103,11 +103,31 @@ Sarah Nakamura
 Carrie Pratt
 Emily Pratt
 
-Meetings date | Participants
--- | --
-2/16/2026 | Tim, Aaron, Kameela, Sarah, Carrie, Emily, Zach was ill but participated through recording
-2/23/2026 | Tim, Aaron, Kameela, Zach, Sarah, Carrie, Emily
+| Meetings date | Participants |
+|------|-------|
+| 2/16/2026 | Tim, Aaron, Kameela, Sarah, Carrie, Emily, Zach was ill but participated through recording |
+| 2/23/2026 | Tim, Aaron, Kameela, Zach, Sarah, Carrie, Emily | 
 
+
+|Stakeholders | Requirements|
+|------|-------|
+|Individual Sellers | Secure account access, pricing suggestions, condition guidance, dashboard view, performance tracking (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR8, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3, NFR4)|
+|Small Resale Business Owners | Multi-platform dashboard, analytics, sales history, performance metrics, notifications (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3)|
+|Buyers | Accurate condition labeling, fair pricing, improved listing accuracy (FR8, FR15, NFR1, NFR3)|
+|Development Team | Clear requirements, testable features, performance targets, security standards (FR1, FR15, NFR1, NFR3, NFR5)|
+|Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5)|
+
+## Functional Requirements
+|FR1.  User Account Registration|
+|Goal: The goal of this requirement is to allow users to create a secure account.|
+|Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team|
+|The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation.|
+|Origin: This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data.|
+|Version: 1.0 | Date: 02/23/2026 | Priority: High|
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 ---
 
