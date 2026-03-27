@@ -92,7 +92,28 @@ Follow these steps to complete the team formation process:
 ---
 
 # Assignment 2: Software Requirements Specification
-dsffd
+Team: Project 4
+Project Title: Cross-Platform Resale Intelligence
+Members: 
+Tim Anglen
+Aaron Hoover
+Kameela Lawbaugh
+Zach Logan
+Sarah Nakamura
+Carrie Pratt
+Emily Pratt
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c14eebca-7fff-dd21-8026-eac980c822a9"><div dir="ltr" style="margin-left:30.35pt;" align="left">
+Meetings date | Participants
+-- | --
+2/16/2026 | Tim, Aaron, Kameela, Sarah, Carrie, Emily, Zach was ill but participated through recording
+2/23/2026 | Tim, Aaron, Kameela, Zach, Sarah, Carrie, Emily
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 ---
 
