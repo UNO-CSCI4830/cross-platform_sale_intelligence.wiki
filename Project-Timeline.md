@@ -109,13 +109,13 @@ Emily Pratt
 | 2/23/2026 | Tim, Aaron, Kameela, Zach, Sarah, Carrie, Emily | 
 
 
-|Stakeholders | Requirements|
+| Stakeholders | Requirements |
 |------|-------|
-|Individual Sellers | Secure account access, pricing suggestions, condition guidance, dashboard view, performance tracking (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR8, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3, NFR4)|
-|Small Resale Business Owners | Multi-platform dashboard, analytics, sales history, performance metrics, notifications (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3)|
-|Buyers | Accurate condition labeling, fair pricing, improved listing accuracy (FR8, FR15, NFR1, NFR3)|
-|Development Team | Clear requirements, testable features, performance targets, security standards (FR1, FR15, NFR1, NFR3, NFR5)|
-|Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5)|
+| Individual Sellers | Secure account access, pricing suggestions, condition guidance, dashboard view, performance tracking (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR8, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3, NFR4) |
+| Small Resale Business Owners | Multi-platform dashboard, analytics, sales history, performance metrics, notifications (FR1, FR2, FR3, FR4, FR5, FR6, FR7, FR9, FR10, FR11, FR12, FR13, FR14, FR15, NFR1, NFR2, NFR3) |
+| Buyers | Accurate condition labeling, fair pricing, improved listing accuracy (FR8, FR15, NFR1, NFR3) |
+| Development Team | Clear requirements, testable features, performance targets, security standards (FR1, FR15, NFR1, NFR3, NFR5) |
+| Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5) |
 
 ## Functional Requirements
 |FR1.  User Account Registration|
