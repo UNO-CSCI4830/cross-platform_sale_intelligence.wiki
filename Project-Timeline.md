@@ -119,6 +119,7 @@ Emily Pratt
 
 ## Functional Requirements
 | FR1.  User Account Registration |
+|------|-------|
 | Goal: The goal of this requirement is to allow users to create a secure account. |
 | Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team |
 | The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation. |
