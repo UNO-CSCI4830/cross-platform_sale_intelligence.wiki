@@ -118,16 +118,166 @@ Emily Pratt
 | Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5) |
 
 ## Functional Requirements
-|FR1.  User Account Registration|
-|Goal: The goal of this requirement is to allow users to create a secure account.|
-|Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team|
-|The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation.|
-|Origin: This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data.|
-|Version: 1.0 | Date: 02/23/2026 | Priority: High|
+| FR1.  User Account Registration |
+| Goal: The goal of this requirement is to allow users to create a secure account. |
+| Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team |
+| The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation. |
+| Origin: This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data. |
+| Version: 1.0 | Date: 02/23/2026 | Priority: High |
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+FR2.  User Login
+--
+Goal: The goal of this requirement is to allow registered users to securely access their dashboard and account information.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow users to log in using their registered email and password. If login credentials are incorrect, the system will display an error message. After five failed login attempts the system will lock the account. The system will allow the user to login again after account recovery steps are completed.
+Origin: This requirement was identified as part of the system’s security needs during requirement discussions.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+FR3.  Password Reset
+--
+Goal: The goal of this requirement is to allow users to regain access to their account.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow users to request a password reset. An email will be sent with a reset link to the registered email address. The reset link will expire after 24 hours. A message will be displayed if the email is not found.
+Origin: This requirement was identified to support user account management and prevent permanent loss of account access.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR4.  Connect External Resale Platforms
+--
+Goal: The goal of this requirement is to allow users to link their resale platform accounts to manage listings in one place.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow users to connect supported resale platforms. Once connected the system will confirm the connection is successful. If the connection fails, the system will display an error message. The system will allow users to disconnect their account(s) at any time.
+Origin: This requirement was identified in response to the problem of platform fragmentation described in the project proposal.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+FR5.  Unified Dashboard Display
+--
+Goal: The goal of this requirement is to provide users with a single dashboard to view all listings across platforms.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will display all active listings in one dashboard. The dashboard will show item name, price, condition, and platform. If no listings are available, the system will display a message. The dashboard will update when new data is received.
+Origin: This requirement was identified during stakeholder meetings as a solution to the lack of centralized listing.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+FR6.  Search and Filter Listings
+--
+Goal: The goal of this requirement is to help users quickly find and organize listings.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow sellers to search listings by item name. It will allow filtering by platform and condition. Matching results will be displayed clearly. The system will return results quickly under normal conditions.
+Origin: This requirement was identified to improve usability and efficiency for sellers managing many listings.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR7.  Pricing Recommendation
+--
+Goal: The goal of this requirement is to reduce pricing guesswork by providing data-based price suggestions.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will suggest a price range based on past sales data. The price range will clearly display a suggested price range. The user will be allowed to ignore or accept the suggestion. If insufficient data exists, the system will display a message.
+Origin: This requirement was identified from the pricing uncertainty problem described in the proposal.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+FR8.  Condition Suggestion Tool
+--
+Goal: The goal of this requirement is to improve listing accuracy and increase buyer trust.
+Stakeholders: Individual Sellers, Buyers
+The system will suggest a condition category such as Excellent, Good, or Fair. The system will also explain the meaning of each condition label. The user will be allowed to ignore or accept the suggestion. If insufficient data exists, the system will display a message.
+Origin: This requirement was identified due to incorrect condition labeling affecting buyer satisfaction.
+Version: 1.0 | Date: 02/23/2026 | Priority: Medium
+
+
+FR9.  Sales Performance Tracking
+--
+Goal: The goal of this requirement is to allow users to monitor the performance of their resale activity.
+Stakeholders: Small Resale Business Owners, Individual Sellers
+The system will display the number of active listings and sold items. The system will also show total sales value over a period. This information will be updated daily.
+Origin: This requirement was identified from the needs of small resale business owners for analytics and performance tracking.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR10.  Sales History View
+--
+Goal: The goal of this requirement is to allow users to review detailed records of past sales.
+Stakeholders: Small Resale Business Owners, Individual Sellers
+The system will allow users to view past sold items. The system will also display sale price and sale date. Users will be allowed to sort by date or price. If no past sales exist a message will be displayed.
+Origin: This requirement was identified to support seller decision-making.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR11.  Sold Item Notification
+--
+Goal: The goal of this requirement is to inform users when an item has been sold.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will notify users when an item is marked as sold. The notification will appear on the dashboard. The item name will be shown in the notification. The system will then store the notification for later viewing.
+Origin: This requirement was identified to help users stay updated on listing activity.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR12.  Manual Data Refresh
+--
+Goal: The goal of this requirement is to allow users to update their listing information when needed.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow users to manually refresh listing data. Then the system will display confirmation when refreshing is successful. If refresh fails, the system will display an error message. The system will not duplicate listings during refresh.
+Origin: This requirement was identified to address potential delays in listing synchronization.
+Version: 1.0 | Date: 02/23/2026 | Priority: Medium
+
+FR13.  User Logout
+--
+Goal: The goal of this requirement is to securely end a user session.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow users to log out at any time. This will end the users session immediately. The system will prevent access to the dashboard after logout. The user will be required to login to re-enter their account.
+Origin: This requirement was identified as part of overall system security needs.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+FR14.  User Profile Update
+--
+Goal: The goal of this requirement is to allow users to manage and update their account information.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The system will allow sellers to update their user information. It will validate the email format before saving changes. Then the system will confirm successful update(s). An error message will be displayed if updated information is invalid.
+Origin: This requirement was identified to support ongoing account management and user control.
+Version: 1.0 | Date: 02/23/2026 | Priority: Medium
+
+FR15.  Report an Issue
+--
+Goal: The goal of this requirement is to allow users to report problems with the system.
+Stakeholders: Individual Sellers, Small Resale Business Owners, Buyers, Development Team
+The system will provide a way for users to report an issue if something is not working correctly. The user will be able to submit a short description of the problem. After submission, the system will display a confirmation message. The reported issue will be stored for review by the development team.
+Origin: This requirement was identified to support users when errors occur and to help the development team improve system reliability.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+Non-Functional Requirements
+NFR1.  Security
+--
+Goal: The goal of this requirement is to protect user data and prevent unauthorized access to the system.
+Stakeholders: All Stakeholders
+The system will require authentication before access. User data will not be accessible to other users. All data transmission will be encrypted. The system will protect stored user data from unauthorized access.
+Origin: This requirement was identified to protect sensitive user and business data.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+NFR2.  Performance
+--
+Goal: The goal of this requirement is to ensure that the system responds quickly and operates efficiently.
+Stakeholders: Individual Sellers, Small Resale Business Owners
+The dashboard will load quickly under normal conditions. Pricing recommendations will appear within a few seconds. Filtered results will display within a relatively quick amount of time. The system will remain stable during regular usage performance.
+Origin: This requirement was identified to ensure smooth user experience and prevent delays in listing management.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+NFR3.  Availability
+--
+Goal: The goal of this requirement is to ensure that the system remains accessible and reliable during expected usage times.
+Stakeholders: All Stakeholders, Cloud Hosting Provider
+The system will maintain 99% uptime during business hours. A notification will be sent to users if maintenance is scheduled. The system will recover quickly after unexpected downtime.
+Origin: This requirement was identified to support sellers who rely on the system for ongoing resale activity.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
+
+NFR4.  Usability
+--
+Goal: The goal of this requirement is to ensure that the system is easy to understand and easy to use.
+Stakeholders: Individual Sellers
+The system will use clear labels and simple navigation. It will avoid technical language. New sellers will be able to complete basic tasks without training. The layout will be consistent across all pages.
+Origin: This requirement was identified to support casual sellers who may not have technical experience.
+Version: 1.0 | Date: 02/23/2026 | Priority: High
+
+NFR5.  Scalability
+--
+Goal: The goal of this requirement is to allow the system to grow and support more users over time without performance failure.
+Stakeholders: Development Team, Cloud Hosting Provider
+The system will support future growth pertaining to the number of users.It will handle increased data without crashing and maintain performance as usage increases. The system will allow for future feature expansion.
+Origin: This requirement was identified during planning to ensure long-term system growth and expansion.
+Version: 1.0 | Date: 02/23/2026 | Priority: Low
 
 ---
 
