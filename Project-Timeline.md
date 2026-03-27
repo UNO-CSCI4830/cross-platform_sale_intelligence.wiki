@@ -120,8 +120,25 @@ Follow these steps to complete the team formation process:
 
 ## Completed SRS
 - [x] FR1 – User Account Registration
-- [ ] FR2 – User Login
-- [ ] FR3 – Dashboard View
+- [x] FR2 – User Login
+- [ ] FR3 – Password Reset
+- [x] FR4 – Connect External Resale Platforms
+- [x] FR5 – Unified Dashboard Display
+- [ ] FR6 – Search and Filter Listings
+- [x] FR7 – Pricing Recommendation
+- [ ] FR8 – Condition Suggestion Tool
+- [ ] FR9 – Sales Performance Tracking
+- [ ] FR1- – Sales History View
+- [ ] FR11 – Sold Item Notification
+- [ ] FR12 – Manual Data Refresh
+- [x] FR13 – User Logout
+- [x] FR14 – User Profile Update
+- [x] FR15 – Report an Issue
+- [x] NFR1 – Security
+- [ ] NFR2 – Performance
+- [ ] NFR3 – Availability
+- [x] NFR4 – Usability
+- [ ] NFR5 – Scalability
 ---
 
 ## Functional Requirements
