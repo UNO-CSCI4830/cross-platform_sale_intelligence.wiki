@@ -118,7 +118,7 @@ Follow these steps to complete the team formation process:
 | Cloud Hosting Provider | System availability, scalability, uptime requirements, secure data handling (NFR1, NFR3, NFR5) |
 
 ## Functional Requirements
-| FR1 | ✅ User Account Registration |
+| FR1 | ✅ User Account Registration~~ ✅ |
 |------|-------|
 | Goal | The goal of this requirement is to allow users to create a secure account. |
 | Stakeholders | Individual Sellers, Small Resale Business Owners, Development Team |
