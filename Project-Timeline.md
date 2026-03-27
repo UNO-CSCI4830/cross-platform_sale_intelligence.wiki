@@ -127,6 +127,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 |
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | FR2 | User Login |
 |------|-------|
@@ -137,6 +138,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | FR3 | Password Reset |
 |------|-------|
@@ -147,6 +149,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | FR4 | Connect External Resale Platforms |
 |------|-------|
@@ -157,6 +160,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | FR5 | Unified Dashboard Display |
 |------|-------|
@@ -167,16 +171,18 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | FR6 | Search and Filter Listings |
-|------|-------| |
-| Goal | The goal of this requirement is to help users quickly find and organize listings.
+|------|-------| 
+| Goal | The goal of this requirement is to help users quickly find and organize listings. |
 | Stakeholders | Individual Sellers, Small Resale Business Owners |
 | | The system will allow sellers to search listings by item name. It will allow filtering by platform and condition. Matching results will be displayed clearly. The system will return results quickly under normal conditions. |
 | Origin | This requirement was identified to improve usability and efficiency for sellers managing many listings. |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | FR7 | Pricing Recommendation |
 |------|-------|
@@ -187,6 +193,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | FR8 | Condition Suggestion Tool |
 |------|-------|
@@ -197,6 +204,7 @@ Follow these steps to complete the team formation process:
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Medium |
+---
 
 FR9 | Sales Performance Tracking |
 |------|-------|
@@ -207,6 +215,7 @@ FR9 | Sales Performance Tracking |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | FR10 | Sales History View |
 |------|-------|
@@ -217,6 +226,7 @@ FR9 | Sales Performance Tracking |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 FR11 | Sold Item Notification |
 |------|-------|
@@ -227,6 +237,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | FR12 | Manual Data Refresh |
 |------|-------|
@@ -237,6 +248,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Medium |
+---
 
 | FR13 | User Logout |
 |------|-------|
@@ -247,6 +259,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | FR14 | User Profile Update |
 |------|-------|
@@ -257,6 +270,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Medium |
+---
 
 | FR15 | Report an Issue |
 |------|-------|
@@ -267,6 +281,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 ## Non-Functional Requirements
 | NFR1 | Security |
@@ -278,6 +293,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | NFR2 | Performance |
 |------|-------|
@@ -288,6 +304,7 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | NFR3 | Availability |
 |------|-------|
@@ -298,16 +315,18 @@ FR11 | Sold Item Notification |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | Low |
+---
 
 | NFR4 | Usability |
 |------|-------|
 | Goal | The goal of this requirement is to ensure that the system is easy to understand and easy to use. |
 | Stakeholders | Individual Sellers |
 | | The system will use clear labels and simple navigation. It will avoid technical language. New sellers will be able to complete basic tasks without training. The layout will be consistent across all pages. |
-| Origin: This requirement was identified to support casual sellers who may not have technical experience. |
+| Origin | This requirement was identified to support casual sellers who may not have technical experience. |
 | Version | 1.0 | 
 | Date | 02/23/2026 | 
 | Priority | High |
+---
 
 | NFR5 | Scalability
 |------|-------|
