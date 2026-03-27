@@ -38,99 +38,100 @@ Buying and selling using online resale platforms is convenient but also frustrat
 
 ---
 
- Slide 1: Title
-Cross-Platform Resale Intelligence (Carrie Pratt) (Kameela Lawbaugh)
- Taking the guesswork out of online reselling and buying
+# First Presentation Idea Slides
+## Slide 1: Title
+- Cross-Platform Resale Intelligence (Carrie Pratt) (Kameela Lawbaugh) Taking the guesswork out of online reselling and buying
  
-Team Members:
-Tim Anglen
-Aaron Hoover
-Kameela Lawbaugh
-Zach Logan
-Sarah Nakamura
-Carrie Pratt
-Emily Pratt
+## Team Members:
+- Tim Anglen
+- Aaron Hoover
+- Kameela Lawbaugh
+- Zach Logan
+- Sarah Nakamura
+- Carrie Pratt
+- Emily Pratt
  
-Slide 2: Team Roles & Responsibilities (Carrie Pratt)
-Project Manager / Team Lead: Carrie Pratt - timeline tracking, coordination, overall leadership
-Frontend Developer: Emily Pratt - UI design, dashboards, user experience
-Backend Developer: Aaron Hoover - APIs, database management, platform integration
-Data / AI Developer: Kameela Lawbaugh, Zach Logan - pricing models, condition analysis
-Software Architect: Sarah Nakamura - system design and technical architecture
-Quality Assurance & Documentation: Tim Anglen, Zach Logan - testing, quality checks, user documentation
-Scribe: Carrie Pratt - meeting notes and documentation support
+## Slide 2: Team Roles & Responsibilities (Carrie Pratt)
+- Project Manager / Team Lead: Carrie Pratt - timeline tracking, coordination, overall leadership
+- Frontend Developer: Emily Pratt - UI design, dashboards, user experience
+- Backend Developer: Aaron Hoover - APIs, database management, platform integration
+- Data / AI Developer: Kameela Lawbaugh, Zach Logan - pricing models, condition analysis
+- Software Architect: Sarah Nakamura - system design and technical architecture
+- Quality Assurance & Documentation: Tim Anglen, Zach Logan - testing, quality checks, user documentation
+- Scribe: Carrie Pratt - meeting notes and documentation support
  
-Slide 3: Project Vision (Zach Logan)
-Make online selling easier, faster and more accurate
-Help sellers price items correctly and choose correct condition labels
-Give buyers confidence that listings match what they receive
-Give sellers and buyers communication across multiple platforms when negotiating
+## Slide 3: Project Vision (Zach Logan)
+- Make online selling easier, faster and more accurate
+- Help sellers price items correctly and choose correct condition labels
+- Give buyers confidence that listings match what they receive
+- Give sellers and buyers communication across multiple platforms when negotiating
  
-Slide 4: Problem Overview (Zach Logan)
-Sellers use multiple platforms separately (Poshmark, Depop, Mercari, eBay)
-No dashboard that manages all listings and performance
-Pricing is based on guesswork instead of data
-Condition labels are inconsistent and often incorrect
+## Slide 4: Problem Overview (Zach Logan)
+- Sellers use multiple platforms separately (Poshmark, Depop, Mercari, eBay)
+- No dashboard that manages all listings and performance
+- Pricing is based on guesswork instead of data
+- Condition labels are inconsistent and often incorrect
  
-Slide 5: Proposed Solution (Tim Anglen)
-Web-based Cross-Platform Resale Intelligence
-Create one dashboard for multi-platform listings
-Data-driven pricing suggestions from past sales data
-Condition guide based on past sales and item features
-Decision support, not forced changes
+## Slide 5: Proposed Solution (Tim Anglen)
+- Web-based Cross-Platform Resale Intelligence
+- Create one dashboard for multi-platform listings
+- Data-driven pricing suggestions from past sales data
+- Condition guide based on past sales and item features
+- Decision support, not forced changes
  
-Slide 6: Core Requirements & Functionalities (Tim Anglen)
-User account and secure login
-Connect listings from multiple resale platforms (large and small)
-Cohesive dashboard showing all items
-Pricing recommendations
-Condition suggestion tool (Excellent, Good, Fair, etc.)
-Basic analytics (views, sales time, price trends)
+## Slide 6: Core Requirements & Functionalities (Tim Anglen)
+- User account and secure login
+- Connect listings from multiple resale platforms (large and small)
+- Cohesive dashboard showing all items
+- Pricing recommendations
+- Condition suggestion tool (Excellent, Good, Fair, etc.)
+- Basic analytics (views, sales time, price trends)
  
-Slide 7: Platform & Deployment (Emily Pratt)
-Platform: Web Application
-Accessible via desktop and mobile browsers
-Cloud-hosted for scalability
-Potential future expansion into mobile apps
+## Slide 7: Platform & Deployment (Emily Pratt)
+- Platform: Web Application
+- Accessible via desktop and mobile browsers
+- Cloud-hosted for scalability
+- Potential future expansion into mobile apps
  
-Slide 8: Technology Stack (Aaron Hoover)
-Frontend: React
-Backend: Python (FastAPI)
-Data source: PostgreSQL
-Analytics & AI: Pandas, NumPy, Scikit-learn
-Version Control: Git
-Hosting: AWS or Google Cloud
+## Slide 8: Technology Stack (Aaron Hoover)
+- Frontend: React
+- Backend: Python (FastAPI)
+- Data source: PostgreSQL
+- Analytics & AI: Pandas, NumPy, Scikit-learn
+- Version Control: Git
+- Hosting: AWS or Google Cloud
  
-Slide 9: Weekly Development Timeline (subject to change) (Aaron Hoover)
+## Slide 9: Weekly Development Timeline (subject to change) (Aaron Hoover)
 
-Sprint 1
-Week 1: Requirements gathering & system design
- Week 2: Frontend dashboard & UI components
- Week 3: Database setup & backend API development
-Week 4: Database setup & backend API development
-Sprint 2
-Week 5: Pricing analytics & condition logic
- Week 6: Integration, testing, and refinement
- Week 7: Final testing, documentation, 
-Week 8: Presentation
+### Sprint 1
+- Week 1: Requirements gathering & system design
+- Week 2: Frontend dashboard & UI components
+- Week 3: Database setup & backend API development
+- Week 4: Database setup & backend API development
+
+### Sprint 2
+- Week 5: Pricing analytics & condition logic
+- Week 6: Integration, testing, and refinement
+- Week 7: Final testing, documentation, 
+- Week 8: Presentation
  
-Slide 10: Target Audience (Sarah Nakamura)
-Casual online resellers
-Small resale businesses
-Sellers/buyers managing multiple platforms
-Indirect benefit to buyers through accurate listings
+## Slide 10: Target Audience (Sarah Nakamura)
+- Casual online resellers
+- Small resale businesses
+- Sellers/buyers managing multiple platforms
+- Indirect benefit to buyers through accurate listings
  
-Slide 11: Value & Impact (Sarah Nakamura)
-Saves sellers/buyers time and reduces mistakes
-Improves pricing accuracy with seller and buyer benefits
-Buyer builds trust in resale platforms
-Sustainable shopping practices
+## Slide 11: Value & Impact (Sarah Nakamura)
+- Saves sellers/buyers time and reduces mistakes
+- Improves pricing accuracy with seller and buyer benefits
+- Buyer builds trust in resale platforms
+- Sustainable shopping practices
  
-Slide 12: Conclusion & Next Steps (Kameela Lawbaugh) (Carrie Pratt)
-Cross-Platform Resale Intelligence treats reselling like a real business
-Starts with analytics, expands to smarter AI features
-Creating a scalable, realistic, and high-impact solution
-Allows for phased development and future growth
+## Slide 12: Conclusion & Next Steps (Kameela Lawbaugh) (Carrie Pratt)
+- Cross-Platform Resale Intelligence treats reselling like a real business
+- Starts with analytics, expands to smarter AI features
+- Creating a scalable, realistic, and high-impact solution
+- Allows for phased development and future growth
 
 
 ---
