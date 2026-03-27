@@ -52,7 +52,7 @@ Follow these steps to complete the team formation process:
       - Were all the SRS added to the project GitHub repository before the submission deadline?
 
 
-## Characteristics of good Requirements
+## Characteristics of Good Requirements
 - Understandable: Are the requirements understandable to both the developers and the stakeholders?
       - Should not contain domain-specific terms that developers do not understand
       - Avoid technical terms that stakeholders do not understand
@@ -135,75 +135,82 @@ One group member can submit the recorded video (in the reply section) with an .m
 - Emily Pratt: Frontend Developer - UI design, dashboards, user experience
 ---
 ## Carrie Pratt (Opening + Problem) ~2 min
-“Good evening, we are presenting our project, Cross-Platform Resale Intelligence.
-Online resale has become a major way for people to make money and shop more sustainably. Many sellers use platforms like Poshmark, Depop, Mercari, and eBay in mind.
-However, even though resale has grown into something that functions like a real business, the tools that support it have not kept up.
-The first major problem is fragmentation. Sellers who use multiple platforms must manage each one separately. There is no single place to view all listings together, which makes tracking performance slow and confusing.
-The second problem is pricing. Most sellers rely on guesswork to decide how much to charge or how long an item should take to sell.
-Finally, condition labeling is often inconsistent or incorrect. This can lead to buyers receiving items that don’t match expectations and sellers losing profit on higher-quality items.
-So, we asked - what if all of this could be managed in one place?
-To explain the vision behind our solution, I’ll hand it over to Zach.”
+- “Good evening, we are presenting our project, Cross-Platform Resale Intelligence.
+- Online resale has become a major way for people to make money and shop more sustainably. Many sellers use platforms like Poshmark, Depop, Mercari, and eBay in mind.
+- However, even though resale has grown into something that functions like a real business, the tools that support it have not kept up.
+- The first major problem is fragmentation. Sellers who use multiple platforms must manage each one separately. There is no single place to view all listings together, which makes tracking performance slow and confusing.
+- The second problem is pricing. Most sellers rely on guesswork to decide how much to charge or how long an item should take to sell.
+- Finally, condition labeling is often inconsistent or incorrect. This can lead to buyers receiving items that don’t match expectations and sellers losing profit on higher-quality items.
+- So, we asked - what if all of this could be managed in one place?
+- To explain the vision behind our solution, I’ll hand it over to Zach.”
 ---
+
 ## Zach Logan (Vision/Big Idea) ~1.5 min
-“Thanks, Carrie.
-Our goal was to make online reselling easier, faster, and more accurate.
-We wanted to help sellers price items correctly and choose the right condition labels, while also with future potential to improve buyer confidence that what they purchase matches what they receive.
-We also wanted to improve communication and decision-making across multiple platforms.
-Overall, our vision was to remove the guesswork from resale and replace it with clear, data-driven support.
-To show how we turned that vision into a real solution, I’ll pass it to Tim.”
+- “Thanks, Carrie.
+- Our goal was to make online reselling easier, faster, and more accurate.
+- We wanted to help sellers price items correctly and choose the right condition labels, while also with future potential to improve buyer confidence that what they purchase matches what they receive.
+- We also wanted to improve communication and decision-making across multiple platforms.
+- Overall, our vision was to remove the guesswork from resale and replace it with clear, data-driven support.
+- To show how we turned that vision into a real solution, I’ll pass it to Tim.”
 ---
+
 ## Tim Anglen (Solution Overview/The Fix) ~2 min
-“Thanks, Zach.
-Our solution is a Cross-Platform Resale Intelligence Platform.
-This is a web-based application that is designed to bring listings from multiple resale platforms into one dashboard.
-Instead of switching between apps, users can view and manage all their items in one place.
-The system also provides pricing recommendations based on available data and trends, along with condition suggestions based on item features and trends.
-One important thing to note is that this system does not force decisions. It simply provides guidance so users can make better choices.
-To show what this looks like in action, I’ll hand it over to Emily.”
+- “Thanks, Zach.
+- Our solution is a Cross-Platform Resale Intelligence Platform.
+- This is a web-based application that is designed to bring listings from multiple resale platforms into one dashboard.
+- Instead of switching between apps, users can view and manage all their items in one place.
+- The system also provides pricing recommendations based on available data and trends, along with condition suggestions based on item features and trends.
+- One important thing to note is that this system does not force decisions. It simply provides guidance so users can make better choices.
+- To show what this looks like in action, I’ll hand it over to Emily.”
 ---
+
 ## Emily Pratt (Frontend + Demo [talk – click – pause – explain]) ~2 min
 “Thanks, Tim.
-Here we have the main dashboard of our application.
-Right away, users can see all their listings across different platforms in one place, along with key information like price, condition, and performance.
-For this version, listings are entered manually, allowing us to focus on building and testing the core system.
-This interface is designed to be simple and easy to use, even for sellers without technical experience.
-Everything is organized clearly so users can quickly understand their data and make decisions.
-The goal of the design is to reduce confusion and make it easier to manage multiple listings at once.
-To explain what’s happening behind the scenes, I’ll pass it to Aaron.”
+- Here we have the main dashboard of our application.
+- Right away, users can see all their listings across different platforms in one place, along with key information like price, condition, and performance.
+- For this version, listings are entered manually, allowing us to focus on building and testing the core system.
+- This interface is designed to be simple and easy to use, even for sellers without technical experience.
+- Everything is organized clearly so users can quickly understand their data and make decisions.
+- The goal of the design is to reduce confusion and make it easier to manage multiple listings at once.
+- To explain what’s happening behind the scenes, I’ll pass it to Aaron.”
 ---
+
 ## Aaron Hoover (Backend/How It Works [Not Coding]) ~2 min
-“Thanks, Emily.
-On the backend, our system handles data integration and processing.
-We use APIs to connect and retrieve listing data from different resale platforms and then store that data in a centralized database.
-Our database is built using PostgreSQL, which allows us to efficiently manage and query large amounts of listing data.
-The application itself is built using React for the frontend and FastAPI for the backend.
-This setup allows for fast performance and scalability as the system grows.
-Once the data is collected and stored, we can begin analyzing it.
-To explain that part, I’ll hand it over to Kameela.”
+- “Thanks, Emily.
+- On the backend, our system handles data integration and processing.
+- We use APIs to connect and retrieve listing data from different resale platforms and then store that data in a centralized database.
+- Our database is built using PostgreSQL, which allows us to efficiently manage and query large amounts of listing data.
+- The application itself is built using React for the frontend and FastAPI for the backend.
+- This setup allows for fast performance and scalability as the system grows.
+- Once the data is collected and stored, we can begin analyzing it.
+- To explain that part, I’ll hand it over to Kameela.”
 ---
+
 ## Kameela Lawbaugh (AI + Analytics [Don’t be too technical]) ~2 min
 “Thanks, Aaron.
-To make the system more intelligent, we added data analysis and machine learning components.
-We use tools like Pandas, NumPy, and Scikit-learn to analyze available listing data and trends.
+- To make the system more intelligent, we added data analysis and machine learning components.
+- We use tools like Pandas, NumPy, and Scikit-learn to analyze available listing data and trends.
 This allows us to generate pricing recommendations based on trends, similar items, and historical performance.
-We also provide condition suggestions by analyzing item features and comparing them to past listings.
-The goal is not to replace the user’s judgment, but to support it with better data.
-This helps sellers make more accurate and confident decisions.
-To explain how the system is designed to scale and its overall impact, I’ll pass it to Sarah.”
+- We also provide condition suggestions by analyzing item features and comparing them to past listings.
+- The goal is not to replace the user’s judgment, but to support it with better data.
+- This helps sellers make more accurate and confident decisions.
+- To explain how the system is designed to scale and its overall impact, I’ll pass it to Sarah.”
 ---
+
 ## Sarah Nakamura (Architecture + Impact/Sell the Value) ~1.5 min
-“Thanks, Kameela.
-Our system is designed to be scalable and flexible.
-Because it is a web-based application, it can be accessed from both desktop and mobile browsers, and it can be hosted on cloud platforms like AWS or Google Cloud.
-This allows the system to grow over time and support more users and features.
-The overall impact of this project is significant.
-It saves time for sellers, improves pricing accuracy, has the potential to increase buyer trust, and supports more sustainable shopping practices.
-It also helps treat resale like a real business rather than a guessing game.
-To wrap everything up, I’ll pass it back to Carrie.”
+- “Thanks, Kameela.
+- Our system is designed to be scalable and flexible.
+- Because it is a web-based application, it can be accessed from both desktop and mobile browsers, and it can be hosted on cloud platforms like AWS or Google Cloud.
+- This allows the system to grow over time and support more users and features.
+- The overall impact of this project is significant.
+- It saves time for sellers, improves pricing accuracy, has the potential to increase buyer trust, and supports more sustainable shopping practices.
+- It also helps treat resale like a real business rather than a guessing game.
+- To wrap everything up, I’ll pass it back to Carrie.”
 ---
+
 ## Closing (Carrie Pratt) ~1 min
-“Thanks, Sarah.
-In conclusion, Cross-Platform Resale Intelligence provides a practical solution to real problems in online reselling.
-By combining multiple platforms into one dashboard and adding data-driven insights, we help users make better decisions with less effort.
-This project is designed to start with core analytics and expand into more advanced features like full platform integration and enhanced analytics.
-Thank you, and we’re happy to answer any questions.”
+- “Thanks, Sarah.
+- In conclusion, Cross-Platform Resale Intelligence provides a practical solution to real problems in online reselling.
+- By combining multiple platforms into one dashboard and adding data-driven insights, we help users make better decisions with less effort.
+- This project is designed to start with core analytics and expand into more advanced features like full platform integration and enhanced analytics.
+- Thank you, and we’re happy to answer any questions.”
