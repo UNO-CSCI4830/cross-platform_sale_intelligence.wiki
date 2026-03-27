@@ -124,7 +124,9 @@ Emily Pratt
 | Stakeholders: Individual Sellers, Small Resale Business Owners, Development Team |
 | The system will allow a user to create an account using their email and password. The system will then check that the email is not already registered before creating the account. If required fields are missing, the system will display a clear error message. Otherwise the system will confirm successful account creation. |
 | Origin: This requirement was identified during stakeholder brainstorming as a necessary feature to protect user accounts and data. |
-| Version: 1.0 | Date: 02/23/2026 | Priority: High |
+| Version: | 1.0 |
+| Date: | 02/23/2026 | 
+| Priority: | High |
 
 FR2.  User Login
 --
