@@ -430,8 +430,8 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 - Review recording for clarity and completeness 
 
 ## Submission Plan 
-- Confirm submission requirements and deadline (March 30–31) 
-- Assign responsibility for final upload 
+- Confirm submission requirements and deadline (March 30) 
+- Carrie will do final upload 
 
 ## Expected Outcomes
 - Fully functional prototype (including performance requirements) 
