@@ -1617,3 +1617,10 @@ Notes drafted from meeting recording and transcripts
 ##
 
 # 3/30/2026 - ???
+## To-do for Monday (April 6)
+- Ebay connect button on frontend
+- Get ebay listing format for snapshot caching
+- Architecture Diagram for presentation
+- Pricing recommendation
+- Remove poshmark, mercari from frontend
+- Read through Project Timeline Presentation - make changes as needed
