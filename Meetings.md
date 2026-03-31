@@ -1616,7 +1616,7 @@ Notes drafted from meeting recording and transcripts
 ---
 ##
 
-# 3/30/2026 - ???
+# 3/30/2026 - Prototype Run and Recording
 ## To-do for Monday (April 6)
 - Ebay connect button on frontend
 - Get ebay listing format for snapshot caching
