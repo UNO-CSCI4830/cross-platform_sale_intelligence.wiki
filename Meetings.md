@@ -1624,3 +1624,29 @@ Notes drafted from meeting recording and transcripts
 - Pricing recommendation
 - Remove poshmark, mercari from frontend
 - Read through Project Timeline Presentation - make changes as needed
+
+**Date:** 2026-03-30 
+**Time:** 8:00–8:50 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1cGJ-JzG1I1fIog25PYIHTbfQE302F2Zf/view?usp=sharing)
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+-  
+
+---
+
+## Purpose
