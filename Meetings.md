@@ -1652,7 +1652,7 @@ Notes drafted from meeting recording and transcripts
 ## Purpose
 - Progress check on Sprint 1 items, eBay integration, and preparation for presentation.
 
-Agenda
+## Agenda
 - FR12 (eBay integration / linking) 
 - NFR2 (Performance & data refresh) 
 - Prototype readiness for recording 
@@ -1660,136 +1660,136 @@ Agenda
 - Architecture update 
 - Presentation preparation
 
-Key Discussion Notes
-FR12 – eBay Integration
+## Key Discussion Notes
+### FR12 – eBay Integration
 - Progress is partially complete: 
-o	eBay OAuth linking works (redirect + authentication). 
-o	Issue: No way to initiate the connection from the front end. 
+	- eBay OAuth linking works (redirect + authentication). 
+	- Issue: No way to initiate the connection from the front end. 
 - Current limitations: 
-o	Must manually enter endpoint in browser. 
-o	No UI button to trigger eBay connection. 
+	- Must manually enter endpoint in browser. 
+	- No UI button to trigger eBay connection. 
 - Sandbox challenges: 
-o	Able to create fake users but unclear how to create fake listings. 
-o	Sandbox listings lack full data (e.g., images). 
+	- Able to create fake users but unclear how to create fake listings. 
+	- Sandbox listings lack full data (e.g., images). 
 - Technical notes: 
-o	eBay requires HTTPS, workaround implemented using ngrok. 
-o	Frontend/back-end not fully connected for this flow. 
+	- eBay requires HTTPS, workaround implemented using ngrok. 
+	- Frontend/back-end not fully connected for this flow. 
 
-Frontend Issue
+### Frontend Issue
 - Missing “Connect to eBay” button. 
 - Desired behavior: 
-o	User clicks button → logs into eBay → redirects back to dashboard. 
+	- User clicks button → logs into eBay → redirects back to dashboard. 
 - Current issue: 
-o	Redirect returns to login page instead of dashboard due to session mismatch. 
+	- Redirect returns to login page instead of dashboard due to session mismatch. 
 
-Listings & Data Handling
+### Listings & Data Handling
 - Need to: 
-o	Understand eBay listing format. 
-o	Match eBay data to app fields (image, price, size, etc.). 
+	- Understand eBay listing format. 
+	- Match eBay data to app fields (image, price, size, etc.). 
 - Sandbox vs Production: 
-o	Sandbox = limited data (no images). 
-o	Production = full data (includes images, metadata). 
+	- Sandbox = limited data (no images). 
+	- Production = full data (includes images, metadata). 
 
-NFR2 – Performance
+### NFR2 – Performance
 - Requirement is vague; clarified as: 
-o	System loads quickly. 
-o	No delays or crashes. 
-o	Buttons and features respond efficiently. 
+	- System loads quickly. 
+	- No delays or crashes. 
+	- Buttons and features respond efficiently. 
 - Testing limitations: 
-o	Only tested with single-user local environment. 
+	- Only tested with single-user local environment. 
 - Decision: 
-o	Consider requirement met if system runs smoothly without delays. 
+	- Consider requirement met if system runs smoothly without delays. 
 
-Platform Decisions
+### Platform Decisions
 - Keep: 
-o	eBay (primary) 
-o	Depop (same OAuth system as eBay) 
+	- eBay (primary) 
+	- Depop (same OAuth system as eBay) 
 - Remove: 
-o	Poshmark 
-o	Mercari
-(Reason: no public APIs; would require web scraping → not allowed) 
-•	Possible future: 
-o	Facebook Marketplace (Sprint 2 consideration) 
+	- Poshmark 
+	- Mercari
+	- (Reason: no public APIs; would require web scraping → not allowed) 
+- Possible future: 
+	- Facebook Marketplace (Sprint 2 consideration) 
 
-Prototype & Recording
+### Prototype & Recording
 - Decision: 
-o	Delay recording until features work together. 
-o	Use extra week to finalize functionality. 
+	- Delay recording until features work together. 
+	- Use extra week to finalize functionality. 
 - Recording requirements: 
-o	Live demo (not pre-recorded loop) 
-o	Show working app (login + functionality) 
+	- Live demo (not pre-recorded loop) 
+	- Show working app (login + functionality) 
 
-Architecture Update (Sarah)
+### Architecture Update
 - Work completed: 
-o	Created architecture branch in GitHub. 
-o	Documented system design. 
+	- Created architecture branch in GitHub. 
+	- Documented system design. 
 - Key design patterns: 
-o	Adapter Pattern → unify multiple platforms into one UI. 
-o	Factory Pattern → allow flexible addition of platforms. 
+	- Adapter Pattern → unify multiple platforms into one UI. 
+	- Factory Pattern → allow flexible addition of platforms. 
 - Diagram: 
-o	Still in progress due to tool limitations. 
+	- Still in progress due to tool limitations. 
 
-Technical Challenges
+## Technical Challenges
 - Backend setup issues: 
-o	Some members unable to run FastAPI locally. 
-o	Possible issues with: 
-	Virtual environment setup 
-	README instructions 
+	- Some members unable to run FastAPI locally. 
+	- Possible issues with: 
+	- Virtual environment setup 
+	- README instructions 
 - Clarification: 
-o	Frontend (React) and backend (FastAPI) must both run locally. 
-o	No hosting service → not persistent. 
+	- Frontend (React) and backend (FastAPI) must both run locally. 
+	- No hosting service → not persistent. 
 
-Presentation Planning
+## Presentation Planning
 - Requirements: 
-o	Max 14 minutes 
-o	No slideshow → live app demo 
+	- Max 14 minutes 
+	- No slideshow → live app demo 
 - Plan: 
-o	Start with login screen 
-o	Walk through features live 
+	- Start with login screen 
+	- Walk through features live 
 - Preparation: 
-o	Review project timeline + talking points in Google Doc 
-o	Adjust pacing (people tend to speak quickly)
+	- Review project timeline + talking points in Google Doc 
+	- Adjust pacing (people tend to speak quickly)
 
-To-Do List
-High Priority (Before Recording)
+## To-Do List
+### High Priority (Before Recording)
 - Add eBay Connect button to frontend 
 - Fix redirect flow (return to dashboard, not login) 
 - Determine eBay listing format for snapshot caching 
 - Connect pricing recommendation to frontend 
 - Ensure full front-end ↔ back-end integration 
 
-Cleanup
+## Cleanup
 - Remove: 
-o	Poshmark 
-o	Mercari 
+	- Poshmark 
+	- Mercari 
 - Keep: 
-o	eBay 
-o	Depop 
+	- eBay 
+	- Depop 
 
-Technical Tasks
+## Technical Tasks
 - Improve FastAPI setup instructions 
 - Assist team members with local environment issues 
 - Configure ngrok for demo if needed 
 
-Presentation Prep
+## Presentation Prep
 - Review and edit project timeline talking points 
 - Finalize architecture diagram 
 - Prepare live demo flow 
 
-Decisions Made
+## Decisions Made
 - Delay recording until system is functional 
 - Focus on one working platform (eBay) first 
 - Remove unsupported platforms 
 - Treat NFR2 as satisfied if system performs smoothly 
 - Use extra week for refinement 
 
-Next Steps
+## Next Steps
 - Complete to-do list items 
 - Continue communication via group chat 
 - Prepare for recording next week 
 - Begin light planning for Sprint 2
 
-Key Takeaways
+## Key Takeaways
 - Team confirmed understanding of tasks 
 - Meeting adjourned with plan to continue work independently and collaborate as needed
 
