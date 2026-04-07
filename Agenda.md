@@ -437,3 +437,129 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 - Fully functional prototype (including performance requirements) 
 - Completed Sprint 1 requirements 
 - Recorded and ready-to-submit presentation
+
+---
+---
+##
+# 04/06/2026 - Sprint 1 Finalization, Presentation Prep & Filming Agenda
+
+## Purpose:
+- Finalize Sprint 1 functionality, resolve integration issues, prepare for the live demo, and complete presentation recording.
+
+## Opening
+- Quick check-in on progress since last meeting 
+- Confirm meeting goals and priorities 
+
+## Sprint 1 Progress Review 
+- Status updates: 
+        - FR12 – eBay Integration 
+        - NFR2 – Performance 
+- Confirm what is complete vs. in progress 
+- Identify blockers 
+
+## eBay Integration & Frontend Fixes 
+- “Connect to eBay” button implementation 
+- OAuth flow fixes: 
+        - Redirect issue (login - dashboard) 
+- Frontend - backend connection status 
+- Sandbox vs. production data discussion 
+
+## Listings & Data Handling 
+- Define eBay listing structure (price, image, size, metadata) 
+- Plan for snapshot caching 
+- Ensure compatibility with app data model 
+
+## Technical Issues & Setup 
+- FastAPI troubleshooting 
+- Virtual environment + README improvements 
+- Confirm all members can run: 
+        - Frontend (React) 
+        - Backend (FastAPI) 
+- ngrok setup (if needed for demo) 
+
+## Architecture Update 
+- Progress on architecture diagram 
+- Review: 
+        - Adapter Pattern 
+        - Factory Pattern 
+- Confirm readiness for presentation 
+
+## Final Feature Check 
+- Confirm app works end-to-end: 
+        - Login 
+        - eBay connection (or workaround) 
+        - Dashboard functionality 
+- Decide: 
+        - What WILL be shown 
+        - What to skip if not ready 
+
+## Demo Flow Walkthrough 
+- Agreed Demo Flow:
+        - Login 
+        - Dashboard overview 
+        - Connect to eBay (or explain if mocked) 
+        - View listings/data 
+        - Pricing recommendation (if available) 
+        - Highlight key features 
+- Keep flow simple and smooth
+
+### Assign Speaking Roles 
+- Speaker 1: Introduction + purpose 
+- Speaker 2: Login + dashboard 
+- Speaker 3: eBay integration 
+- Speaker 4: Technical overview (architecture) 
+- Speaker 5: Conclusion + future plans 
+
+### Script Key Talking Points 
+- Problem the app solves 
+- Key features 
+- Tech stack (React, FastAPI, APIs) 
+- Design patterns (Adapter, Factory) 
+- Challenges + solutions 
+
+### Practice Run 
+- Full timed run-through (goal: 10–13 min) 
+- Check: 
+        - Timing 
+        - Transitions 
+        - Clarity 
+- Fix issues before recording
+
+### Filming Setup 
+- Decide: 
+        - Recording platform (Zoom) 
+        - Screen sharer 
+- Close unnecessary apps/tabs 
+- Ensure stable connection 
+- Cameras on
+
+### Record Presentation 
+- Perform full live demo recording 
+- Continue through minor mistakes 
+- Restart only if major issues occur 
+
+### Quick Review 
+- Check recording: 
+        - Audio clarity 
+        - Screen visibility 
+        - Overall flow 
+
+## To-Do List Review & Task Assignment 
+### High Priority:
+- Add eBay connect button 
+- Fix redirect issue 
+- Complete frontend - backend integration 
+- Connect pricing recommendation 
+### Additional Tasks:
+- Finalize architecture diagram 
+- Improve setup documentation 
+- Remove unsupported platforms 
+
+## Sprint 2 Preview 
+- Initial ideas (e.g., Facebook Marketplace) 
+- Future improvements 
+
+## Closing 
+- Confirm deadlines 
+- Set next meeting time 
+- Final questions
