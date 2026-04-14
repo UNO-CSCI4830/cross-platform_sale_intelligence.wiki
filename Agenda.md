@@ -563,3 +563,12 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 - Confirm deadlines 
 - Set next meeting time 
 - Final questions
+
+---
+---
+##
+# 04/13/2026 - Sprint 2, Class/Individual Assignment
+
+## Purpose:
+- Sprint 2
+- Team Project | (Individual Assignment) | Assignment 3 Unit Testing | April 25
