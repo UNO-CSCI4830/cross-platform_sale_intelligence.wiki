@@ -488,13 +488,13 @@ This allows us to generate pricing recommendations based on trends, similar item
 # Team Project | (Individual Assignment) | Assignment 3 Unit Testing | April 25
 Below is a brief overview of the process, but be sure to refer to the full document to ensure all steps are completed correctly:
 
-Coordinate with your teammates to select a unit testing framework (e.g., JUnit, PyTest, NUnit).
-All team members must use the same framework.
-Individually select one or more classes from your term project (ideally ones you contributed to).
-Choose at least 4 total methods to write unit tests for.
-No two team members should test the same class or methods.
-Write and implement thorough unit tests that:
-Fully cover the selected methods.
-Follow the six principles of good unit tests (e.g., atomic, repeatable, isolated, etc.).
-Pass successfully.
-Create a new GitHub branch (same repository for your group project) named {your_name}_unittest, commit your changes, and push them to your group repository.
+- Coordinate with your teammates to select a unit testing framework (e.g., JUnit, PyTest, NUnit).
+        - All team members must use the same framework.
+- Individually select one or more classes from your term project (ideally ones you contributed to).
+        - Choose at least 4 total methods to write unit tests for.
+        - No two team members should test the same class or methods.
+- Write and implement thorough unit tests that:
+        - Fully cover the selected methods.
+        - Follow the six principles of good unit tests (e.g., atomic, repeatable, isolated, etc.).
+        - Pass successfully.
+- Create a new GitHub branch (same repository for your group project) named {your_name}_unittest, commit your changes, and push them to your group repository.
