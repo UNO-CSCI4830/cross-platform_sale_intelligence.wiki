@@ -1843,7 +1843,7 @@ Notes drafted from meeting recording and transcripts
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
 
-[Watch the Meeting Recording]()
+[Watch the Meeting Recording](https://drive.google.com/file/d/1zX3I737cPFjTan9g_XWFY5LZ6TPgKG-S/view?usp=sharing)
 
 ---
 
