@@ -1801,3 +1801,64 @@ Notes drafted from meeting recording and transcripts
 ##
 
 # 4/6/2026 - Prototype Run and Recording Take 2
+
+**Date:** 2026-04-06 
+**Time:**  PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording]()
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+-  
+
+---
+
+## Purpose
+
+---
+Notes drafted from meeting recording and transcripts
+
+---
+---
+##
+
+# 4/13/2026 - Prototype Run and Recording Take 2
+
+**Date:** 2026-04-06 
+**Time:**  PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording]()
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover
+- Kameela Lawbaugh  
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+-  
+
+---
+
+## Purpose
