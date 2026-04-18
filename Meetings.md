@@ -2002,7 +2002,7 @@ https://www.geeksforgeeks.org/python/pytest-tutorial-testing-python-application-
 ---
 
 ## Purpose
-- Review Sarah’s diagrams
+- Review diagrams
 - Discuss Sprint 2 progress
 - Plan unit testing assignment (individual team task)
 - Schedule final presentation recording
