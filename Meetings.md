@@ -1827,6 +1827,142 @@ Notes drafted from meeting recording and transcripts
 ---
 
 ## Purpose
+- Prepare for Sprint 1 demo/video 
+- Review progress on features 
+- Plan Sprint 2 tasks and priorities 
+
+## Sprint 1 Progress Updates
+### eBay Integration
+- Successfully connected to eBay using a sandbox (dummy) account 
+- OAuth flow working 
+- Plan to demo connection in video 
+- Use incognito mode to avoid login/token issues during recording 
+
+### Front-End Features
+- eBay Connect button confirmed working on front end 
+
+### Listing & Data Structure
+- Listing format aligned with schema 
+- Snapshot table matches listing structure 
+- Ensures compatibility with main branch if needed 
+
+### Structure Diagram
+- Updated for Sprint 1 
+- Includes Depop integration (planned for Sprint 2) 
+- Will present using: 
+	- GitHub branch 
+	- README documentation 
+- More detail to be added for Sprint 2 presentation 
+
+### Pricing Recommendation Tool
+- Working prototype completed 
+- Demo example: typing “AirPods” shows suggested price 
+- Currently: 
+	- Use one listing for demonstration 
+	- Will not explicitly mention limitation in demo 
+
+### Platform Changes
+- Removed: 
+	- Poshmark 
+	- Mercari 
+- Current platforms: 
+	- eBay 
+	- Depop (planned/partial) 
+
+## Demo Video Plan
+- Each member will explain their part while demonstrating 
+- Key talking point: 
+	- Currently connected to eBay 
+	- Plan to expand to Depop (Sprint 2) 
+	- Mention future platform expansion (without over-promising) 
+
+## Messaging Decision
+- Avoid committing to Facebook Marketplace 
+- Use wording like: 
+	- “Potentially” add more platforms 
+	- Focus on Depop for now (similar OAuth system) 
+
+## Recording Decision
+- Likely record in current session and trim video later 
+- Backup plan: re-record if needed 
+
+## Sprint 2 Planning
+### Key Goals
+- Add Depop integration (priority) 
+- Improve scalability 
+- Add user features (notifications, tracking, etc.) 
+
+## Feature Discussions
+### Scalability
+- Measured by: 
+	- Expanding from 1 platform → 2 platforms 
+- Possible additions: 
+	- Active users tracker 
+	- Activity logs 
+
+### Sold Item Tracking
+- Challenges:
+	- No direct buying system in app 
+	- App not running 24/7 
+- Possible solutions:
+	- API polling for inventory changes 
+	- Simulated “sold” status 
+	- Manual refresh button 
+	- Notification system 
+
+### Sales History & Performance
+- Ideas:
+	- Show total sales ($ amount) 
+	- Add dashboard metrics 
+	- Track sold listings once system is implemented 
+
+### Search Improvements
+- Extend search to user’s own listings 
+
+### Password Reset
+- Options:
+- Email reset (more complex) 
+- Simpler fallback: 
+	- Enter old password → set new password 
+
+## Timeline
+- Due date: April 28 
+- Remaining meetings: 
+	- April 13 
+	- April 20 
+	- April 27 
+
+## Weekly Goals (Next Meeting)
+### Individual Tasks
+- Password Reset → complete 
+- Condition Suggestion Tool → build (similar to pricing tool) 
+- Depop Developer Setup → create account + API keys 
+- eBay Listing Integration → continue work 
+- README → improve setup instructions 
+- Documentation/Diagram → expand components 
+
+### Constraints / Challenges
+- No cloud hosting → limited testing (localhost only) 
+- eBay developer account access required 
+- Ngrok dependency for external access 
+- Hard to simulate real-time sales 
+
+### Strategy Moving Forward
+- Focus on small, achievable tasks each week 
+- Prioritize: 
+	- Completing features one at a time 
+- Accept that: 
+	- Not all requirements may be fully completed 
+	- Explanation of limitations is acceptable 
+
+### Feedback Plan
+- Continue working without waiting for instructor feedback 
+- Check discussion posts periodically for updates 
+
+## Final Notes
+- Team aligned and ready to proceed 
+- Next steps clearly defined 
+- Meeting ended with no additional concerns
 
 ---
 Notes drafted from meeting recording and transcripts
@@ -1858,7 +1994,7 @@ Notes drafted from meeting recording and transcripts
 
 ## Absent:
 -  
-
+https://www.geeksforgeeks.org/python/pytest-tutorial-testing-python-application-using-pytest/
 ---
 
 ## Purpose
