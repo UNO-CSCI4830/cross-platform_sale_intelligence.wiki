@@ -1803,14 +1803,12 @@ Notes drafted from meeting recording and transcripts
 # 4/6/2026 - Prototype Run and Recording Take 2
 
 **Date:** 2026-04-06 
-**Time:**  PM 
+**Time:**  8:00 - 9:00 PM 
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
 
 [Watch the Meeting Recording](https://drive.google.com/file/d/1bmV383tygjyT0Y5SKMKc9bYHUN_nj-mE/view?usp=sharing)
----
-
 [Watch the Meeting Recording](https://drive.google.com/file/d/1ywgBvPNDJFl_uxo-dWRUFL9u-tYg3Bot/view?usp=sharing)
 ---
 
@@ -1834,137 +1832,141 @@ Notes drafted from meeting recording and transcripts
 - Plan Sprint 2 tasks and priorities 
 
 ## Sprint 1 Progress Updates
-### eBay Integration
-- Successfully connected to eBay using a sandbox (dummy) account 
-- OAuth flow working 
-- Plan to demo connection in video 
-- Use incognito mode to avoid login/token issues during recording 
+### Platform Integration
+- eBay integration completed using sandbox account
+- OAuth flow functioning correctly
+- Demo will showcase successful connection
+- Incognito mode recommended to avoid token/login issues
 
 ### Front-End Features
-- eBay Connect button confirmed working on front end 
+- eBay connect button fully functional
+### Data & Structure
+- Listing format aligned with database schema
+- Snapshot table matches listing structure
+- Ensures compatibility with main branch
+### System Design
+- Structure diagram updated for Sprint 1
+- Includes planned Depop integration (Sprint 2)
+- Will present via GitHub + README
+### Pricing Tool (Prototype)
+- Functional prototype completed
+- Example: “AirPods” returns price suggestion
+- Demo uses limited dataset (not emphasized in presentation)
+### Platform Scope Updates
+- Removed: Poshmark, Mercari
+- Current scope:
+  - eBay (active)
+  - Depop (planned)
 
-### Listing & Data Structure
-- Listing format aligned with schema 
-- Snapshot table matches listing structure 
-- Ensures compatibility with main branch if needed 
-
-### Structure Diagram
-- Updated for Sprint 1 
-- Includes Depop integration (planned for Sprint 2) 
-- Will present using: 
-	- GitHub branch 
-	- README documentation 
-- More detail to be added for Sprint 2 presentation 
-
-### Pricing Recommendation Tool
-- Working prototype completed 
-- Demo example: typing “AirPods” shows suggested price 
-- Currently: 
-	- Use one listing for demonstration 
-	- Will not explicitly mention limitation in demo 
-
-### Platform Changes
-- Removed: 
-	- Poshmark 
-	- Mercari 
-- Current platforms: 
-	- eBay 
-	- Depop (planned/partial) 
-
-## Demo Video Plan
-- Each member will explain their part while demonstrating 
-- Key talking point: 
-	- Currently connected to eBay 
-	- Plan to expand to Depop (Sprint 2) 
-	- Mention future platform expansion (without over-promising) 
-
-## Messaging Decision
-- Avoid committing to Facebook Marketplace 
-- Use wording like: 
-	- “Potentially” add more platforms 
-	- Focus on Depop for now (similar OAuth system) 
-
-## Recording Decision
-- Likely record in current session and trim video later 
-- Backup plan: re-record if needed 
+## Demo Strategy
+- Each member presents their feature
+- Key messaging:
+  - Currently integrated with eBay
+  - Expanding to Depop in Sprint 2
+  - Future platforms possible (no overcommitment)
 
 ## Sprint 2 Planning
 ### Key Goals
-- Add Depop integration (priority) 
-- Improve scalability 
-- Add user features (notifications, tracking, etc.) 
+- Add Depop integration (NFR5)
+- Implement user-facing features (FR6, FR8, FR9, FR10, FR11)
+- Improve system performance and usability
 
-## Feature Discussions
-### Scalability
-- Measured by: 
-	- Expanding from 1 platform → 2 platforms 
-- Possible additions: 
-	- Active users tracker 
-	- Activity logs 
+## Feature & Requirement Discussions
+### FR12 – Manual Data Refresh
+- Add manual refresh button
+- Necessary due to system not running continuously
+- Enables updated listing and sales data on demand
 
-### Sold Item Tracking
+###FR11 – Sold Item Notification
 - Challenges:
-	- No direct buying system in app 
-	- App not running 24/7 
-- Possible solutions:
-	- API polling for inventory changes 
-	- Simulated “sold” status 
-	- Manual refresh button 
-	- Notification system 
+  - No direct purchasing system
+  - Application not always active
+- Proposed Solutions:
+  - API polling for listing updates
+  - Simulated “sold” status
+  - Trigger notifications after refresh events
 
-### Sales History & Performance
-- Ideas:
-	- Show total sales ($ amount) 
-	- Add dashboard metrics 
-	- Track sold listings once system is implemented 
+### FR10 – Sales History View
+- Display previously sold items
+- Provide item-level historical data
+- Improve transparency for users
 
-### Search Improvements
-- Extend search to user’s own listings 
+### FR9 – Sales Performance Tracking
+- Show total revenue metrics
+- Dashboard-style analytics
+- Track trends and performance over time
 
-### Password Reset
-- Options:
-- Email reset (more complex) 
-- Simpler fallback: 
-	- Enter old password → set new password 
+### FR6 – Search and Filter Listings
+- Enable search across user listings
+- Add filtering options for improved usability
+
+### FR8 – Condition Suggestion Tool
+- Planned similar to pricing tool
+- Suggest item condition based on listing data
+
+## Non-Functional Requirements
+### NFR5 – Scalability
+- Measured by platform expansion
+- Current: 1 platform (eBay)
+- Goal: Add Depop in Sprint 2
+- Future scalability supported via adapter pattern
+- Potential metrics:
+  - Number of platforms supported
+  - System adaptability to new APIs
+
+### NFR3 – Availability
+- System currently runs locally (no cloud hosting)
+- Not available 24/7
+- Impacts real-time features (notifications, tracking)
+- Workarounds:
+  - Manual refresh (FR12)
+  - Simulated updates
 
 ## Timeline
-- Due date: April 28 
-- Remaining meetings: 
-	- April 13 
-	- April 20 
-	- April 27 
+- Final deadline: April 28
+- Remaining meetings:
+  - April 13
+  - April 20
+  - April 27
 
 ## Weekly Goals (Next Meeting)
 ### Individual Tasks
-- Password Reset → complete 
-- Condition Suggestion Tool → build (similar to pricing tool) 
-- Depop Developer Setup → create account + API keys 
-- eBay Listing Integration → continue work 
-- README → improve setup instructions 
-- Documentation/Diagram → expand components 
+- Password Reset - complete
+- Condition Suggestion Tool (FR8) - build
+- Depop Developer Setup - create account + API keys
+- eBay Listing Integration - continue
+- README - improve documentation
+- Diagrams - expand system details
 
-### Constraints / Challenges
-- No cloud hosting → limited testing (localhost only) 
-- eBay developer account access required 
-- Ngrok dependency for external access 
-- Hard to simulate real-time sales 
+## Constraints / Challenges
+- No cloud hosting (local only)
+- eBay developer access required
+- Ngrok dependency
+- Difficulty simulating real-time sales
 
-### Strategy Moving Forward
-- Focus on small, achievable tasks each week 
-- Prioritize: 
-	- Completing features one at a time 
-- Accept that: 
-	- Not all requirements may be fully completed 
-	- Explanation of limitations is acceptable 
+## Strategy Moving Forward
+- Focus on small, achievable tasks
+- Complete features incrementally
+- Clearly explain limitations where needed
 
-### Feedback Plan
-- Continue working without waiting for instructor feedback 
-- Check discussion posts periodically for updates 
+## Sprint Alignment Summary
+### Sprint 1
+- eBay Integration
+- FR12 Manual Data Refresh (partial)
+- Pricing Tool Prototype
+### Sprint 2 (Planned/In Progress)
+- FR6 Search & Filter Listings
+- FR8 Condition Suggestion Tool
+- FR9 Sales Performance Tracking
+- FR10 Sales History View
+- FR11 Sold Item Notification
+- NFR3 Availability considerations
+- NFR5 Scalability (Depop integration)
 
 ## Final Notes
-- Team aligned and ready to proceed 
-- Next steps clearly defined 
-- Meeting ended with no additional concerns
+- Team aligned on priorities
+- Clear plan for Sprint 2 execution
+- No additional concerns
 
 ---
 Notes drafted from meeting recording and transcripts
@@ -1973,10 +1975,10 @@ Notes drafted from meeting recording and transcripts
 ---
 ##
 
-# 4/13/2026 - Prototype Run and Recording Take 2
+# 4/13/2026 - Starting Sprint 2
 
 **Date:** 2026-04-13 
-**Time:**  PM 
+**Time:**  8:00 - 9:00 PM 
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
 **Recorder:** Carrie Pratt 
@@ -2000,6 +2002,149 @@ https://www.geeksforgeeks.org/python/pytest-tutorial-testing-python-application-
 ---
 
 ## Purpose
+- Review Sarah’s diagrams 
+- Discuss Sprint 2 progress 
+- Plan unit testing assignment (individual team task) 
+- Schedule final presentation recording 
+
+## Diagram Updates
+### Diagrams Presented
+- Modular Monolith (Structure Diagram) 
+- Adapter Pattern Diagram 
+- Factory Pattern Diagram 
+### Key Updates
+- Adapter diagram updated: 
+	- Replaced “product features” with platforms 
+- Platforms now reflect actual project scope: 
+	- eBay (working) 
+	- Depop (planned) 
+	- Removed: 
+	 	- Poshmark 
+	 	- Mercari 
+	 	- Facebook Marketplace (too complex) 
+
+## Platform Integration Decisions
+### eBay: 
+- Fully working 
+### Depop: 
+- TBD but expected to be easy 
+- Uses same OAuth flow as eBay 
+- Requires: 
+	- Developer account 
+	- API credentials 
+### Facebook Marketplace: 
+- Not included (uses Graph API - too complex) 
+
+## Database Clarifications
+- Backend uses: 
+	- PostgreSQL (pricing + main data) 
+	- SQLite (user service / issues) 
+- Issue reporting: 
+	- Linked to Google Form 
+	- Some confusion, but confirmed: 
+	 	- Data can be stored in DB 
+	 	- SQLite is acceptable 
+
+## Frontend -- Backend Connection
+- No single script: 
+	- Uses JavaScript (JSX) 
+- Diagram: 
+	- Review code 
+	- Add relevant functions to diagrams 
+
+## Feedback on Diagrams
+- Team agreed: 
+	- Diagrams look good 
+	- Minor updates needed (platform cleanup) 
+
+## Final Presentation Scheduling
+###Conflict
+- One member unavailable Monday (wedding) 
+###Final Decision
+- Friday, April 24 at 8:30 PM 
+- Will record final presentation then 
+- No meeting needed on Monday after recording 
+
+## Unit Testing Assignment (Individual)
+### Requirements
+- Use same testing framework 
+- Each person: 
+	- Tests 1 class 
+	- Writes ≥ 4 unit tests 
+	- Uses different class than others 
+- Must: 
+	- Follow unit testing principles 
+	- Push to separate GitHub branch 
+
+### Framework Decision
+- PyTest selected 
+- Will be added to: 
+	- requirements.txt 
+
+## Classes Assigned
+- Each member selected a class to test:
+	- User Create 
+	- User Login 
+	- User Profile 
+	- Password Update 
+	- Listing Response 
+	- Issue-related functions 
+- Not testing:
+	- Platform connection classes (too complex with tokens) 
+
+### Testing Considerations
+- Focus on: 
+	- Function outputs (e.g., HTTP responses) 
+	- DB writes 
+- Screenshots required for submission 
+- Team may collaborate informally if needed 
+
+## Sprint 2 Progress Review
+### Completed
+- Password Reset (basic version: old password - new password) 
+- Data Refresh logic (assumed working) 
+
+### In Progress
+- FR8 Condition Suggestion Tool 
+	- Backend done 
+	- Frontend connection pending 
+- Search & Filter Listings 
+
+### Not Started / Challenging
+- Sold Item Notification 
+- Sales History View 
+- Performance Tracking 
+
+### NFR5 Scalability
+- Measured by: 
+	- Adding Depop (second platform) 
+
+### Challenges
+- Limited time (only 2 class meetings left) 
+- Late assignment releases 
+- Complex requirements (testing + sprint overlap) 
+- Lack of clear guidance/examples 
+
+## Weekly Focus
+- Complete: 
+	- Condition suggestion frontend 
+	- Search/filter feature 
+	- Begin unit tests 
+- Set up: 
+	- Depop developer account 
+
+## General Discussion Highlights
+- Frustration with: 
+	- Format/timing 
+	- Lack of practice examples 
+	- Unclear project expectations 
+- Agreement: 
+	- Continue progressing without waiting for feedback 
+
+## Final Notes
+- Tasks assigned and understood 
+- Presentation scheduled 
+- Sprint 2 priorities clarified
 
 ---
 Notes drafted from meeting recording and transcripts
