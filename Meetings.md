@@ -1877,7 +1877,7 @@ Notes drafted from meeting recording and transcripts
 - Necessary due to system not running continuously
 - Enables updated listing and sales data on demand
 
-###FR11 – Sold Item Notification
+### FR11 – Sold Item Notification
 - Challenges:
   - No direct purchasing system
   - Application not always active
@@ -2002,149 +2002,95 @@ https://www.geeksforgeeks.org/python/pytest-tutorial-testing-python-application-
 ---
 
 ## Purpose
-- Review Sarah’s diagrams 
-- Discuss Sprint 2 progress 
-- Plan unit testing assignment (individual team task) 
-- Schedule final presentation recording 
+- Review Sarah’s diagrams
+- Discuss Sprint 2 progress
+- Plan unit testing assignment (individual team task)
+- Schedule final presentation recording
 
 ## Diagram Updates
 ### Diagrams Presented
-- Modular Monolith (Structure Diagram) 
-- Adapter Pattern Diagram 
-- Factory Pattern Diagram 
+- Modular Monolith (Structure Diagram)
+- Adapter Pattern Diagram
+- Factory Pattern Diagram
 ### Key Updates
-- Adapter diagram updated: 
-	- Replaced “product features” with platforms 
-- Platforms now reflect actual project scope: 
-	- eBay (working) 
-	- Depop (planned) 
-	- Removed: 
-	 	- Poshmark 
-	 	- Mercari 
-	 	- Facebook Marketplace (too complex) 
+- Adapter diagram updated:
+  - Replaced “product features” with platforms
+- Platforms now reflect actual scope:
+  - eBay (working)
+  - Depop (planned)
+- Removed:
+  - Poshmark
+  - Mercari
+  - Facebook Marketplace (too complex)
 
 ## Platform Integration Decisions
-### eBay: 
-- Fully working 
-### Depop: 
-- TBD but expected to be easy 
-- Uses same OAuth flow as eBay 
-- Requires: 
-	- Developer account 
-	- API credentials 
-### Facebook Marketplace: 
-- Not included (uses Graph API - too complex) 
-
-## Database Clarifications
-- Backend uses: 
-	- PostgreSQL (pricing + main data) 
-	- SQLite (user service / issues) 
-- Issue reporting: 
-	- Linked to Google Form 
-	- Some confusion, but confirmed: 
-	 	- Data can be stored in DB 
-	 	- SQLite is acceptable 
-
-## Frontend -- Backend Connection
-- No single script: 
-	- Uses JavaScript (JSX) 
-- Diagram: 
-	- Review code 
-	- Add relevant functions to diagrams 
-
-## Feedback on Diagrams
-- Team agreed: 
-	- Diagrams look good 
-	- Minor updates needed (platform cleanup) 
-
-## Final Presentation Scheduling
-###Conflict
-- One member unavailable Monday (wedding) 
-###Final Decision
-- Friday, April 24 at 8:30 PM 
-- Will record final presentation then 
-- No meeting needed on Monday after recording 
-
-## Unit Testing Assignment (Individual)
-### Requirements
-- Use same testing framework 
-- Each person: 
-	- Tests 1 class 
-	- Writes ≥ 4 unit tests 
-	- Uses different class than others 
-- Must: 
-	- Follow unit testing principles 
-	- Push to separate GitHub branch 
-
-### Framework Decision
-- PyTest selected 
-- Will be added to: 
-	- requirements.txt 
-
-## Classes Assigned
-- Each member selected a class to test:
-	- User Create 
-	- User Login 
-	- User Profile 
-	- Password Update 
-	- Listing Response 
-	- Issue-related functions 
-- Not testing:
-	- Platform connection classes (too complex with tokens) 
-
-### Testing Considerations
-- Focus on: 
-	- Function outputs (e.g., HTTP responses) 
-	- DB writes 
-- Screenshots required for submission 
-- Team may collaborate informally if needed 
+### eBay
+- Fully working
+### Depop
+- Planned for Sprint 2
+- Expected to be similar to eBay (OAuth flow)
+- Requires developer account + API credentials
+### Facebook Marketplace
+- Not included (Graph API too complex)
 
 ## Sprint 2 Progress Review
 ### Completed
-- Password Reset (basic version: old password - new password) 
-- Data Refresh logic (assumed working) 
+- Password Reset (basic version: old password → new password)
+- FR12 – Manual Data Refresh (logic assumed working)
 
 ### In Progress
-- FR8 Condition Suggestion Tool 
-	- Backend done 
-	- Frontend connection pending 
-- Search & Filter Listings 
-
+- FR8 – Condition Suggestion Tool
+  - Backend complete
+  - Frontend connection pending
+- FR6 – Search and Filter Listings
+  - Development ongoing
 ### Not Started / Challenging
-- Sold Item Notification 
-- Sales History View 
-- Performance Tracking 
+- FR11 – Sold Item Notification
+- FR10 – Sales History View
+- FR9 – Sales Performance Tracking
 
-### NFR5 Scalability
-- Measured by: 
-	- Adding Depop (second platform) 
+## Non-Functional Requirements
+### NFR5 – Scalability
+- Measured by adding another platform
+- Current: eBay
+- Goal: add Depop
+- Adapter pattern supports future expansion
+### NFR3 – Availability
+- System runs locally (no cloud hosting)
+- Not available 24/7
+- Impacts real-time features
 
-### Challenges
-- Limited time (only 2 class meetings left) 
-- Late assignment releases 
-- Complex requirements (testing + sprint overlap) 
-- Lack of clear guidance/examples 
+## Unit Testing Assignment (Individual)
+### Requirements
+- Use PyTest
+- Each person:
+  - Test 1 class
+  - Write at least 4 unit tests
+  - Use separate GitHub branch
+### Focus Areas
+- Function outputs (HTTP responses)
+- Database writes
+- Core logic
+
+## Final Presentation Scheduling
+- Friday, April 24 at 8:30 PM
+- One recording session planned
 
 ## Weekly Focus
-- Complete: 
-	- Condition suggestion frontend 
-	- Search/filter feature 
-	- Begin unit tests 
-- Set up: 
-	- Depop developer account 
+- Complete FR8 frontend
+- Continue FR6 search/filter
+- Begin unit testing
+- Set up Depop developer account
 
-## General Discussion Highlights
-- Frustration with: 
-	- Format/timing 
-	- Lack of practice examples 
-	- Unclear project expectations 
-- Agreement: 
-	- Continue progressing without waiting for feedback 
+##Challenges
+- Limited time remaining
+- Overlapping assignments
+- Some unclear expectations
 
 ## Final Notes
-- Tasks assigned and understood 
-- Presentation scheduled 
-- Sprint 2 priorities clarified
+- Team aligned on Sprint 2 priorities
+- Tasks assigned and understood
+- Continue working without waiting for feedback
 
 ---
 Notes drafted from meeting recording and transcripts
