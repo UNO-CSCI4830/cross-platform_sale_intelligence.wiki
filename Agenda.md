@@ -570,6 +570,161 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 # 04/13/2026 - Sprint 2, Class/Individual Assignment
 
 ## Purpose:
-- Sarah Diagram questions
+- Diagram questions
 - Sprint 2
 - Team Project | (Individual Assignment) | Assignment 3 Unit Testing | April 25
+- Confirm priorities for Sprint 2
+- Quick check-in on individual progress
+
+## Sprint 1 Demo Follow-Up
+- Status of demo video
+- Was it recorded/edited successfully?
+- Any issues with eBay demo or OAuth flow?
+- Final adjustments (if needed)
+- Submission readiness check
+
+## Progress Updates
+- Each member shares updates on assigned tasks:
+- Password Reset feature
+- Condition Suggestion Tool
+- Depop developer setup (account + API keys)
+- eBay listing integration progress
+- README improvements
+- Documentation/diagram updates
+
+## Architectural Diagrams Discussion
+- Review current system/structure diagram
+- Ensure alignment with:
+- Current eBay integration
+- Planned Depop integration
+- Identify missing components or unclear areas
+- Discuss level of detail needed for Sprint 2
+- Decide updates for:
+- Components (APIs, backend, frontend)
+- Data flow between systems
+- Assign ownership for diagram updates and documentation
+
+## Depop Integration (Priority Focus)
+- Status of setup and API access
+- Plan for OAuth connection (compare with eBay)
+- Next development steps
+- Assign clear responsibilities
+
+## Feature Development Discussion
+### A. Scalability
+- Strategy for supporting multiple platforms
+- Ideas for tracking users/activity logs
+### B. Sold Item Tracking
+- Decide approach:
+- API polling
+- Manual refresh
+- Simulated “sold” status
+- Define realistic implementation plan
+### C. Search Improvements
+- Extending search to user listings
+### D. Sales Dashboard (if time)
+- Metrics to include (total sales, performance)
+
+## Constraints & Problem Solving
+- Localhost limitations
+- Ngrok usage
+- eBay developer access issues
+- Real-time data challenges
+
+## Sprint 2 Task Planning
+- Break down tasks for the week
+- Assign responsibilities
+- Set small, achievable goals
+- Prioritize:
+- Depop integration
+- Core feature completion
+
+## Timeline Check
+- Review deadlines:
+- April 20 (next checkpoint)
+- April 27 (final meeting)
+- April 28 (due date)
+- Adjust plan if needed
+
+## Wrap-Up & Next Steps
+- Confirm individual responsibilities
+- Identify any blockers
+- Plan communication before next meeting
+
+---
+---
+##
+# 04/20/2026 - Sprint 2 Last Preparations
+
+## Quick Check-In
+- Attendance 
+- Any urgent updates or blockers 
+
+## Sprint 2 Progress Updates
+- Status updates from each team member 
+- Focus areas: 
+- Condition Suggestion Tool (frontend connection) 
+- Search & Filter Listings 
+- Any progress on: 
+- Sold Item Notification 
+- Sales History View 
+- Performance Tracking 
+- Identify blockers + support needed 
+
+## Unit Testing Assignment Check
+- Confirm: 
+- Assigned classes for each member 
+- Progress on writing ≥4 tests 
+- Ensure: 
+- PyTest setup is working 
+- Tests follow unit testing principles 
+- Separate GitHub branches are being used 
+- Questions or issues with: 
+- DB testing 
+- HTTP response validation 
+- Reminder: 
+- Screenshots required 
+
+## Depop Integration Setup
+- Status of: 
+- Developer account creation 
+- API credentials 
+- Next steps for integration 
+- Confirm OAuth flow understanding (similar to eBay) 
+
+## Diagram Updates
+- Progress on updating diagrams with frontend/backend connections 
+- Team feedback: 
+- Any final edits needed before presentation 
+
+## Final Presentation Planning
+- Confirm: 
+- Recording date/time: Friday, April 24 at 8:30 PM 
+- Assign: 
+- Speaking roles 
+- Sections of presentation 
+- Discuss: 
+- Slides/demo readiness 
+- What still needs to be completed before recording 
+
+## Priorities Before Next Class
+- Finalize weekly goals: 
+- Complete condition suggestion frontend 
+- Continue search/filter feature 
+- Begin/continue unit tests 
+- Set up Depop 
+
+## Open Discussion / Questions
+- Address concerns: 
+- Project expectations 
+- Testing requirements 
+- Quick clarifications before next work session 
+
+## Wrap-Up 
+- Confirm action items 
+- Next meeting time (if needed) 
+
+---
+---
+##
+# Date
