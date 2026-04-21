@@ -498,3 +498,8 @@ This allows us to generate pricing recommendations based on trends, similar item
       - Follow the six principles of good unit tests (e.g., atomic, repeatable, isolated, etc.).
       - Pass successfully.
 - Create a new GitHub branch (same repository for your group project) named {your_name}_unittest, commit your changes, and push them to your group repository.
+
+---
+
+# Sprint 2 | April 28 DUE DATE CHANGE April 25
+### Will add requirements when they become available
