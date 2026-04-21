@@ -2098,3 +2098,27 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
+# 4/13/2026 - Starting Sprint 2
+
+**Date:** 2026-04-13 
+**Time:**  8:00 - 9:00 PM 
+**Location:** Zoom 
+**Facilitator:** Carrie Pratt 
+**Recorder:** Carrie Pratt 
+
+[Watch the Meeting Recording](https://drive.google.com/file/d/1VniSon91YGPo72s3YpInQfXG6NNQjJ7a/view?usp=sharing)
+
+---
+
+## Attendees
+- Tim Anglen 
+- Aaron Hoover 
+- Zach Logan 
+- Sarah Nakamura 
+- Carrie Pratt 
+- Emily Pratt 
+
+## Absent:
+- Kameela Lawbaugh
+
+## Purpose
