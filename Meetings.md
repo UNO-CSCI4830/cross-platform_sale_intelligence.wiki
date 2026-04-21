@@ -2098,9 +2098,9 @@ Notes drafted from meeting recording and transcripts
 ---
 ---
 ##
-# 4/13/2026 - Starting Sprint 2
+# 4/20/2026 - Starting Sprint 2
 
-**Date:** 2026-04-13 
+**Date:** 2026-04-20 
 **Time:**  8:00 - 9:00 PM 
 **Location:** Zoom 
 **Facilitator:** Carrie Pratt 
