@@ -727,4 +727,13 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 ---
 ---
 ##
-# Date
+# 04/24/2026 - Sprint 2 Recording
+
+## Quick Check-In
+- Attendance 
+- Any urgent updates or blockers 
+
+## Sprint 2 Progress Updates
+- Discuss if ready to record
+- All documentation is updated and ready to turn-in
+- Discuss final information and plans for rest of the semester
