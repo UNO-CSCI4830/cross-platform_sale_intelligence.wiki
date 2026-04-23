@@ -2122,3 +2122,120 @@ Notes drafted from meeting recording and transcripts
 - Kameela Lawbaugh
 
 ## Purpose
+- Prepare the the final Sprint 2 
+
+# Final Project Grading & Evaluation scheme
+Criterion | Rubrics | Pts
+Features | How well were the features implemented? Do the features fulfill the proposal? | 100
+Software design | How is the software designed? Is the architecture appropriate? Does the project follow any software design principles taught in the class? | 100
+Unit testing | How well do unit tests cover the software? | 50
+Code reviews | Did teammates review each commit? Was there active participation in those code reviews? | 50
+Coding convention | Is the codebase well organized? Is code well-indented? Are the file names descriptive? Do the identities have meaningful and descriptive names? | 25
+Bug management | Did the team actively manage a bug repository? How many bugs were posted? How were those bugs resolved? | 25
+Documentation | Two primary documents are expected: i) readme.md file for the functionalities and purpose; ii) installation. md describing the system requirements | 25
+Product Backlog | How well did the team manage and update its product backlog? | 25
+Sprint planning | How well were the minutes of the sprint planning meetings maintained and reported? | 25
+Collaboration | Was there rapport among the team members? Did they share the workload fairly? Were all members actively participating? | 25
+Scrum meetings | Did the team do scrum meetings? Were the minutes of those meetings maintained adequately? | 25
+Sprint Retrospective | Did the team do sprint retrospective meetings? Were minutes for those meetings maintained? Did the team follow up on the plans of action? | 25
+|    | Total 500
+
+---
+
+# Unit Testing & GitHub Workflow
+## Key Discussion Points
+- Walkthrough on how to push unit test files to a branch using VS Code: 
+	- Ensure correct branch is selected 
+	- Stage changes → add commit message → commit → git push 
+- Reminder: 
+	- Commit messages cannot start with “#” 
+	- Must include a valid message (e.g., “added test_main.py”) 
+## Assignment Requirement Clarification
+- For “links to comment messages”: 
+	- Must copy the full GitHub commit URL (not partial link) 
+	- This link should take the instructor directly to the commit 
+
+# Unit Testing Issues & Solutions
+## Common Problems Encountered
+- Import/module errors 
+- Missing virtual environment (venv) 
+- PyTest not running correctly 
+- Confusion between Mac vs Windows commands 
+## Solutions Identified
+- Create and activate virtual environment: 
+- Mac/Linux: 
+	- python3 -m venv venv 
+	- source venv/bin/activate 
+- Install dependencies: 
+	- pip install -r requirements.txt 
+- Run tests: 
+	- pytest OR python -m pytest (Mac workaround) 
+- Remove unnecessary imports causing errors 
+- Ensure correct Python interpreter (venv selected in VS Code) 
+## Notes
+- PyTest successfully ran, but some tests failed (expected due to setup issues) 
+- Recommendation: keep unit tests simple (e.g., basic assertions) 
+
+---
+
+# Sprint 2 Progress
+## Updates
+- Unit testing assignment mostly completed 
+- Some members still debugging and finalizing tests 
+- Plan to complete remaining work by Friday 
+## Upcoming Deadlines
+- Project due around April 30 
+- Final exam expected around May 5 
+- Possible scheduling conflicts due to presentations and availability 
+
+# External Integration (Depop API)
+## Outcome
+- Depop integration not possible 
+	- No sandbox/API access available (even for companies) 
+## Decisions
+- Keep Depop in diagrams but: 
+	- Use dashed lines 
+- Label as: 
+	- “API not available” or 
+	- “Sandbox unavailable” 
+- Proceed with eBay-only integration 
+## Documentation
+- Clearly state: 
+	- Team attempted integration 
+	- Contacted company 
+	- Access was denied 
+
+# Project & Diagram Updates
+- Diagrams will be updated to reflect: 
+	- Depop limitation 
+	- Revised architecture 
+- Team will: 
+	- Share updates in branch 
+	- Review before merging to main 
+
+# Communication Plan
+- Carrie will: 
+- Email professor about: 
+	- Opening next sprint earlier 
+	- Scheduling presentation 
+- Team will: 
+	- Share updates via group chat 
+	- Provide screenshots/emails for documentation 
+
+# Grading Concerns
+## General Feedback
+- Team collaboration is strong and positive 
+- Frustration expressed regarding: 
+	- Assignment clarity 
+	- Lack of instruction/guidance 
+	- Grading transparency 
+
+# Action Items
+- Finalize unit tests 
+- Clean up imports and environment setup 
+- Update diagrams with Depop changes 
+- Document API limitation clearly 
+- Push updates to branch 
+- Review and merge to main 
+- Email professor (Carrie) 
+- Prepare for presentation
