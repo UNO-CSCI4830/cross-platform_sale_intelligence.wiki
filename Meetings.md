@@ -2125,20 +2125,21 @@ Notes drafted from meeting recording and transcripts
 - Prepare the the final Sprint 2 
 
 # Final Project Grading & Evaluation scheme
-Criterion | Rubrics | Pts
-Features | How well were the features implemented? Do the features fulfill the proposal? | 100
-Software design | How is the software designed? Is the architecture appropriate? Does the project follow any software design principles taught in the class? | 100
-Unit testing | How well do unit tests cover the software? | 50
-Code reviews | Did teammates review each commit? Was there active participation in those code reviews? | 50
-Coding convention | Is the codebase well organized? Is code well-indented? Are the file names descriptive? Do the identities have meaningful and descriptive names? | 25
-Bug management | Did the team actively manage a bug repository? How many bugs were posted? How were those bugs resolved? | 25
-Documentation | Two primary documents are expected: i) readme.md file for the functionalities and purpose; ii) installation. md describing the system requirements | 25
-Product Backlog | How well did the team manage and update its product backlog? | 25
-Sprint planning | How well were the minutes of the sprint planning meetings maintained and reported? | 25
-Collaboration | Was there rapport among the team members? Did they share the workload fairly? Were all members actively participating? | 25
-Scrum meetings | Did the team do scrum meetings? Were the minutes of those meetings maintained adequately? | 25
-Sprint Retrospective | Did the team do sprint retrospective meetings? Were minutes for those meetings maintained? Did the team follow up on the plans of action? | 25
-|    | Total 500
+| Criterion | Rubrics | Pts |
+|---|---|---|
+| Features | How well were the features implemented? Do the features fulfill the proposal? | 100 |
+| Software design | How is the software designed? Is the architecture appropriate? Does the project follow any software design principles taught in the class? | 100 |
+| Unit testing | How well do unit tests cover the software? | 50 |
+| Code reviews | Did teammates review each commit? Was there active participation in those code reviews? | 50 |
+| Coding convention | Is the codebase well organized? Is code well-indented? Are the file names descriptive? Do the identities have meaningful and descriptive names? | 25 |
+| Bug management | Did the team actively manage a bug repository? How many bugs were posted? How were those bugs resolved? | 25 |
+| Documentation | Two primary documents are expected: i) readme.md file for the functionalities and purpose; ii) installation. md describing the system requirements | 25 |
+| Product Backlog | How well did the team manage and update its product backlog? | 25 |
+| Sprint planning | How well were the minutes of the sprint planning meetings maintained and reported? | 25 |
+| Collaboration | Was there rapport among the team members? Did they share the workload fairly? Were all members actively participating? | 25 |
+| Scrum meetings | Did the team do scrum meetings? Were the minutes of those meetings maintained adequately? | 25 |
+| Sprint Retrospective | Did the team do sprint retrospective meetings? Were minutes for those meetings maintained? Did the team follow up on the plans of action? | 25 |
+|    | Total | 500 |
 
 ---
 
