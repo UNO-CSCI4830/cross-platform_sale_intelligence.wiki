@@ -522,36 +522,32 @@ This allows us to generate pricing recommendations based on trends, similar item
 ---
 
 # For documentation, here is a layout of some items you may be concerned about:
-### Try to make it not more than 4 pages (doable)
-### GitHub URL of your repository (easy to retrieve)
-### Make mostly updated branch (where all FRs are implemented, i.e., development/main) as the default branch (I believe this is main.py)
-### Public link to the website or publicly available application (it is not mandatory but suggested) (the way this is worded … we have to have a working project that anyone can run???) if you make any website, you can make it free hosting or, if you have any application (i.e., android, ios, windows, Linux, etc), you can share the application file (i.e., .exe, .apk, etc) of the application
-### Sprint plans for your sprint 1, and sprint 2 --- in your repository wiki section (I’ll get organized from notes)
-### Scrum meeting minutes through your sprint 1, sprint 2 --- in your repository wiki section (I’ll get organized from notes)
-### Sprint retrospective meetings minutes for your sprint 1,  sprint 2 --- in your repository wiki section (I’ll get organized from notes)
-### Close all the issues; if any of them are not completed, please provide comments for that --- under your Issues tab. (This is pretty much done, just a few to leave end comments on)
-### Provide the final version link (exact URL) of all your FRs and NFRs. Provide each of them separately. (not sur what he is looking for – isn’t this our main.py? – we have each FR and NFR marked in the code)
-project complementary documents, including the SRS file, readme file, and installation file --- in your repository code section. (I’ll this is done – will need to double check)
-All the code files are in your repository code section. (Are we good on this one?)
-Contributor check: if you are still not shown as a contributor in your team repository, please ask your repository maintainer to add you. If you encounter problems to do so, please let me know. (I believe we are good)
-Apart from the GitHub contribution, please also mention which part is done by whom (I’ll set up a table for everyone to fill out)
-Add all code review links (Pull Request links) properly. (Need to double check)
-All the commit links should be correct; Otherwise, your group may lose points. (Need to double check)
-add bug management documents (Need to double check)
-add product backlogs (Need to double check)
- 
+- Try to make it not more than 4 pages (doable)
+- GitHub URL of your repository (easy to retrieve)
+- Make mostly updated branch (where all FRs are implemented, i.e., development/main) as the default branch (I believe this is main.py)
+- Public link to the website or publicly available application (it is not mandatory but suggested) (the way this is worded … we have to have a working project that anyone can run???) if you make any website, you can make it free hosting or, if you have any application (i.e., android, ios, windows, Linux, etc), you can share the application file (i.e., .exe, .apk, etc) of the application
+- Sprint plans for your sprint 1, and sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+- Scrum meeting minutes through your sprint 1, sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+- Sprint retrospective meetings minutes for your sprint 1,  sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+- Close all the issues; if any of them are not completed, please provide comments for that --- under your Issues tab. (This is pretty much done, just a few to leave end comments on)
+- Provide the final version link (exact URL) of all your FRs and NFRs. Provide each of them separately. (not sur what he is looking for – isn’t this our main.py? – we have each FR and NFR marked in the code)
+- Project complementary documents, including the SRS file, readme file, and installation file --- in your repository code section. (I’ll this is done – will need to double check)
+- All the code files are in your repository code section. (Are we good on this one?)
+- Contributor check: if you are still not shown as a contributor in your team repository, please ask your repository maintainer to add you. If you encounter problems to do so, please let me know. (I believe we are good)
+- Apart from the GitHub contribution, please also mention which part is done by whom (I’ll set up a table for everyone to fill out)
+- Add all code review links (Pull Request links) properly. (Need to double check)
+- All the commit links should be correct; Otherwise, your group may lose points. (Need to double check)
+- Add bug management documents (Need to double check)
+- Add product backlogs (Need to double check)
 
- 
+---
 
-Each group will present a live demo of their full project implementation
+# Each group will present a live demo of their full project implementation
+##Some guidelines for the presentation:
+### Maximum 14-minute presentation. Split into 2/3 mins per group member. 
+- Present your project implementation and live demo
+- Do not use any slides 
+- Do not need to explain code during the presentation, but you can explain during the question-answering session 
+- A structured distribution of responsibilities among the members (basically, you need to point out who did what part of the project)
 
-Some guidelines for the presentation:
-
- 
-Maximum 14-minute presentation. Split into 2/3 mins per group member. 
-* Present your project implementation and live demo
-* Do not use any slides 
-* Do not need to explain code during the presentation, but you can explain during the question-answering session 
-A structured distribution of responsibilities among the members (basically, you need to point out who did what part of the project)
-
-*Everyone must participate (either in synchronous or video recording). If you do not participate, you will lose full points! Everyone must introduce themselves before giving their speeches
+### Everyone must participate (either in synchronous or video recording). If you do not participate, you will lose full points! Everyone must introduce themselves before giving their speeches
