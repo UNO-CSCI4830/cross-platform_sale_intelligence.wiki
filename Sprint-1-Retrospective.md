@@ -9,14 +9,3 @@
 ## Improvements
 - Better task clarity per sprint 
 - Earlier integration testing 
-___
-___
-##
-___
-# Sprint 2 Retrospective
-## What went well
-- 
-## What didn’t
-- 
-## Improvements
-- 
