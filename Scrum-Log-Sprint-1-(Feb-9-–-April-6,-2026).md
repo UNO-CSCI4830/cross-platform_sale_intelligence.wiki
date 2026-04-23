@@ -47,26 +47,26 @@
 ### Sprint Goal: Define scope, finalize presentation, and align on tools and workflow.
 ## Weekly Assignments & Contributions
 - Carrie Pratt
-•	Led meetings and documentation 
-•	Updated presentation and timeline 
-•	Contacted instructor for scheduling 
-•	Converted documents to PowerPoint 
+	- Led meetings and documentation 
+	- Updated presentation and timeline 
+	- Contacted instructor for scheduling 
+	- Converted documents to PowerPoint 
 - Emily Pratt
-•	Contributed to presentation edits 
-•	Helped define frontend direction 
+	- Contributed to presentation edits 
+	- Helped define frontend direction 
 - Aaron Hoover
-•	Reviewed backend feasibility and tech stack 
+	- Reviewed backend feasibility and tech stack 
 - Kameela Lawbaugh
-•	Provided input on data/AI feasibility 
-•	Reviewed pricing feature ideas
+	- Provided input on data/AI feasibility 
+	- Reviewed pricing feature ideas
 - Zach Logan
-•	Provided input on data/AI feasibility 
-•	Reviewed pricing feature ideas
+	- Provided input on data/AI feasibility 
+	- Reviewed pricing feature ideas
 - Sarah Nakamura
-•	Helped define system structure and workflow ideas
-•	Clarify “connect listings” feature 
+	- Helped define system structure and workflow ideas
+	- Clarify “connect listings” feature 
 - Tim Anglen
-•	Reviewed project plan and provided QA perspective 
+	- Reviewed project plan and provided QA perspective 
 
 ## Deliverables
 - Finalized presentation 
@@ -89,6 +89,8 @@
 - eBay API integration (basic) 
 - Frontend–backend connection 
 
+---
+
 ## Weekly Progress Highlights
 ### Week 1–2 (Feb 16 – Feb 23) - Getting Started
 - React wireframe created 
@@ -97,26 +99,28 @@
 - SRS document started 
 ### Assignments
 - Emily Pratt
-•	Created React wireframe 
-•	Designed dashboard layout
-•	Share GitHub repo 
+	- Created React wireframe 
+	- Designed dashboard layout
+	- Share GitHub repo 
 - Aaron Hoover
-•	Initialized FastAPI backend 
+	- Initialized FastAPI backend 
 - Kameela Lawbaugh
-•	Drafted condition rating system 
-•	Began database documentation setup 
+	- Drafted condition rating system 
+	- Began database documentation setup 
 - Zach Logan
-•	Began data structure planning 
+	- Began data structure planning 
 - Sarah Nakamura
-•	Define branching workflow 
-•	Created architecture diagram draft 
+	- Define branching workflow 
+	- Created architecture diagram draft 
 - Tim Anglen
-•	Reviewed wireframes
-•	QA feedback 
+	- Reviewed wireframes
+	- QA feedback 
 - Carrie Pratt
-•	Organized SRS document 
-•	Set up team collaboration structure
-•	Create check-in system 
+	- Organized SRS document 
+	- Set up team collaboration structure
+	- Create check-in system 
+
+---
 
 ## Week 3 (Feb 23 – March 2) - Front-End Progress Review, Backend Setup & SRS Work Session 
 - Dashboard UI functional 
@@ -126,26 +130,28 @@
 
 ### Assignments
 - Emily Pratt
-•	Built dashboard UI (React) 
-•	Added listing features (title, price, sorting, shipping, image) 
+	- Built dashboard UI (React) 
+	- Added listing features (title, price, sorting, shipping, image) 
 - Aaron Hoover
-•	Implemented backend authentication setup 
-•	Began password hashing (bcrypt) 
+	- Implemented backend authentication setup 
+	- Began password hashing (bcrypt) 
 - Kameela Lawbaugh
-•	Worked on backend merge issues 
-•	Continued API research 
+	- Worked on backend merge issues 
+	- Continued API research 
 - Zach Logan
-•	Researched eBay API (Buying API focus) 
+	- Researched eBay API (Buying API focus) 
 - Sarah Nakamura
-•	Expanded system architecture diagram 
-vTim Anglen
-•	Attempted local testing 
-•	Identified environment limitations 
-•	Test frontend
+	- Expanded system architecture diagram 
+- Tim Anglen
+	- Attempted local testing 
+	- Identified environment limitations 
+	- Test frontend
 - Carrie Pratt
-•	Drafted SRS requirements
-•	Submit SRS 
-•	Coordinated documentation formatting 
+	- Drafted SRS requirements
+	- Submit SRS 
+	- Coordinated documentation formatting 
+
+---
 
 ## Week 4 (March 2 – March 9) - Introductions
 - Login/signup working (backend + partial frontend) 
@@ -154,24 +160,26 @@ vTim Anglen
 - Integration issues identified 
 ### Assignments
 - Emily Pratt
-•	Built login/signup UI 
-•	Fixed frontend branch issues
-•	Connect frontend/backend  
+	- Built login/signup UI 
+	- Fixed frontend branch issues
+	- Connect frontend/backend  
 - Aaron Hoover
-•	Implemented SQLite database 
-•	Completed login/signup backend logic
-•	Connect frontend/backend  
+	- Implemented SQLite database 
+	- Completed login/signup backend logic
+	- Connect frontend/backend  
 - Kameela Lawbaugh
-•	Worked on eBay API integration (Selling API) 
+	- Worked on eBay API integration (Selling API) 
 - Zach Logan
-•	Pulled sample pricing data from eBay API 
+	- Pulled sample pricing data from eBay API 
 - Sarah Nakamura
-•	Continued refining architecture diagram 
+	- Continued refining architecture diagram 
 - Tim Anglen
-•	Verified NPM setup and testing process 
+	- Verified NPM setup and testing process 
 - Carrie Pratt
-•	Updated Sprint tracking in SRS 
-•	Organized backlog into Sprint 1 vs Sprint 2 
+	- Updated Sprint tracking in SRS 
+	- Organized backlog into Sprint 1 vs Sprint 2 
+
+---
 
 ## Week 5 (March 9 – March 16) - SRS Work Session Results
 - Frontend features expanded (image upload, sorting, logout) 
@@ -180,23 +188,23 @@ vTim Anglen
 - Git workflow improved (PR reviews required) 
 ### Assignments
 - Emily Pratt
-•	Added image upload 
-•	Implemented sorting & logout UI 
-•	Improved listing features 
+	- Added image upload 
+	- Implemented sorting & logout UI 
+	- Improved listing features 
 - Aaron Hoover
-•	Finalized authentication endpoints 
-•	Implemented token-based login 
+	- Finalized authentication endpoints 
+	- Implemented token-based login 
 - Kameela Lawbaugh
-•	Continued API integration + merge fixes 
+	- Continued API integration + merge fixes 
 - Zach Logan
-•	Developed pricing recommendation logic 
+	- Developed pricing recommendation logic 
 - Sarah Nakamura
-•	Designed API/system interaction diagrams 
+	- Designed API/system interaction diagrams 
 - Tim Anglen
-•	Began QA testing planning 
+	- Began QA testing planning 
 - Carrie Pratt
-•	Managed SRS finalization 
-•	Submitted assignment 
+	- Managed SRS finalization 
+	- Submitted assignment 
 
 ---
 
@@ -207,64 +215,72 @@ vTim Anglen
 - Git workflow improved (PR reviews required) 
 ### Assignments
 - Emily Pratt
-•	Connected frontend features to backend 
-•	Improved UI functionality 
-•	Complete integration
+	- Connected frontend features to backend 
+	- Improved UI functionality 
+	- Complete integration
 - Aaron Hoover
-•	Debugged backend integration issues
-•	Complete integration 
+	- Debugged backend integration issues
+	- Complete integration 
 - Kameela Lawbaugh
-•	Worked on API authentication
+	- Worked on API authentication
 - Zach Logan
-•	Finalized pricing feature dataset
-•	Tokens 
+	- Finalized pricing feature dataset
+	- Tokens 
 - Sarah Nakamura
-•	Refined architecture diagrams 
+	- Refined architecture diagrams 
 - Tim Anglen
-•	Tested system behavior and usability 
+	- Tested system behavior and usability 
 - Carrie Pratt
-•	Coordinated integration progress 
-•	Prepared for demo 
+	- Coordinated integration progress 
+	- Prepared for demo 
 
 ---
 
 ## Final Week (March 23 – March 31)  - Finalizing SRS before Presentation
-•	eBay OAuth integration working 
-•	Frontend button + flow issues identified 
-•	Full system integration nearly complete 
-•	Demo delayed for stability 
+- eBay OAuth integration working 
+- Frontend button + flow issues identified 
+- Full system integration nearly complete 
+- Demo delayed for stability 
 ### Assignments
 - Emily Pratt
-•	Added eBay connect button (frontend) 
-•	Worked on redirect flow 
-•	UI fixes
+	- Added eBay connect button (frontend) 
+	- Worked on redirect flow 
+	- UI fixes
 - Aaron Hoover
-•	Supported OAuth backend flow 
+	- Supported OAuth backend flow 
 - Kameela Lawbaugh
-•	Configured eBay developer credentials 
+	- Configured eBay developer credentials 
 - Zach Logan
-•	Helped map eBay data to system fields 
+	- Helped map eBay data to system fields 
 - Sarah Nakamura
-•	Finalized architecture documentation 
+	- Finalized architecture documentation 
 - Tim Anglen
-•	Tested performance and usability 
+	- Tested performance and usability 
 - Carrie Pratt
-•	Organized presentation/demo plan 
-•	Managed final checklist 
+	- Organized presentation/demo plan 
+	- Managed final checklist 
 
 ---
 
 ## 3/30/2026 – Final Sprint 1 Review
 ### Focus: Demo preparation
 ## Assignments
-- Emily → Add eBay connect button 
-- Aaron → Fix backend flow 
-- Kameela → API credentials 
-- Zach → Data mapping 
-- Sarah → Final diagrams 
-- Tim → System testing 
-- Carrie → Presentation coordination
+- Emily
+	- Add eBay connect button 
+- Aaron
+	- Fix backend flow 
+- Kameela
+	- API credentials 
+- Zach
+	- Data mapping 
+- Sarah
+	- Final diagrams 
+- Tim
+	- System testing 
+- Carrie
+	- Presentation coordination
 
+---
 
 ## Sprint 1 Outcome
 - Functional login/signup
@@ -281,25 +297,24 @@ vTim Anglen
 
 ## Definition of Done (Sprint 1)
 - User can: 
-o	Create account 
-o	Log in 
-o	Create listing 
+	- Create account 
+	- Log in 
+	- Create listing 
 - Frontend ↔ Backend ↔ Database connected 
 - Basic system works end-to-end
 
 ## Overall Contribution Summary
 - Carrie Pratt
-•	Project coordination, documentation, SRS, presentations 
+	- Project coordination, documentation, SRS, presentations 
 - Emily Pratt
-•	Frontend development (React UI, dashboard, integration) 
+	- Frontend development (React UI, dashboard, integration) 
 - Aaron Hoover
-•	Backend development (FastAPI, authentication, database) 
+	- Backend development (FastAPI, authentication, database) 
 - Kameela Lawbaugh
-•	API integration, backend support, condition logic 
+	- API integration, backend support, condition logic 
 - Zach Logan
-•	Pricing tool, API data, AI logic 
+	- Pricing tool, API data, AI logic 
 - Sarah Nakamura
-•	System architecture and diagrams 
+	- System architecture and diagrams 
 - Tim Anglen
-•	QA testing, feedback, documentation support
-
+	- QA testing, feedback, documentation support
