@@ -543,7 +543,7 @@ This allows us to generate pricing recommendations based on trends, similar item
 ---
 
 # Each group will present a live demo of their full project implementation
-##Some guidelines for the presentation:
+## Some guidelines for the presentation:
 ### Maximum 14-minute presentation. Split into 2/3 mins per group member. 
 - Present your project implementation and live demo
 - Do not use any slides 
