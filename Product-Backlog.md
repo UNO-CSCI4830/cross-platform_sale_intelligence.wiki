@@ -1,42 +1,44 @@
-I am not sure if this is what is needed???
-Product Log – Resale Intelligence Project
-Project Overview
-A web-based platform designed to simplify online selling by allowing users to manage listings across platforms, receive pricing recommendations, and track performance through a centralized dashboard.
+# I am not sure if this is what is needed???
 
-Product Backlog (Features & Requirements)
-Sprint 1 (Completed / Near Completion)
+# Product Log – Resale Intelligence Project
+## Project Overview: A web-based platform designed to simplify online selling by allowing users to manage listings across platforms, receive pricing recommendations, and track performance through a centralized dashboard.
+
+# Product Backlog (Features & Requirements)
+## Sprint 1 (Completed / Near Completion)
 | ID | Feature | Description | Priority | Status |
 | --- | --- | --- | --- | --- |
+| FR1 | User Registration | Create account with email, username, password (bcrypt secured) | High | Completed |
+| FR2 | User Login | Authenticate users via FastAPI + JWT | High | Completed |
+| FR3 | Seller Dashboard | View listings with sorting, totals, UI features | High |	Completed |
+| FR4 | Listing Creation | Add listings with title, price, category, condition, weight | High |	Completed |
+| FR5 | Edit/Delete Listing | Modify or remove listings | High | Completed |
+| FR6 | Shipping Calculation | Auto-calculate shipping based on weight | Medium |	Completed |
+| FR12 | Manual Data Refresh | Refresh listing data manually | Medium | Partial |
+| FR13 | Logout | End session (token handling partial) | Low | Functional |
+| FR14 | User Profile Update | Update account information | Medium | Completed |
+| FR15 | Report Issue | Google Form bug reporting | Low | Completed |
 
-| FR1	User Registration | Create account with email, username, password (bcrypt secured) | High | Completed |
-| FR2 User Login | Authenticate users via FastAPI + JWT | High | Completed |
-| FR3 Seller Dashboard | View listings with sorting, totals, UI features | High |	Completed |
-| FR4 Listing Creation | Add listings with title, price, category, condition, weight | High |	Completed |
-| FR5 Edit/Delete Listing | Modify or remove listings | High | Completed |
-| FR6 Shipping Calculation | Auto-calculate shipping based on weight | Medium |	Completed |
-| FR12 Manual Data Refresh | Refresh listing data manually | Medium | Partial |
-| FR13 Logout | End session (token handling partial) | Low | Functional |
-| FR14 User Profile Update | Update account information | Medium | Completed |
-| FR15 Report Issue | Google Form bug reporting | Low | Completed |
+---
 
-
-Sprint 2 (In Progress / Planned)
+#Sprint 2 (In Progress / Planned)
 | ID | Feature | Description | Priority | Status |
 | --- | --- | --- | --- | --- |
-| FR6	Search & Filter Listings | Search and filter listings in dashboard | High | In Progress |
-| FR8	Condition Suggestion Tool | Suggest item condition based on inputs |	Medium | Backend Done |
-| FR9	Sales Performance Tracking | Display revenue and analytics | Medium | Not Started |
-| FR10 Sales History View | Show previously sold items | Medium | Not Started |
-| FR11 Sold Item Notification | Notify user when item sells | Low | Not Started |
+| FR6 | Search & Filter Listings | Search and filter listings in dashboard | High | In Progress |
+| FR8 | Condition Suggestion Tool | Suggest item condition based on inputs |	Medium | Backend Done |
+| FR9 | Sales Performance Tracking | Display revenue and analytics | Medium | Not Started |
+| FR10 | Sales History View | Show previously sold items | Medium | Not Started |
+| FR11 | Sold Item Notification | Notify user when item sells | Low | Not Started |
 
-Non-Functional Requirements
-| ID | Requirement Description | Status |
+---
+
+# Non-Functional Requirements
+| ID | Feature | Description | Status |
 | --- | --- | --- |
-| NFR1 Security | bcrypt hashing, JWT authentication | Completed |
-| NFR2 Performance | Fast load times, responsive UI | Completed (basic) |
-| NFR3 Availability | Local system (not 24/7) | Accepted limitation |
-| NFR4 Usability | Clean, intuitive UI | Completed |
-| NFR5 Scalability | Multi-platform support (adapter pattern) | Partial |
+| NFR1 | Security | bcrypt hashing, JWT authentication | Completed |
+| NFR2 | Performance | Fast load times, responsive UI | Completed (basic) |
+| NFR3 | Availability | Local system (not 24/7) | Accepted limitation |
+| NFR4 | Usability | Clean, intuitive UI | Completed |
+| NFR5 | Scalability | Multi-platform support (adapter pattern) | Partial |
 
 
 
