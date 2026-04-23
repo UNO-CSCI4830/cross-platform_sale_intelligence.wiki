@@ -502,4 +502,56 @@ This allows us to generate pricing recommendations based on trends, similar item
 ---
 
 # Sprint 2 | April 28 DUE DATE CHANGE April 25
-### Will add requirements when they become available
+# Final Project Grading & Evaluation scheme
+| Criterion | Rubrics | Pts |
+|---|---|---|
+| Features | How well were the features implemented? Do the features fulfill the proposal? | 100 |
+| Software design | How is the software designed? Is the architecture appropriate? Does the project follow any software design principles taught in the class? | 100 |
+| Unit testing | How well do unit tests cover the software? | 50 |
+| Code reviews | Did teammates review each commit? Was there active participation in those code reviews? | 50 |
+| Coding convention | Is the codebase well organized? Is code well-indented? Are the file names descriptive? Do the identities have meaningful and descriptive names? | 25 |
+| Bug management | Did the team actively manage a bug repository? How many bugs were posted? How were those bugs resolved? | 25 |
+| Documentation | Two primary documents are expected: i) readme.md file for the functionalities and purpose; ii) installation. md describing the system requirements | 25 |
+| Product Backlog | How well did the team manage and update its product backlog? | 25 |
+| Sprint planning | How well were the minutes of the sprint planning meetings maintained and reported? | 25 |
+| Collaboration | Was there rapport among the team members? Did they share the workload fairly? Were all members actively participating? | 25 |
+| Scrum meetings | Did the team do scrum meetings? Were the minutes of those meetings maintained adequately? | 25 |
+| Sprint Retrospective | Did the team do sprint retrospective meetings? Were minutes for those meetings maintained? Did the team follow up on the plans of action? | 25 |
+|    | Total | 500 |
+
+---
+
+# For documentation, here is a layout of some items you may be concerned about:
+### Try to make it not more than 4 pages (doable)
+### GitHub URL of your repository (easy to retrieve)
+### Make mostly updated branch (where all FRs are implemented, i.e., development/main) as the default branch (I believe this is main.py)
+### Public link to the website or publicly available application (it is not mandatory but suggested) (the way this is worded … we have to have a working project that anyone can run???) if you make any website, you can make it free hosting or, if you have any application (i.e., android, ios, windows, Linux, etc), you can share the application file (i.e., .exe, .apk, etc) of the application
+### Sprint plans for your sprint 1, and sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+### Scrum meeting minutes through your sprint 1, sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+### Sprint retrospective meetings minutes for your sprint 1,  sprint 2 --- in your repository wiki section (I’ll get organized from notes)
+### Close all the issues; if any of them are not completed, please provide comments for that --- under your Issues tab. (This is pretty much done, just a few to leave end comments on)
+### Provide the final version link (exact URL) of all your FRs and NFRs. Provide each of them separately. (not sur what he is looking for – isn’t this our main.py? – we have each FR and NFR marked in the code)
+project complementary documents, including the SRS file, readme file, and installation file --- in your repository code section. (I’ll this is done – will need to double check)
+All the code files are in your repository code section. (Are we good on this one?)
+Contributor check: if you are still not shown as a contributor in your team repository, please ask your repository maintainer to add you. If you encounter problems to do so, please let me know. (I believe we are good)
+Apart from the GitHub contribution, please also mention which part is done by whom (I’ll set up a table for everyone to fill out)
+Add all code review links (Pull Request links) properly. (Need to double check)
+All the commit links should be correct; Otherwise, your group may lose points. (Need to double check)
+add bug management documents (Need to double check)
+add product backlogs (Need to double check)
+ 
+
+ 
+
+Each group will present a live demo of their full project implementation
+
+Some guidelines for the presentation:
+
+ 
+Maximum 14-minute presentation. Split into 2/3 mins per group member. 
+* Present your project implementation and live demo
+* Do not use any slides 
+* Do not need to explain code during the presentation, but you can explain during the question-answering session 
+A structured distribution of responsibilities among the members (basically, you need to point out who did what part of the project)
+
+*Everyone must participate (either in synchronous or video recording). If you do not participate, you will lose full points! Everyone must introduce themselves before giving their speeches
