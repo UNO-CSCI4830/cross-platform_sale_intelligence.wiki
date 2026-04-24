@@ -734,6 +734,7 @@ To finalize Sprint 1 tasks, ensure the prototype is fully functional (including 
 - Any urgent updates or blockers 
 
 ## Sprint 2 Progress Updates
+- Go through documentation list to make sure everything is covered
+- How should Word doc be written
 - Discuss if ready to record
-- All documentation is updated and ready to turn-in
 - Discuss final information and plans for rest of the semester
