@@ -1,6 +1,6 @@
 | Functional | Goal | Link|
 |------|-------|------|
-| FR1.  User Account Registration | Allow users to create a secure account. | [Link](https://github.com/UNO-CSCI4830/cross-platform_sale_intelligence/issues/1) | 
+| FR1.  User Account Registration | Allow users to create a secure account. | (https://github.com/UNO-CSCI4830/cross-platform_sale_intelligence/issues/1) | 
 | FR2. User Login | Allow registered users to securely access their dashboard and account information. | Link |
 | FR3. Password Reset | Allow users to regain access to their account | Link | 
 | FR4. Connect External Resale Platforms | Allow users to link their resale platform accounts to manage listings in one place. | Link | 
