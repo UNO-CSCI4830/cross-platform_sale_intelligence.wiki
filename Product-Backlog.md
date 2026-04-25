@@ -1,5 +1,3 @@
-# I am not sure if this is what is needed???
-
 # Product Log – Resale Intelligence Project
 ### Project Overview: A web-based platform designed to simplify online selling by allowing users to manage listings across platforms, receive pricing recommendations, and track performance through a centralized dashboard.
 
